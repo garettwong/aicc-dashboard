@@ -1,10 +1,10 @@
 {
   "meta": {
     "schema": "aicc-dashboard-v1",
-    "generatedAt": "2026-11-29T13:45:10+08:00",
+    "generatedAt": "2026-11-29T16:46:16+08:00",
     "sourceCount": 4,
     "dailySource": "2026-11-29_09-01-19.md",
-    "radarSource": "ai_opportunity_radar_20261129_133026.html",
+    "radarSource": "ai_opportunity_radar_20261129_163034.html",
     "legacyPolicy": "All preserved legacy records are included; archive cards load incrementally."
   },
   "today": {
@@ -14,21 +14,21 @@
     "items": []
   },
   "radar": {
-    "sourceFile": "ai_opportunity_radar_20261129_133026.html",
+    "sourceFile": "ai_opportunity_radar_20261129_163034.html",
     "items": [
       {
-        "id": "radar-7702641c7839",
+        "id": "radar-e4d69df8f298",
         "kind": "radar",
-        "title": "AI Agents Don’t Need to Go Rogue to Cross Security Boundaries",
-        "summary": "Cybersecurity Insiders reports: AI Agents Don’t Need to Go Rogue to Cross Security Boundaries Cybersecurity Insiders",
+        "title": "How GitLab Decides When AI Agents Can Act Alone",
+        "summary": "BankInfoSecurity is pointing to a governance signal: AI coding/agent tools are becoming security, privacy, and jurisdiction issues, not just productivity tools.",
         "why": "This maps directly to Garett's AIOS / command-center direction: assistants with memory, tools, scheduled work, and human approval. It can become a personal productivity system or a client setup package.",
         "action": "Add one small AIOS workflow: inbox capture, task triage, daily board update, or scheduled report. Keep human approval before sending anything public.",
         "category": "Agents / Personal AIOS",
         "score": 50,
-        "date": "2026-11-28 14:36",
-        "displayDate": "2026-11-28 14:36",
-        "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOMDIwWkJFbWtkLW4tZWtYa2xINUJmYTlJVWMtcGI0TlU5SDNnMGk5NUpRU2dMOFFFaWpJaUE2MXRQTzRLd1JSUHU5cEhMcXduVWV3MFJDYnZqXzF1YTR1YmdzVFEwNlF5bzh1bFo3MWRGSDl4WThGVlQ5bndBVnVSNThkU1BnV2x5b1JLeEhjWU80eGFMME1FV1RTZEkzV2plWlE",
-        "source": "News signal — verify before acting · Source: Cybersecurity Insiders · Time: 2026-11-28 14:36"
+        "date": "2026-11-29 04:32",
+        "displayDate": "2026-11-29 04:32",
+        "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQRXlFVzRvUlU4ZFF6bXFJdXlBRE11ckVEcUVkaUhPWmROWThQMTMtSXdkOElHSk5ISEhXckVrWHhwOXdYdlNuSVBJR0d4VUZReFFoSlFlcnBKQzROVlZydXVCajc5TC0xWm50ZlRPUFlMTkdvckVXNHJzMV85TGhoUXl3U1BmcHFxTWY3UQ",
+        "source": "News signal — verify before acting · Source: BankInfoSecurity · Time: 2026-11-29 04:32"
       },
       {
         "id": "radar-15715f31dd44",
@@ -90,7 +90,7 @@
         "id": "radar-f166c9260f5f",
         "kind": "radar",
         "title": "AI Agents for Business Are Creating a Gap Few Companies See Coming",
-        "summary": "Hacker News reports: Hacker News discussion signal; points=4, comments=0.",
+        "summary": "Hacker News reports: Hacker News discussion signal; points=5, comments=0.",
         "why": "This is a direct signal for workshops, course modules, client audits, or freelance service offers. The key is turning the news into one clear offer with proof and pricing.",
         "action": "Turn it into a micro-offer: target audience, pain point, 20-minute demo, deliverable, price range, and proof needed before selling.",
         "category": "Teaching / Consulting Opportunity",
@@ -178,8 +178,8 @@
         "state": "ok",
         "schedule": "0 9-21/6 * * *",
         "lastStatus": "ok",
-        "lastRun": "2026-11-29T09:04:10.741400+08:00",
-        "nextRun": "2026-11-29T15:00:00+08:00",
+        "lastRun": "2026-11-29T15:01:30.489085+08:00",
+        "nextRun": "2026-11-29T21:00:00+08:00",
         "message": "You are Garett’s AI-tool filter and operator. Work from the local collectors/idea ledger, then send a Telegram push ONLY when there is a genuinely useful, verified tool or workflow"
       },
       {
@@ -211,8 +211,8 @@
         "state": "ok",
         "schedule": "every 30m",
         "lastStatus": "ok",
-        "lastRun": "2026-11-29T13:15:09.880236+08:00",
-        "nextRun": "2026-11-29T14:15:10.225986+08:00",
+        "lastRun": "2026-11-29T16:16:15.472280+08:00",
+        "nextRun": "2026-11-29T17:16:15.904373+08:00",
         "message": "No recent error."
       },
       {
@@ -222,8 +222,8 @@
         "state": "ok",
         "schedule": "10 1-23/3 * * *",
         "lastStatus": "ok",
-        "lastRun": "2026-11-29T13:11:24.606527+08:00",
-        "nextRun": "2026-11-29T16:10:00+08:00",
+        "lastRun": "2026-11-29T16:12:00.843912+08:00",
+        "nextRun": "2026-11-29T19:10:00+08:00",
         "message": "You are Garett's Idea Inbox Harvester. Run autonomously every 2 hours; do not ask questions; do not create/update/remove cron jobs; do not email unless there is an error. Goal: pre"
       },
       {
@@ -233,8 +233,8 @@
         "state": "ok",
         "schedule": "every 2m",
         "lastStatus": "ok",
-        "lastRun": "2026-11-29T13:43:13.354542+08:00",
-        "nextRun": "2026-11-29T13:45:13.354542+08:00",
+        "lastRun": "2026-11-29T16:43:19.228739+08:00",
+        "nextRun": "2026-11-29T16:48:15.895367+08:00",
         "message": "unused"
       },
       {
@@ -244,8 +244,8 @@
         "state": "ok",
         "schedule": "30 1-23/3 * * *",
         "lastStatus": "ok",
-        "lastRun": "2026-11-29T13:30:26.699404+08:00",
-        "nextRun": "2026-11-29T16:30:00+08:00",
+        "lastRun": "2026-11-29T16:30:34.853931+08:00",
+        "nextRun": "2026-11-29T19:30:00+08:00",
         "message": "Collect OCC AI/news source material locally only. Do not email Garett directly. This job runs the local-only wrapper, which fetches Google News RSS + Hacker News signals and writes"
       },
       {
@@ -255,8 +255,8 @@
         "state": "ok",
         "schedule": "40 */3 * * *",
         "lastStatus": "ok",
-        "lastRun": "2026-11-29T12:41:45.613080+08:00",
-        "nextRun": "2026-11-29T15:40:00+08:00",
+        "lastRun": "2026-11-29T15:43:22.639821+08:00",
+        "nextRun": "2026-11-29T18:40:00+08:00",
         "message": "You are Garett's X AI Tools & Business Collector. Run autonomously; do not ask questions; do not create/update/remove cron jobs. Purpose: search X for AI/tools/workflows/business s"
       },
       {
@@ -315,7 +315,7 @@
         "message": "Search real X/Twitter posts using the x_search tool only. Do not use generic web search for this X job. Use at most 2 x_search calls total for this run. Return exactly 10 non-overl"
       }
     ],
-    "updatedAt": "2026-11-29T13:45:10.226987+08:00"
+    "updatedAt": "2026-11-29T16:46:15.904373+08:00"
   },
   "archive": {
     "sourceFile": "legacy-aicc-items.json",
