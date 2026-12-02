@@ -1,15 +1,15 @@
 {
   "meta": {
     "schema": "aicc-dashboard-v1",
-    "generatedAt": "2026-12-02T07:42:38+08:00",
+    "generatedAt": "2026-12-02T09:13:41+08:00",
     "sourceCount": 4,
-    "dailySource": "2026-12-01_09-02-55.md",
+    "dailySource": "2026-12-02_09-03-56.md",
     "radarSource": "ai_opportunity_radar_20261202_073151.html",
     "legacyPolicy": "All preserved legacy records are included; archive cards load incrementally."
   },
   "today": {
     "headline": "Nothing worth interrupting you for",
-    "subject": "AI Everyday works tools - 2026-12-01",
+    "subject": "AI Everyday works tools - 2026-12-02",
     "message": "The quiet screen is intentional. Hermes filtered the noise.",
     "items": []
   },
@@ -178,8 +178,8 @@
         "state": "ok",
         "schedule": "0 9-21/6 * * *",
         "lastStatus": "ok",
-        "lastRun": "2026-12-01T21:01:23.237054+08:00",
-        "nextRun": "2026-12-02T09:00:00+08:00",
+        "lastRun": "2026-12-02T09:02:24.781269+08:00",
+        "nextRun": "2026-12-02T15:00:00+08:00",
         "message": "You are Garett’s AI-tool filter and operator. Work from the local collectors/idea ledger, then send a Telegram push ONLY when there is a genuinely useful, verified tool or workflow"
       },
       {
@@ -189,8 +189,8 @@
         "state": "ok",
         "schedule": "0 9 * * *",
         "lastStatus": "ok",
-        "lastRun": "2026-12-01T09:02:55.182185+08:00",
-        "nextRun": "2026-12-02T09:00:00+08:00",
+        "lastRun": "2026-12-02T09:03:56.063923+08:00",
+        "nextRun": "2026-12-03T09:00:00+08:00",
         "message": "You are Garett’s daily AI scout. Do not begin with a generic web-news search. First mine an expert-curator network: Matthew Berman / Forward Future (https://forwardfuture.com/newsl"
       },
       {
@@ -211,8 +211,8 @@
         "state": "ok",
         "schedule": "every 30m",
         "lastStatus": "ok",
-        "lastRun": "2026-12-02T07:12:37.973483+08:00",
-        "nextRun": "2026-12-02T08:12:38.277549+08:00",
+        "lastRun": "2026-12-02T08:43:40.589096+08:00",
+        "nextRun": "2026-12-02T09:43:40.991959+08:00",
         "message": "No recent error."
       },
       {
@@ -233,8 +233,8 @@
         "state": "ok",
         "schedule": "every 2m",
         "lastStatus": "ok",
-        "lastRun": "2026-12-02T07:41:40.771214+08:00",
-        "nextRun": "2026-12-02T07:43:40.771214+08:00",
+        "lastRun": "2026-12-02T09:11:44.033814+08:00",
+        "nextRun": "2026-12-02T09:13:44.033814+08:00",
         "message": "unused"
       },
       {
@@ -315,7 +315,7 @@
         "message": "Search real X/Twitter posts using the x_search tool only. Do not use generic web search for this X job. Use at most 2 x_search calls total for this run. Return exactly 10 non-overl"
       }
     ],
-    "updatedAt": "2026-12-02T07:42:38.277549+08:00"
+    "updatedAt": "2026-12-02T09:13:40.991959+08:00"
   },
   "archive": {
     "sourceFile": "legacy-aicc-items.json",
