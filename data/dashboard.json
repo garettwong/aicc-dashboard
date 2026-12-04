@@ -1,10 +1,10 @@
 {
   "meta": {
     "schema": "aicc-dashboard-v1",
-    "generatedAt": "2026-12-05T04:37:58+08:00",
+    "generatedAt": "2026-12-05T07:39:03+08:00",
     "sourceCount": 4,
     "dailySource": "2026-12-04_11-53-08.md",
-    "radarSource": "ai_opportunity_radar_20261205_043116.html",
+    "radarSource": "ai_opportunity_radar_20261205_073030.html",
     "legacyPolicy": "All preserved legacy records are included; archive cards load incrementally."
   },
   "today": {
@@ -14,35 +14,35 @@
     "items": []
   },
   "radar": {
-    "sourceFile": "ai_opportunity_radar_20261205_043116.html",
+    "sourceFile": "ai_opportunity_radar_20261205_073030.html",
     "items": [
       {
-        "id": "radar-ee2341c0927a",
+        "id": "radar-2a699a362ed4",
         "kind": "radar",
-        "title": "What Banks Need Before AI Agents Can Move Money",
-        "summary": "Security Magazine is pointing to a governance signal: AI coding/agent tools are becoming security, privacy, and jurisdiction issues, not just productivity tools.",
+        "title": "Show HN: ArsGuard – open-source prompt-injection detector for AI agents",
+        "summary": "Hacker News reports: Hacker News discussion signal; points=1, comments=0.",
         "why": "This maps directly to Garett's AIOS / command-center direction: assistants with memory, tools, scheduled work, and human approval. It can become a personal productivity system or a client setup package.",
         "action": "Add one small AIOS workflow: inbox capture, task triage, daily board update, or scheduled report. Keep human approval before sending anything public.",
         "category": "Agents / Personal AIOS",
-        "score": 50,
-        "date": "2026-12-04 17:00",
-        "displayDate": "2026-12-04 17:00",
-        "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQQk1ucmJrX3NTT3Rwb2Q2eVkxU08zVEs1NG8zV1VabFZkSTQxalBQcmtwVGVfblhiM2JxYnJXVnpVTVFsOVBKMjZuSGJpdG5HUjJwNXBGVVlKZEY1V2lCVHkwT0pJYzAwU21MaGpjUWdITXFOVUVrODhGUE5YVThxb2ptWnZFemxhRkMxU3EwMmV1SDVUZ3dxdjlPRTllMTV4VlhPUGUyR0tfeDRfWXJkSjBVOGozdw",
-        "source": "News signal — verify before acting · Source: Security Magazine · Time: 2026-12-04 17:00"
+        "score": 43,
+        "date": "2026-12-04 22:37",
+        "displayDate": "2026-12-04 22:37",
+        "url": "https://github.com/arsentev-ai/arsguard",
+        "source": "Trusted news / community signal · Source: Hacker News · Time: 2026-12-04 22:37"
       },
       {
-        "id": "radar-689095abc2d1",
+        "id": "radar-d17ccbe73575",
         "kind": "radar",
-        "title": "How partners use Lakebase Postgres branching on Azure Databricks",
-        "summary": "Databricks reports: How partners use Lakebase Postgres branching on Azure Databricks Databricks",
+        "title": "How to control AI coding agents from your phone with Orca and Tailscale",
+        "summary": "Pasquale Pillitteri reports: How to control AI coding agents from your phone with Orca and Tailscale Pasquale Pillitteri",
         "why": "This matters because AI-built apps and dashboards still need safety, review, testing, and cost control. Garett can turn this into a practical “safe vibe coding” lesson or service.",
         "action": "Create a safety checklist: dependency lock, secret scan, test run, screenshot proof, and rollback plan before accepting AI-generated code.",
         "category": "Coding / Vibe Coding Operations",
         "score": 100,
-        "date": "2026-12-04 18:24",
-        "displayDate": "2026-12-04 18:24",
-        "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNejcyNjhLdnlLQTd6anpvLUNsOEVKcUVmSnJwTm5KaW5pQTZ1cHFpc0I3MkFpLTItZWxIc2M2elV2U3p1RVNSREYwV2xEbi15Vjk1RnFsYXZNcG5lOUdWRU9pUmJUbWpEd3FYSThOVmFvc0taNmZYYkNJbkxBbU1QZGd5SE5XV0EybWR5TTZuYzBzdjBtYy1BVg",
-        "source": "News signal — verify before acting · Source: Databricks · Time: 2026-12-04 18:24"
+        "date": "2026-12-04 21:04",
+        "displayDate": "2026-12-04 21:04",
+        "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPYmg3ZE1HQm9RSTBOdjNJdUszWDhKWlR3SkhfdWFlamNGTC1KZGlyVkVsZW5KT2hpWU5ZZ2JZNmtnZHhQWHBPSTJRS0lOR19ZWjNVS09rdF9YYkxMaXMyYUhOSHNmaXFsUElSYzZSWklNeW80NWtYTVRyeEZiSEVJcEgxZnhnWEowWFE",
+        "source": "News signal — verify before acting · Source: Pasquale Pillitteri · Time: 2026-12-04 21:04"
       },
       {
         "id": "radar-c1d1ef74e7d8",
@@ -87,32 +87,46 @@
         "source": "News signal — verify before acting · Source: El Paso Times · Time: 2026-12-02 09:33"
       },
       {
-        "id": "radar-c4754b757e99",
+        "id": "radar-f23f66e7a4bf",
         "kind": "radar",
-        "title": "GitHub Copilot Fusion tops Coding Agent Index with a score of 60",
-        "summary": "Crypto Briefing reports: GitHub Copilot Fusion tops Coding Agent Index with a score of 60 Crypto Briefing",
+        "title": "Amazon bets on trust to get businesses using AI agents",
+        "summary": "Yahoo Finance reports: Amazon bets on trust to get businesses using AI agents Yahoo Finance",
+        "why": "This is a direct signal for workshops, course modules, client audits, or freelance service offers. The key is turning the news into one clear offer with proof and pricing.",
+        "action": "Turn it into a micro-offer: target audience, pain point, 20-minute demo, deliverable, price range, and proof needed before selling.",
+        "category": "Teaching / Consulting Opportunity",
+        "score": 38,
+        "date": "2026-12-04 20:54",
+        "displayDate": "2026-12-04 20:54",
+        "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNN2JxdkVWV1JSMzdrd3FqcUJTNFVvc0E4Z1VUMmNFMzVhcTJHcmgtZU5vWEtrTkVXX0xFVkdta1ZCWEVMYTBvaXpnejJ1ZWJ5a3pQWXB2V05US0ZtenhnZmRCV1ZlejhPUl94elpyOVpBUngzLVhJSFZ5RDFsVHNETzN1NTRQbDhwWEptekpXTk1UN1dxdlRiMHMzRGR6RFE",
+        "source": "News signal — verify before acting · Source: Yahoo Finance · Time: 2026-12-04 20:54"
+      },
+      {
+        "id": "radar-689095abc2d1",
+        "kind": "radar",
+        "title": "How partners use Lakebase Postgres branching on Azure Databricks",
+        "summary": "Databricks reports: How partners use Lakebase Postgres branching on Azure Databricks Databricks",
         "why": "This matters because AI-built apps and dashboards still need safety, review, testing, and cost control. Garett can turn this into a practical “safe vibe coding” lesson or service.",
         "action": "Create a safety checklist: dependency lock, secret scan, test run, screenshot proof, and rollback plan before accepting AI-generated code.",
         "category": "Coding / Vibe Coding Operations",
         "score": 100,
-        "date": "2026-12-04 17:11",
-        "displayDate": "2026-12-04 17:11",
-        "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5pbEZGeXNjbndZTFNLTDF5c0ZJMmc1d0NpVFhMRHVxVTFzLXloSlJmQUdKYm1mT201NC1jdGJPTGt5UmJOUzVtYXdobkhleExQeHd4VnFkdGd6Zk40LUktbmZHWGU0TWU3TzBaclJSS3NZeUZySTVWMWNqQ19HZw",
-        "source": "News signal — verify before acting · Source: Crypto Briefing · Time: 2026-12-04 17:11"
+        "date": "2026-12-04 18:24",
+        "displayDate": "2026-12-04 18:24",
+        "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNejcyNjhLdnlLQTd6anpvLUNsOEVKcUVmSnJwTm5KaW5pQTZ1cHFpc0I3MkFpLTItZWxIc2M2elV2U3p1RVNSREYwV2xEbi15Vjk1RnFsYXZNcG5lOUdWRU9pUmJUbWpEd3FYSThOVmFvc0taNmZYYkNJbkxBbU1QZGd5SE5XV0EybWR5TTZuYzBzdjBtYy1BVg",
+        "source": "News signal — verify before acting · Source: Databricks · Time: 2026-12-04 18:24"
       },
       {
-        "id": "radar-2e8c38b7caf0",
+        "id": "radar-8792596a43ce",
         "kind": "radar",
-        "title": "AI 3D Technology: Awaiting Its Revolutionary Seedance Moment",
-        "summary": "36氪 reports: AI 3D Technology: Awaiting Its Revolutionary Seedance Moment 36氪",
+        "title": "Meshy Opens a Desktop AI Agent That Builds Printable Models",
+        "summary": "https://3dprinting.com/ reports: Meshy Opens a Desktop AI Agent That Builds Printable Models https://3dprinting.com/",
         "why": "This connects directly to Garett's 3D/design teaching and client production work. The opportunity is not just showing a demo; it is teaching the pipeline judgment: cleanup, export, client handoff, and what is production-ready.",
         "action": "Pick one AI-generated asset and run a production test: geometry cleanup, materials, export, render, and client explanation. Screenshot each step for a class handout.",
         "category": "AI 3D / Creative Production",
-        "score": 92,
-        "date": "2026-12-04 03:03",
-        "displayDate": "2026-12-04 03:03",
-        "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE4zYjRLYnRJemp5YXFyRnZVaFhtcjdjakdYTzZmX3Riakc0VklWOGRNTXo0WFhVLXM0eTBKMkgwRFBYT1d0SEE5eVdqdnJ2Y1psY25R",
-        "source": "News signal — verify before acting · Source: 36氪 · Time: 2026-12-04 03:03"
+        "score": 100,
+        "date": "2026-12-01 10:43",
+        "displayDate": "2026-12-01 10:43",
+        "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQaG8zRzh4ODFKTzVhcDJGUmd4RTZCWWZvTGxEZWdIQm1ZWVVvVy1NeEJlYnQzQ3MtYXI2Z05EQVlPS24wRnB2T0lodVdaMUYzRUZKRXU2YlFzUk9GRGM3ekJZaHgtT3RJSHZkVklnODNUR1AwbnY4SkMzeG9icGJuRkpTSllGLWNiaVlUMDVsVGp4UQ",
+        "source": "News signal — verify before acting · Source: https://3dprinting.com/ · Time: 2026-12-01 10:43"
       },
       {
         "id": "radar-6d7dc5fb9dbf",
@@ -137,24 +151,10 @@
         "action": "Create a before/after client visual audit: rough brief → improved hierarchy → final client-ready one-pager. Save it as a reusable template.",
         "category": "Design / Client Visual Workflow",
         "score": 48,
-        "date": "2026-12-04 17:03",
-        "displayDate": "2026-12-04 17:03",
+        "date": "2026-12-04 17:07",
+        "displayDate": "2026-12-04 17:07",
         "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1DY3p0WDJBUHZIbFdVWEdBbjJaekVQeS1JR3Z4WjJKRlRmX0NyZnVGOXNxUTVTRDBKUk5sV0dyR0NnR1dFcTN6VzU0Z3hVWW5xNjYtUGlaclp3T29vanlB",
-        "source": "News signal — verify before acting · Source: Nature · Time: 2026-12-04 17:03"
-      },
-      {
-        "id": "radar-6a8f159e0fe0",
-        "kind": "radar",
-        "title": "Agentic Development Overdrive",
-        "summary": "Hacker News reports: Hacker News discussion signal; points=2, comments=0.",
-        "why": "This maps directly to Garett's AIOS / command-center direction: assistants with memory, tools, scheduled work, and human approval. It can become a personal productivity system or a client setup package.",
-        "action": "Add one small AIOS workflow: inbox capture, task triage, daily board update, or scheduled report. Keep human approval before sending anything public.",
-        "category": "Agents / Personal AIOS",
-        "score": 43,
-        "date": "2026-12-04 20:06",
-        "displayDate": "2026-12-04 20:06",
-        "url": "https://news.ycombinator.com/item",
-        "source": "Trusted news / community signal · Source: Hacker News · Time: 2026-12-04 20:06"
+        "source": "News signal — verify before acting · Source: Nature · Time: 2026-12-04 17:07"
       }
     ]
   },
@@ -211,8 +211,8 @@
         "state": "ok",
         "schedule": "every 30m",
         "lastStatus": "ok",
-        "lastRun": "2026-12-05T04:07:57.275902+08:00",
-        "nextRun": "2026-12-05T05:07:57.735755+08:00",
+        "lastRun": "2026-12-05T07:09:03.261248+08:00",
+        "nextRun": "2026-12-05T08:09:03.609165+08:00",
         "message": "No recent error."
       },
       {
@@ -222,8 +222,8 @@
         "state": "ok",
         "schedule": "10 1-23/3 * * *",
         "lastStatus": "ok",
-        "lastRun": "2026-12-05T04:12:17.652081+08:00",
-        "nextRun": "2026-12-05T07:10:00+08:00",
+        "lastRun": "2026-12-05T07:11:37.730947+08:00",
+        "nextRun": "2026-12-05T10:10:00+08:00",
         "message": "You are Garett's Idea Inbox Harvester. Run autonomously every 2 hours; do not ask questions; do not create/update/remove cron jobs; do not email unless there is an error. Goal: pre"
       },
       {
@@ -233,8 +233,8 @@
         "state": "ok",
         "schedule": "every 2m",
         "lastStatus": "ok",
-        "lastRun": "2026-12-05T04:36:01.798560+08:00",
-        "nextRun": "2026-12-05T04:38:01.798560+08:00",
+        "lastRun": "2026-12-05T07:36:08.321080+08:00",
+        "nextRun": "2026-12-05T07:41:03.602075+08:00",
         "message": "unused"
       },
       {
@@ -244,8 +244,8 @@
         "state": "ok",
         "schedule": "30 1-23/3 * * *",
         "lastStatus": "ok",
-        "lastRun": "2026-12-05T04:31:16.452901+08:00",
-        "nextRun": "2026-12-05T07:30:00+08:00",
+        "lastRun": "2026-12-05T07:30:30.757300+08:00",
+        "nextRun": "2026-12-05T10:30:00+08:00",
         "message": "Collect OCC AI/news source material locally only. Do not email Garett directly. This job runs the local-only wrapper, which fetches Google News RSS + Hacker News signals and writes"
       },
       {
@@ -255,8 +255,8 @@
         "state": "ok",
         "schedule": "40 */3 * * *",
         "lastStatus": "ok",
-        "lastRun": "2026-12-05T03:45:36.472670+08:00",
-        "nextRun": "2026-12-05T06:40:00+08:00",
+        "lastRun": "2026-12-05T06:43:48.519706+08:00",
+        "nextRun": "2026-12-05T09:40:00+08:00",
         "message": "You are Garett's X AI Tools & Business Collector. Run autonomously; do not ask questions; do not create/update/remove cron jobs. Purpose: search X for AI/tools/workflows/business s"
       },
       {
@@ -315,7 +315,7 @@
         "message": "Search real X/Twitter posts using the x_search tool only. Do not use generic web search for this X job. Use at most 2 x_search calls total for this run. Return exactly 10 non-overl"
       }
     ],
-    "updatedAt": "2026-12-05T04:37:57.736755+08:00"
+    "updatedAt": "2026-12-05T07:39:03.610164+08:00"
   },
   "archive": {
     "sourceFile": "legacy-aicc-items.json",
