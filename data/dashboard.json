@@ -1,10 +1,10 @@
 {
   "meta": {
     "schema": "aicc-dashboard-v1",
-    "generatedAt": "2026-12-04T16:33:30+08:00",
+    "generatedAt": "2026-12-04T19:34:36+08:00",
     "sourceCount": 4,
     "dailySource": "2026-12-04_11-53-08.md",
-    "radarSource": "ai_opportunity_radar_20261204_163102.html",
+    "radarSource": "ai_opportunity_radar_20261204_193100.html",
     "legacyPolicy": "All preserved legacy records are included; archive cards load incrementally."
   },
   "today": {
@@ -14,49 +14,49 @@
     "items": []
   },
   "radar": {
-    "sourceFile": "ai_opportunity_radar_20261204_163102.html",
+    "sourceFile": "ai_opportunity_radar_20261204_193100.html",
     "items": [
       {
-        "id": "radar-0cc1099ad81f",
+        "id": "radar-5b759648d351",
         "kind": "radar",
-        "title": "I quit big tech to build with AI",
-        "summary": "Hacker News reports: Hacker News discussion signal; points=514, comments=264.",
+        "title": "Show HN: Padar.ai – A multiplayer workspace for agentic product development",
+        "summary": "Hacker News reports: Hacker News discussion signal; points=1, comments=0.",
         "why": "This maps directly to Garett's AIOS / command-center direction: assistants with memory, tools, scheduled work, and human approval. It can become a personal productivity system or a client setup package.",
         "action": "Add one small AIOS workflow: inbox capture, task triage, daily board update, or scheduled report. Keep human approval before sending anything public.",
         "category": "Agents / Personal AIOS",
-        "score": 65,
-        "date": "2026-12-04 00:55",
-        "displayDate": "2026-12-04 00:55",
-        "url": "https://drawsolve.com/blog/building-with-ai",
-        "source": "Trusted news / community signal · Source: Hacker News · Time: 2026-12-04 00:55"
+        "score": 43,
+        "date": "2026-12-04 11:16",
+        "displayDate": "2026-12-04 11:16",
+        "url": "https://padar.ai/",
+        "source": "Trusted news / community signal · Source: Hacker News · Time: 2026-12-04 11:16"
       },
       {
-        "id": "radar-42b710dba439",
+        "id": "radar-d2e4382f14aa",
         "kind": "radar",
-        "title": "Code as Pixels puts a Python-writing agent on sheep-counting duty",
-        "summary": "Digg reports: Code as Pixels puts a Python-writing agent on sheep-counting duty Digg",
+        "title": "OpenRouter Data: Claude Code Is the Most-Used Coding Agent, and Switching Models Saves More Than Switching Tools",
+        "summary": "Howl.Link reports: OpenRouter Data: Claude Code Is the Most-Used Coding Agent, and Switching Models Saves More Than Switching Tools Howl.Link",
         "why": "This matters because AI-built apps and dashboards still need safety, review, testing, and cost control. Garett can turn this into a practical “safe vibe coding” lesson or service.",
         "action": "Create a safety checklist: dependency lock, secret scan, test run, screenshot proof, and rollback plan before accepting AI-generated code.",
         "category": "Coding / Vibe Coding Operations",
         "score": 100,
-        "date": "2026-12-04 08:13",
-        "displayDate": "2026-12-04 08:13",
-        "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTFBrQ0k1R2trcmhqcGptQURxQmlZUHNMNVNUY1NrelBxOWk4a3NCNmVRXzl2R1V1WENXOTItSXo4MHZCUQ",
-        "source": "News signal — verify before acting · Source: Digg · Time: 2026-12-04 08:13"
+        "date": "2026-12-04 09:56",
+        "displayDate": "2026-12-04 09:56",
+        "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE5MWk5TMkVMWlBhT3dkTzc3WjVlV2hMSE9pZFJVRFpXbDlvRXhnZ2ItbUpueExnSnBTRkpR",
+        "source": "News signal — verify before acting · Source: Howl.Link · Time: 2026-12-04 09:56"
       },
       {
-        "id": "radar-78f634035ec5",
+        "id": "radar-e792f87ec0fd",
         "kind": "radar",
-        "title": "MiniMax launches 2.74T M4 MoE topping Agent Arena open ranks, and 13 more stories",
-        "summary": "Howl.Link flags a new tool/workflow candidate. The useful question is not “is it cool?” but whether it can become a repeatable class demo, client service, or AIOS module.",
+        "title": "AI adoption takes a culture of change, not just training",
+        "summary": "Microsoft is an education signal: AI use is becoming normal in learning environments, which creates room for practical, workflow-based teaching rather than abstract AI theory.",
         "why": "Model and infrastructure changes affect which tools are worth using, teaching, or buying. The practical value is model choice, local-vs-cloud decisions, and reliability for real workflows.",
         "action": "Mark whether this changes your default stack: cloud model, local model, image/3D tool, or coding agent. Test only one workflow before switching.",
         "category": "Models / Infrastructure",
-        "score": 82,
-        "date": "2026-12-04 03:53",
-        "displayDate": "2026-12-04 03:53",
-        "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE03dUFicXMzQi1zT25Hd0ZBcDJlM2VhWUdHOEFBQmRQQTFWU2FIVVNKTmF0b2p2c0NoSTY0",
-        "source": "News signal — verify before acting · Source: Howl.Link · Time: 2026-12-04 03:53"
+        "score": 86,
+        "date": "2026-12-01 16:00",
+        "displayDate": "2026-12-01 16:00",
+        "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPN093STdIbTB4eU5WRnRTOFIxdTNaOTlfNHlGczNPdElhcTE1UmNvZURVVG9maTZjTjU1T2p5WGpyLVVBeWhKT0IwOTZ0LUxHeDBtRjFGWU0xaW5vZWVsdmR3WTNhV2hjUTZZWktxZjREbGRIRXRJTmVpNi10SF9CdTAyZWpnTDVDRnR1YmpPUzhJODhmWFBqQmhBMVZZUnV6WkZULWhnTE0zZnFEN1M4U201aHN4Y3hzam02WkI2RW5IQ1RZYUFJ",
+        "source": "Official / vendor signal · Source: Microsoft · Time: 2026-12-01 16:00"
       },
       {
         "id": "radar-d973d722c3a8",
@@ -73,46 +73,46 @@
         "source": "News signal — verify before acting · Source: https://internationalfinance.com/ · Time: 2026-12-03 09:26"
       },
       {
-        "id": "radar-8d0e432a367e",
+        "id": "radar-6d92f770ea8c",
         "kind": "radar",
         "title": "V2Fun Hosts 3D AI Workshop at SIGGRAPH Asia 2026",
-        "summary": "The Columbus Dispatch is an education signal: AI use is becoming normal in learning environments, which creates room for practical, workflow-based teaching rather than abstract AI theory.",
+        "summary": "Democrat and Chronicle is an education signal: AI use is becoming normal in learning environments, which creates room for practical, workflow-based teaching rather than abstract AI theory.",
         "why": "This connects directly to Garett's 3D/design teaching and client production work. The opportunity is not just showing a demo; it is teaching the pipeline judgment: cleanup, export, client handoff, and what is production-ready.",
         "action": "Pick one AI-generated asset and run a production test: geometry cleanup, materials, export, render, and client explanation. Screenshot each step for a class handout.",
         "category": "AI 3D / Creative Production",
         "score": 100,
-        "date": "2026-12-02 09:48",
-        "displayDate": "2026-12-02 09:48",
-        "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQMTNvTDI5S3FZRld6aFBiQmw0eXhvMnl5d0FtZElzUkJYVFZMLUtYYURlRXByUkhWUDZSOVdKSmFkdU1RSm9PYTN3MklqbnpUVGtnT3dBbmFNS1MycGluVEwwd3VjWVZHSTRHaVdTWmdzSFJpbmVzMTNXTTlyRldSUFFfVHU0dHExQVk5bjlwT2tPYTlIM3RGTUZhRHdGTjhoVVow",
-        "source": "News signal — verify before acting · Source: The Columbus Dispatch · Time: 2026-12-02 09:48"
+        "date": "2026-12-02 09:44",
+        "displayDate": "2026-12-02 09:44",
+        "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPSG9nTWkycldoYVdnbkxHMlBuVDhVOUlGc205UXFZM0FJSGRzeEJmQXJwZEk5TG12ZGNoOExJSUxVZEFLTy0wZEtjNVhIcUF4ZkZZd2dJMkpwWDhJRFp3MzlzX21vQjFxbUdaMTFMd0kxeHhCSUlJX1RtVG1SVnFSenpxNjJYQVNEQnc1UElrVmdXN0JuRTEtMS10Q1lkZUhSNTJKLXY2WjJPYXdQby0yQk51QQ",
+        "source": "News signal — verify before acting · Source: Democrat and Chronicle · Time: 2026-12-02 09:44"
       },
       {
-        "id": "radar-ddec72bd6807",
+        "id": "radar-42b710dba439",
         "kind": "radar",
-        "title": "Artificial Analysis finds some AI models think in shorthand inside Codex, and score lower for it",
-        "summary": "Crypto Briefing reports: Artificial Analysis finds some AI models think in shorthand inside Codex, and score lower for it Crypto Briefing",
+        "title": "Code as Pixels puts a Python-writing agent on sheep-counting duty",
+        "summary": "Digg reports: Code as Pixels puts a Python-writing agent on sheep-counting duty Digg",
         "why": "This matters because AI-built apps and dashboards still need safety, review, testing, and cost control. Garett can turn this into a practical “safe vibe coding” lesson or service.",
         "action": "Create a safety checklist: dependency lock, secret scan, test run, screenshot proof, and rollback plan before accepting AI-generated code.",
         "category": "Coding / Vibe Coding Operations",
         "score": 100,
-        "date": "2026-12-04 06:40",
-        "displayDate": "2026-12-04 06:40",
-        "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNQ0d4emYyRDJKbTFneWU4bDlFdXFvTVRGbW5ZZWVlS2VIc05nb1VyNVhzcHhmRHM3ZDNEMWFzVzZKaWQ4TXJfWlZ4bmhTTXBzQmlyTE9uajVKQXFPcTdkdEZZdjRNUDVXSUVYdGVVYzJvbGZCWHBpemxEd2tKeUtHaA",
-        "source": "News signal — verify before acting · Source: Crypto Briefing · Time: 2026-12-04 06:40"
+        "date": "2026-12-04 08:13",
+        "displayDate": "2026-12-04 08:13",
+        "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTFBrQ0k1R2trcmhqcGptQURxQmlZUHNMNVNUY1NrelBxOWk4a3NCNmVRXzl2R1V1WENXOTItSXo4MHZCUQ",
+        "source": "News signal — verify before acting · Source: Digg · Time: 2026-12-04 08:13"
       },
       {
-        "id": "radar-8792596a43ce",
+        "id": "radar-2e8c38b7caf0",
         "kind": "radar",
-        "title": "Meshy Opens a Desktop AI Agent That Builds Printable Models",
-        "summary": "https://3dprinting.com/ reports: Meshy Opens a Desktop AI Agent That Builds Printable Models https://3dprinting.com/",
+        "title": "AI 3D Technology: Awaiting Its Revolutionary Seedance Moment",
+        "summary": "36Kr reports: AI 3D Technology: Awaiting Its Revolutionary Seedance Moment 36Kr",
         "why": "This connects directly to Garett's 3D/design teaching and client production work. The opportunity is not just showing a demo; it is teaching the pipeline judgment: cleanup, export, client handoff, and what is production-ready.",
         "action": "Pick one AI-generated asset and run a production test: geometry cleanup, materials, export, render, and client explanation. Screenshot each step for a class handout.",
         "category": "AI 3D / Creative Production",
-        "score": 100,
-        "date": "2026-12-01 10:43",
-        "displayDate": "2026-12-01 10:43",
-        "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQaG8zRzh4ODFKTzVhcDJGUmd4RTZCWWZvTGxEZWdIQm1ZWVVvVy1NeEJlYnQzQ3MtYXI2Z05EQVlPS24wRnB2T0lodVdaMUYzRUZKRXU2YlFzUk9GRGM3ekJZaHgtT3RJSHZkVklnODNUR1AwbnY4SkMzeG9icGJuRkpTSllGLWNiaVlUMDVsVGp4UQ",
-        "source": "News signal — verify before acting · Source: https://3dprinting.com/ · Time: 2026-12-01 10:43"
+        "score": 92,
+        "date": "2026-12-04 03:03",
+        "displayDate": "2026-12-04 03:03",
+        "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE4zYjRLYnRJemp5YXFyRnZVaFhtcjdjakdYTzZmX3Riakc0VklWOGRNTXo0WFhVLXM0eTBKMkgwRFBYT1d0SEE5eVdqdnJ2Y1psY25R",
+        "source": "News signal — verify before acting · Source: 36Kr · Time: 2026-12-04 03:03"
       },
       {
         "id": "radar-6d7dc5fb9dbf",
@@ -143,18 +143,18 @@
         "source": "News signal — verify before acting · Source: TradingView · Time: 2026-12-01 00:08"
       },
       {
-        "id": "radar-87a6f7ed8399",
+        "id": "radar-65417edf20e4",
         "kind": "radar",
-        "title": "Salesforce gives AI agents identities of their own and a collective memory",
-        "summary": "SiliconANGLE reports: Salesforce gives AI agents identities of their own and a collective memory SiliconANGLE",
+        "title": "Show HN: Six Sides – A world atlas of basalt columns",
+        "summary": "Hacker News reports: Hacker News discussion signal; points=2, comments=0.",
         "why": "This maps directly to Garett's AIOS / command-center direction: assistants with memory, tools, scheduled work, and human approval. It can become a personal productivity system or a client setup package.",
         "action": "Add one small AIOS workflow: inbox capture, task triage, daily board update, or scheduled report. Keep human approval before sending anything public.",
         "category": "Agents / Personal AIOS",
-        "score": 52,
-        "date": "2026-12-03 17:15",
-        "displayDate": "2026-12-03 17:15",
-        "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQQzJDMk5XYzM3SS1NdTRLMk1fZDdNVjlqTlNPdlBrZ0p6d1ZmS2J6S0FDM3I5RV9IRVVJM0x3N2NhV0gtSmNtMXkxTzBiZlRkS0NVdC1ybmEydFhUU3Vwd1Q5VDlvZXFJczEyOWdLNXp6WXp1SmlUZVdFckRYc3AzeEVnRWR3VXpSOXdSWUhWMHFBZmZDU1FWZjUwQ09DSmVEczEyRWtzY2wwb1ZYVktqXw",
-        "source": "News signal — verify before acting · Source: SiliconANGLE · Time: 2026-12-03 17:15"
+        "score": 43,
+        "date": "2026-12-04 08:32",
+        "displayDate": "2026-12-04 08:32",
+        "url": "https://cl3m.github.io/six-sides",
+        "source": "Trusted news / community signal · Source: Hacker News · Time: 2026-12-04 08:32"
       }
     ]
   },
@@ -211,8 +211,8 @@
         "state": "ok",
         "schedule": "every 30m",
         "lastStatus": "ok",
-        "lastRun": "2026-12-04T16:03:29.684323+08:00",
-        "nextRun": "2026-12-04T17:03:30.106493+08:00",
+        "lastRun": "2026-12-04T19:04:35.590909+08:00",
+        "nextRun": "2026-12-04T20:04:35.890859+08:00",
         "message": "No recent error."
       },
       {
@@ -222,8 +222,8 @@
         "state": "ok",
         "schedule": "10 1-23/3 * * *",
         "lastStatus": "ok",
-        "lastRun": "2026-12-04T16:12:39.119864+08:00",
-        "nextRun": "2026-12-04T19:10:00+08:00",
+        "lastRun": "2026-12-04T19:12:48.322810+08:00",
+        "nextRun": "2026-12-04T22:10:00+08:00",
         "message": "You are Garett's Idea Inbox Harvester. Run autonomously every 2 hours; do not ask questions; do not create/update/remove cron jobs; do not email unless there is an error. Goal: pre"
       },
       {
@@ -233,8 +233,8 @@
         "state": "ok",
         "schedule": "every 2m",
         "lastStatus": "ok",
-        "lastRun": "2026-12-04T16:32:33.536168+08:00",
-        "nextRun": "2026-12-04T16:34:33.536168+08:00",
+        "lastRun": "2026-12-04T19:32:39.855161+08:00",
+        "nextRun": "2026-12-04T19:34:39.855161+08:00",
         "message": "unused"
       },
       {
@@ -244,8 +244,8 @@
         "state": "ok",
         "schedule": "30 1-23/3 * * *",
         "lastStatus": "ok",
-        "lastRun": "2026-12-04T16:31:02.070235+08:00",
-        "nextRun": "2026-12-04T19:30:00+08:00",
+        "lastRun": "2026-12-04T19:31:00.697536+08:00",
+        "nextRun": "2026-12-04T22:30:00+08:00",
         "message": "Collect OCC AI/news source material locally only. Do not email Garett directly. This job runs the local-only wrapper, which fetches Google News RSS + Hacker News signals and writes"
       },
       {
@@ -255,8 +255,8 @@
         "state": "ok",
         "schedule": "40 */3 * * *",
         "lastStatus": "ok",
-        "lastRun": "2026-12-04T15:51:49.659508+08:00",
-        "nextRun": "2026-12-04T18:40:00+08:00",
+        "lastRun": "2026-12-04T18:46:26.916663+08:00",
+        "nextRun": "2026-12-04T21:40:00+08:00",
         "message": "You are Garett's X AI Tools & Business Collector. Run autonomously; do not ask questions; do not create/update/remove cron jobs. Purpose: search X for AI/tools/workflows/business s"
       },
       {
@@ -315,7 +315,7 @@
         "message": "Search real X/Twitter posts using the x_search tool only. Do not use generic web search for this X job. Use at most 2 x_search calls total for this run. Return exactly 10 non-overl"
       }
     ],
-    "updatedAt": "2026-12-04T16:33:30.107491+08:00"
+    "updatedAt": "2026-12-04T19:34:35.890859+08:00"
   },
   "archive": {
     "sourceFile": "legacy-aicc-items.json",
