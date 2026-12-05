@@ -1,10 +1,10 @@
 {
   "meta": {
     "schema": "aicc-dashboard-v1",
-    "generatedAt": "2026-12-05T09:10:06+08:00",
+    "generatedAt": "2026-12-05T10:46:09+08:00",
     "sourceCount": 4,
     "dailySource": "2026-12-05_09-01-17.md",
-    "radarSource": "ai_opportunity_radar_20261205_073030.html",
+    "radarSource": "ai_opportunity_radar_20261205_103036.html",
     "legacyPolicy": "All preserved legacy records are included; archive cards load incrementally."
   },
   "today": {
@@ -14,35 +14,35 @@
     "items": []
   },
   "radar": {
-    "sourceFile": "ai_opportunity_radar_20261205_073030.html",
+    "sourceFile": "ai_opportunity_radar_20261205_103036.html",
     "items": [
       {
-        "id": "radar-2a699a362ed4",
+        "id": "radar-a90b7a560860",
         "kind": "radar",
-        "title": "Show HN: ArsGuard – open-source prompt-injection detector for AI agents",
-        "summary": "Hacker News reports: Hacker News discussion signal; points=1, comments=0.",
+        "title": "Show HN: I built the world's strongest classical chess engine",
+        "summary": "Hacker News reports: Hacker News discussion signal; points=2, comments=0.",
         "why": "This maps directly to Garett's AIOS / command-center direction: assistants with memory, tools, scheduled work, and human approval. It can become a personal productivity system or a client setup package.",
         "action": "Add one small AIOS workflow: inbox capture, task triage, daily board update, or scheduled report. Keep human approval before sending anything public.",
         "category": "Agents / Personal AIOS",
         "score": 43,
-        "date": "2026-12-04 22:37",
-        "displayDate": "2026-12-04 22:37",
-        "url": "https://github.com/arsentev-ai/arsguard",
-        "source": "Trusted news / community signal · Source: Hacker News · Time: 2026-12-04 22:37"
+        "date": "2026-12-05 00:56",
+        "displayDate": "2026-12-05 00:56",
+        "url": "https://twitter.com/jackyuan35/status/2128994871952462199",
+        "source": "Trusted news / community signal · Source: Hacker News · Time: 2026-12-05 00:56"
       },
       {
-        "id": "radar-d17ccbe73575",
+        "id": "radar-f0d7b2819d17",
         "kind": "radar",
-        "title": "How to control AI coding agents from your phone with Orca and Tailscale",
-        "summary": "Pasquale Pillitteri reports: How to control AI coding agents from your phone with Orca and Tailscale Pasquale Pillitteri",
+        "title": "Product Managers Can Open AI-Written Pull Requests. Engineers Still Control the Merge",
+        "summary": "KoreaTechDesk reports: Product Managers Can Open AI-Written Pull Requests.",
         "why": "This matters because AI-built apps and dashboards still need safety, review, testing, and cost control. Garett can turn this into a practical “safe vibe coding” lesson or service.",
         "action": "Create a safety checklist: dependency lock, secret scan, test run, screenshot proof, and rollback plan before accepting AI-generated code.",
         "category": "Coding / Vibe Coding Operations",
         "score": 100,
-        "date": "2026-12-04 21:04",
-        "displayDate": "2026-12-04 21:04",
-        "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPYmg3ZE1HQm9RSTBOdjNJdUszWDhKWlR3SkhfdWFlamNGTC1KZGlyVkVsZW5KT2hpWU5ZZ2JZNmtnZHhQWHBPSTJRS0lOR19ZWjNVS09rdF9YYkxMaXMyYUhOSHNmaXFsUElSYzZSWklNeW80NWtYTVRyeEZiSEVJcEgxZnhnWEowWFE",
-        "source": "News signal — verify before acting · Source: Pasquale Pillitteri · Time: 2026-12-04 21:04"
+        "date": "2026-12-05 00:36",
+        "displayDate": "2026-12-05 00:36",
+        "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1FcWctZzVKMElvMHFNVHgtMUdZLTV3T1F0ZklDbkJadHloRmdWWm00S0VXVWFQUU1VaVJEZnVfSU5BbzJ1THp3emdxQTlDSG9FcDFyQnpsbUc0OGZLMGRWdl8tTVVQSUN5OXlVOHN6MV9VQXhS",
+        "source": "News signal — verify before acting · Source: KoreaTechDesk · Time: 2026-12-05 00:36"
       },
       {
         "id": "radar-c1d1ef74e7d8",
@@ -73,18 +73,18 @@
         "source": "News signal — verify before acting · Source: EDN - Voice of the Engineer · Time: 2026-12-03 10:25"
       },
       {
-        "id": "radar-069578900c78",
+        "id": "radar-a6bdc5a67ca6",
         "kind": "radar",
-        "title": "V2Fun Hosts 3D AI Workshop at SIGGRAPH Asia 2026",
-        "summary": "El Paso Times is an education signal: AI use is becoming normal in learning environments, which creates room for practical, workflow-based teaching rather than abstract AI theory.",
+        "title": "Developer Uses Claude Code to Build 3D C64 Game in 6502 Assembly",
+        "summary": "MLQ.ai reports: Developer Uses Claude Code to Build 3D C64 Game in 6502 Assembly MLQ.ai",
         "why": "This connects directly to Garett's 3D/design teaching and client production work. The opportunity is not just showing a demo; it is teaching the pipeline judgment: cleanup, export, client handoff, and what is production-ready.",
         "action": "Pick one AI-generated asset and run a production test: geometry cleanup, materials, export, render, and client explanation. Screenshot each step for a class handout.",
         "category": "AI 3D / Creative Production",
         "score": 100,
-        "date": "2026-12-02 09:33",
-        "displayDate": "2026-12-02 09:33",
-        "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQMjhuMzJGVV93bGtjRUNxWVFRQjdUcGZSd3BNU3BoYnRoamVpTU1GenZ5Q1JIeGEtcG51R24xTHE5N2YySVFGYjVNdlZEMklCWEpPbzlzcnBKY2tPOE1jUFgtb1dUYWsxS1pLVHFwYXhIVXZuZlB3UV9CMlBydWVLbDVZLS05MVJGZzZKZnMxRktwRjI4Rm5CbzFEUlBycVBlN0xzMDdDRQ",
-        "source": "News signal — verify before acting · Source: El Paso Times · Time: 2026-12-02 09:33"
+        "date": "2026-12-05 02:09",
+        "displayDate": "2026-12-05 02:09",
+        "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOTXhjSkdUYVk3eVZVUGtwVTY5WGlnQVBnTXNaVUNEdFVfOTRCSEtGRVNpWFpRdWc5Q050OG5VWG9GdFpuWHVHX0w0S3FMbUxiMk5aSjRCQklzVDZQVXREbXNRcVRiY2d0Mk1OODd6WVdCbFVYVG5PenBtSHFMeEE1QWNMWjNrdUFkcnFNbkZ3",
+        "source": "News signal — verify before acting · Source: MLQ.ai · Time: 2026-12-05 02:09"
       },
       {
         "id": "radar-f23f66e7a4bf",
@@ -101,32 +101,32 @@
         "source": "News signal — verify before acting · Source: Yahoo Finance · Time: 2026-12-04 20:54"
       },
       {
-        "id": "radar-689095abc2d1",
+        "id": "radar-d17ccbe73575",
         "kind": "radar",
-        "title": "How partners use Lakebase Postgres branching on Azure Databricks",
-        "summary": "Databricks reports: How partners use Lakebase Postgres branching on Azure Databricks Databricks",
+        "title": "How to control AI coding agents from your phone with Orca and Tailscale",
+        "summary": "Pasquale Pillitteri reports: How to control AI coding agents from your phone with Orca and Tailscale Pasquale Pillitteri",
         "why": "This matters because AI-built apps and dashboards still need safety, review, testing, and cost control. Garett can turn this into a practical “safe vibe coding” lesson or service.",
         "action": "Create a safety checklist: dependency lock, secret scan, test run, screenshot proof, and rollback plan before accepting AI-generated code.",
         "category": "Coding / Vibe Coding Operations",
         "score": 100,
-        "date": "2026-12-04 18:24",
-        "displayDate": "2026-12-04 18:24",
-        "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNejcyNjhLdnlLQTd6anpvLUNsOEVKcUVmSnJwTm5KaW5pQTZ1cHFpc0I3MkFpLTItZWxIc2M2elV2U3p1RVNSREYwV2xEbi15Vjk1RnFsYXZNcG5lOUdWRU9pUmJUbWpEd3FYSThOVmFvc0taNmZYYkNJbkxBbU1QZGd5SE5XV0EybWR5TTZuYzBzdjBtYy1BVg",
-        "source": "News signal — verify before acting · Source: Databricks · Time: 2026-12-04 18:24"
+        "date": "2026-12-04 21:04",
+        "displayDate": "2026-12-04 21:04",
+        "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPYmg3ZE1HQm9RSTBOdjNJdUszWDhKWlR3SkhfdWFlamNGTC1KZGlyVkVsZW5KT2hpWU5ZZ2JZNmtnZHhQWHBPSTJRS0lOR19ZWjNVS09rdF9YYkxMaXMyYUhOSHNmaXFsUElSYzZSWklNeW80NWtYTVRyeEZiSEVJcEgxZnhnWEowWFE",
+        "source": "News signal — verify before acting · Source: Pasquale Pillitteri · Time: 2026-12-04 21:04"
       },
       {
-        "id": "radar-8792596a43ce",
+        "id": "radar-069578900c78",
         "kind": "radar",
-        "title": "Meshy Opens a Desktop AI Agent That Builds Printable Models",
-        "summary": "https://3dprinting.com/ reports: Meshy Opens a Desktop AI Agent That Builds Printable Models https://3dprinting.com/",
+        "title": "V2Fun Hosts 3D AI Workshop at SIGGRAPH Asia 2026",
+        "summary": "El Paso Times is an education signal: AI use is becoming normal in learning environments, which creates room for practical, workflow-based teaching rather than abstract AI theory.",
         "why": "This connects directly to Garett's 3D/design teaching and client production work. The opportunity is not just showing a demo; it is teaching the pipeline judgment: cleanup, export, client handoff, and what is production-ready.",
         "action": "Pick one AI-generated asset and run a production test: geometry cleanup, materials, export, render, and client explanation. Screenshot each step for a class handout.",
         "category": "AI 3D / Creative Production",
         "score": 100,
-        "date": "2026-12-01 10:43",
-        "displayDate": "2026-12-01 10:43",
-        "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQaG8zRzh4ODFKTzVhcDJGUmd4RTZCWWZvTGxEZWdIQm1ZWVVvVy1NeEJlYnQzQ3MtYXI2Z05EQVlPS24wRnB2T0lodVdaMUYzRUZKRXU2YlFzUk9GRGM3ekJZaHgtT3RJSHZkVklnODNUR1AwbnY4SkMzeG9icGJuRkpTSllGLWNiaVlUMDVsVGp4UQ",
-        "source": "News signal — verify before acting · Source: https://3dprinting.com/ · Time: 2026-12-01 10:43"
+        "date": "2026-12-02 09:33",
+        "displayDate": "2026-12-02 09:33",
+        "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQMjhuMzJGVV93bGtjRUNxWVFRQjdUcGZSd3BNU3BoYnRoamVpTU1GenZ5Q1JIeGEtcG51R24xTHE5N2YySVFGYjVNdlZEMklCWEpPbzlzcnBKY2tPOE1jUFgtb1dUYWsxS1pLVHFwYXhIVXZuZlB3UV9CMlBydWVLbDVZLS05MVJGZzZKZnMxRktwRjI4Rm5CbzFEUlBycVBlN0xzMDdDRQ",
+        "source": "News signal — verify before acting · Source: El Paso Times · Time: 2026-12-02 09:33"
       },
       {
         "id": "radar-6d7dc5fb9dbf",
@@ -167,8 +167,8 @@
         "state": "error",
         "schedule": "30 9 * * *",
         "lastStatus": "error",
-        "lastRun": "2026-12-04T11:58:32.662693+08:00",
-        "nextRun": "2026-12-05T09:30:00+08:00",
+        "lastRun": "2026-12-05T09:30:08.821270+08:00",
+        "nextRun": "2026-12-06T09:30:00+08:00",
         "message": "RuntimeError: Skipped to prevent unintended spend: global inference config drifted since this job was created (model 'gpt-5.6-terra' -> 'gpt-6-astra'), and this job is unpinned. No inference call was made. To run on the new config, pin it e"
       },
       {
@@ -200,8 +200,8 @@
         "state": "ok",
         "schedule": "15 9 * * *",
         "lastStatus": "ok",
-        "lastRun": "2026-12-04T11:47:20.362922+08:00",
-        "nextRun": "2026-12-05T09:15:00+08:00",
+        "lastRun": "2026-12-05T09:15:24.530343+08:00",
+        "nextRun": "2026-12-06T09:15:00+08:00",
         "message": "Unused: this no-agent job runs the SMTP delivery script only. It sends the latest unsent AI Everyday works tools briefing directly to garettwong@gmail.com using a fresh authenticat"
       },
       {
@@ -211,8 +211,8 @@
         "state": "ok",
         "schedule": "every 30m",
         "lastStatus": "ok",
-        "lastRun": "2026-12-05T08:40:05.896618+08:00",
-        "nextRun": "2026-12-05T09:40:06.245918+08:00",
+        "lastRun": "2026-12-05T10:16:08.591506+08:00",
+        "nextRun": "2026-12-05T11:16:08.979064+08:00",
         "message": "No recent error."
       },
       {
@@ -222,8 +222,8 @@
         "state": "ok",
         "schedule": "10 1-23/3 * * *",
         "lastStatus": "ok",
-        "lastRun": "2026-12-05T07:11:37.730947+08:00",
-        "nextRun": "2026-12-05T10:10:00+08:00",
+        "lastRun": "2026-12-05T10:11:28.925373+08:00",
+        "nextRun": "2026-12-05T13:10:00+08:00",
         "message": "You are Garett's Idea Inbox Harvester. Run autonomously every 2 hours; do not ask questions; do not create/update/remove cron jobs; do not email unless there is an error. Goal: pre"
       },
       {
@@ -233,8 +233,8 @@
         "state": "ok",
         "schedule": "every 2m",
         "lastStatus": "ok",
-        "lastRun": "2026-12-05T09:09:09.396486+08:00",
-        "nextRun": "2026-12-05T09:11:09.396486+08:00",
+        "lastRun": "2026-12-05T10:45:12.162211+08:00",
+        "nextRun": "2026-12-05T10:47:12.162211+08:00",
         "message": "unused"
       },
       {
@@ -244,8 +244,8 @@
         "state": "ok",
         "schedule": "30 1-23/3 * * *",
         "lastStatus": "ok",
-        "lastRun": "2026-12-05T07:30:30.757300+08:00",
-        "nextRun": "2026-12-05T10:30:00+08:00",
+        "lastRun": "2026-12-05T10:30:36.291792+08:00",
+        "nextRun": "2026-12-05T13:30:00+08:00",
         "message": "Collect OCC AI/news source material locally only. Do not email Garett directly. This job runs the local-only wrapper, which fetches Google News RSS + Hacker News signals and writes"
       },
       {
@@ -255,8 +255,8 @@
         "state": "ok",
         "schedule": "40 */3 * * *",
         "lastStatus": "ok",
-        "lastRun": "2026-12-05T06:43:48.519706+08:00",
-        "nextRun": "2026-12-05T09:40:00+08:00",
+        "lastRun": "2026-12-05T09:45:34.269571+08:00",
+        "nextRun": "2026-12-05T12:40:00+08:00",
         "message": "You are Garett's X AI Tools & Business Collector. Run autonomously; do not ask questions; do not create/update/remove cron jobs. Purpose: search X for AI/tools/workflows/business s"
       },
       {
@@ -315,7 +315,7 @@
         "message": "Search real X/Twitter posts using the x_search tool only. Do not use generic web search for this X job. Use at most 2 x_search calls total for this run. Return exactly 10 non-overl"
       }
     ],
-    "updatedAt": "2026-12-05T09:10:06.246918+08:00"
+    "updatedAt": "2026-12-05T10:46:08.979064+08:00"
   },
   "archive": {
     "sourceFile": "legacy-aicc-items.json",
