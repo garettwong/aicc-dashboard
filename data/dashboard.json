@@ -1,10 +1,10 @@
 {
   "meta": {
     "schema": "aicc-dashboard-v1",
-    "generatedAt": "2026-12-05T13:47:14+08:00",
+    "generatedAt": "2026-12-05T16:48:20+08:00",
     "sourceCount": 4,
     "dailySource": "2026-12-05_09-01-17.md",
-    "radarSource": "ai_opportunity_radar_20261205_133042.html",
+    "radarSource": "ai_opportunity_radar_20261205_163045.html",
     "legacyPolicy": "All preserved legacy records are included; archive cards load incrementally."
   },
   "today": {
@@ -14,21 +14,21 @@
     "items": []
   },
   "radar": {
-    "sourceFile": "ai_opportunity_radar_20261205_133042.html",
+    "sourceFile": "ai_opportunity_radar_20261205_163045.html",
     "items": [
       {
-        "id": "radar-f9f088ae5671",
+        "id": "radar-cf76808adcd8",
         "kind": "radar",
-        "title": "Show HN: Dani, a team of AI agents that works on your own computer",
-        "summary": "Hacker News reports: Hacker News discussion signal; points=2, comments=0.",
+        "title": "Experimenting with AI agents to make new browser engine from scratch",
+        "summary": "Hacker News reports: Hacker News discussion signal; points=1, comments=0.",
         "why": "This maps directly to Garett's AIOS / command-center direction: assistants with memory, tools, scheduled work, and human approval. It can become a personal productivity system or a client setup package.",
         "action": "Add one small AIOS workflow: inbox capture, task triage, daily board update, or scheduled report. Keep human approval before sending anything public.",
         "category": "Agents / Personal AIOS",
         "score": 43,
-        "date": "2026-12-05 05:14",
-        "displayDate": "2026-12-05 05:14",
-        "url": "https://dani.danlab.dev/",
-        "source": "Trusted news / community signal · Source: Hacker News · Time: 2026-12-05 05:14"
+        "date": "2026-12-05 08:07",
+        "displayDate": "2026-12-05 08:07",
+        "url": "https://news.ycombinator.com/item",
+        "source": "Trusted news / community signal · Source: Hacker News · Time: 2026-12-05 08:07"
       },
       {
         "id": "radar-f0d7b2819d17",
@@ -59,18 +59,18 @@
         "source": "News signal — verify before acting · Source: IBM · Time: 2026-12-01 02:43"
       },
       {
-        "id": "radar-cebdabbdef4a",
+        "id": "radar-d973d722c3a8",
         "kind": "radar",
-        "title": "Catch AI brand safety risks",
-        "summary": "Google Cloud is a current AI signal: Catch AI brand safety risks. Treat it as a lead to verify, not as final advice.",
+        "title": "SpaceX rebrands Cursor as ‘Grok Build,’ unifies AI coding products under Grok ecosystem",
+        "summary": "https://internationalfinance.com/ reports: SpaceX rebrands Cursor as ‘Grok Build,’ unifies AI coding products under Grok ecosystem https://internationalfinance.com/",
         "why": "This is a client-facing opportunity. Garett can package senior visual taste into repeatable critique, mockup, quotation, and presentation workflows for students or clients.",
         "action": "Create a before/after client visual audit: rough brief → improved hierarchy → final client-ready one-pager. Save it as a reusable template.",
         "category": "Design / Client Visual Workflow",
-        "score": 86,
-        "date": "2026-12-04 17:19",
-        "displayDate": "2026-12-04 17:19",
-        "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPZTFCeW9WdzRhOFB2SDFpc2gzWW1fSkRxVDJUX1JlU0ZuRlV1aUdjTkl5YmdiN1JHaEFkNFUtRGFaXzBVRzFWYmc1UktFMm1ha0pMaUFhODc1eVJ3bEd4Y19xSzVDWGF4YmhwNUU0bm5qOVR3V3NqQzV5ZDRDZmpkSw",
-        "source": "Official / vendor signal · Source: Google Cloud · Time: 2026-12-04 17:19"
+        "score": 100,
+        "date": "2026-12-03 09:26",
+        "displayDate": "2026-12-03 09:26",
+        "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPNTVNUUZWa3J0QUJnWG1vQnhrQ1JQYWtNLWVzN0U5LWQzLXpBRU9lVENaQWhJVk9wTVdScG5PdWZtbkpzSmNwT25TVGNSQ001VXdrTmpIUjFYb0FnOGxDXzdEZVRqTUF3ZlhfMWdTZExraWZRTE9xNjRrV0dGS3BqODRtVHU1UHpKUGd2VHNQTkk3VmxCM2N1cDJwQU9ZR0tJeHliWGFiZDh0MldzV0RkMWpwS0lkYUlPSld6UWpSbmZtTkYtbmc",
+        "source": "News signal — verify before acting · Source: https://internationalfinance.com/ · Time: 2026-12-03 09:26"
       },
       {
         "id": "radar-a6bdc5a67ca6",
@@ -87,18 +87,18 @@
         "source": "News signal — verify before acting · Source: MLQ.ai · Time: 2026-12-05 02:09"
       },
       {
-        "id": "radar-d17ccbe73575",
+        "id": "radar-1ca5e4506d75",
         "kind": "radar",
-        "title": "How to control AI coding agents from your phone with Orca and Tailscale",
-        "summary": "Pasquale Pillitteri reports: How to control AI coding agents from your phone with Orca and Tailscale Pasquale Pillitteri",
+        "title": "GNAT Foundry AI Safety Code: SPARK Formal Proof",
+        "summary": "explainx.ai reports: GNAT Foundry AI Safety Code: SPARK Formal Proof explainx.ai",
         "why": "This matters because AI-built apps and dashboards still need safety, review, testing, and cost control. Garett can turn this into a practical “safe vibe coding” lesson or service.",
         "action": "Create a safety checklist: dependency lock, secret scan, test run, screenshot proof, and rollback plan before accepting AI-generated code.",
         "category": "Coding / Vibe Coding Operations",
         "score": 100,
-        "date": "2026-12-04 21:04",
-        "displayDate": "2026-12-04 21:04",
-        "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPYmg3ZE1HQm9RSTBOdjNJdUszWDhKWlR3SkhfdWFlamNGTC1KZGlyVkVsZW5KT2hpWU5ZZ2JZNmtnZHhQWHBPSTJRS0lOR19ZWjNVS09rdF9YYkxMaXMyYUhOSHNmaXFsUElSYzZSWklNeW80NWtYTVRyeEZiSEVJcEgxZnhnWEowWFE",
-        "source": "News signal — verify before acting · Source: Pasquale Pillitteri · Time: 2026-12-04 21:04"
+        "date": "2026-12-05 00:00",
+        "displayDate": "2026-12-05 00:00",
+        "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOb2JEMEVuV2hvdW5lMU9EWWhaNF9pTDhEbk5KSjFnWFlVbGVfN25VLUFTbnlxUGVBd1NxS2pKdXhnZE1Hel90NVhER195WXI3YVhPNi1US0sxUDl0VDNUb0lCZ2VKb0EwQ0JIdmxFcmNzOTdwTUl2SjJJd0JrS1VRd0EyUkgzdk5EaXVUcVk0b2VMRTI4ZEE",
+        "source": "News signal — verify before acting · Source: explainx.ai · Time: 2026-12-05 00:00"
       },
       {
         "id": "radar-069578900c78",
@@ -115,6 +115,20 @@
         "source": "News signal — verify before acting · Source: El Paso Times · Time: 2026-12-02 09:33"
       },
       {
+        "id": "radar-cebdabbdef4a",
+        "kind": "radar",
+        "title": "Catch AI brand safety risks",
+        "summary": "Google Cloud is a current AI signal: Catch AI brand safety risks. Treat it as a lead to verify, not as final advice.",
+        "why": "This is a client-facing opportunity. Garett can package senior visual taste into repeatable critique, mockup, quotation, and presentation workflows for students or clients.",
+        "action": "Create a before/after client visual audit: rough brief → improved hierarchy → final client-ready one-pager. Save it as a reusable template.",
+        "category": "Design / Client Visual Workflow",
+        "score": 86,
+        "date": "2026-12-04 17:19",
+        "displayDate": "2026-12-04 17:19",
+        "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPZTFCeW9WdzRhOFB2SDFpc2gzWW1fSkRxVDJUX1JlU0ZuRlV1aUdjTkl5YmdiN1JHaEFkNFUtRGFaXzBVRzFWYmc1UktFMm1ha0pMaUFhODc1eVJ3bEd4Y19xSzVDWGF4YmhwNUU0bm5qOVR3V3NqQzV5ZDRDZmpkSw",
+        "source": "Official / vendor signal · Source: Google Cloud · Time: 2026-12-04 17:19"
+      },
+      {
         "id": "radar-266f60a70984",
         "kind": "radar",
         "title": "HR leaders have big AI ambitions, but execution and organizational change lag behind",
@@ -127,34 +141,6 @@
         "displayDate": "2026-12-02 04:09",
         "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPSUlpYW1fVWdYZjkyQVJqbkdfMmxvYldvVG45OF93c28zZWhBQ3hfa19GYnQ1MlZrTEJKckNoMnJiQlZWcHNsTDNuamR2aVY3OHVOMVNaS2xtV0hwVHJJaVFjNUZYb19icGdfLUNhODV4TUxnSU85NWx6d2NfbFBqOTBwVmRGS085ckpJZUU1SVd3aXlNRUFjRjhuNW5pNnZxeWpVV3lDa21YUG9nem43blVBcVBZUkUwV3RWdmtsVXRUUzDSAcMBQVVfeXFMT0lJaWFtX1VnWGY5MkFSam5HXzJsb2JXb1RuOThfd3NvM2VoQUN4X2tfRmJ0NTJWa0xCSnJDaDJyYkJWVnBzbEwzbmpkdmlWNzh1TjFTWktsbVdIcFRySWlRYzVGWG9fYnBnXy1DYTg1eE1MZ0lPOTVsendjX2xQajkwcFZkRktPOXJKSWVFNUlXd2l5TUVBY0Y4bjVuaTZ2cXlqVVd5Q2ttWFBvZ3puN25VQXFQWVJFMFd0VnZrbFV0VFMw",
         "source": "News signal — verify before acting · Source: Consultancy.eu · Time: 2026-12-02 04:09"
-      },
-      {
-        "id": "radar-bc3726d5a60f",
-        "kind": "radar",
-        "title": "Project Solas: Connecting AI coding with chip design resources - EDN",
-        "summary": "EDN - Voice of the Engineer reports: Project Solas: Connecting AI coding with chip design resources EDN - Voice of the Engineer",
-        "why": "This is a client-facing opportunity. Garett can package senior visual taste into repeatable critique, mockup, quotation, and presentation workflows for students or clients.",
-        "action": "Create a before/after client visual audit: rough brief → improved hierarchy → final client-ready one-pager. Save it as a reusable template.",
-        "category": "Design / Client Visual Workflow",
-        "score": 63,
-        "date": "2026-12-03 10:25",
-        "displayDate": "2026-12-03 10:25",
-        "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNYnB0T2tSMHpCdDRLbkR0T3ZqdGV4Z3M2Vllhb0pPMkxqeDZXSk5UVFhQY2FIQzVCQldWbWZ6NzNnLW13T2NOSnhRT056SjdVeEo0YzA3QVJJbDVGSjY4ajkyZmlSOEd0TXRPa2hEdkJBNUJXQzVBaHFPXzl2eFZYcHkzZ3NHcHdNakE",
-        "source": "News signal — verify before acting · Source: EDN - Voice of the Engineer · Time: 2026-12-03 10:25"
-      },
-      {
-        "id": "radar-c210460351cb",
-        "kind": "radar",
-        "title": "Show HN: Ferrow – a local-first Markdown vault with reversible AI agents",
-        "summary": "Hacker News reports: Hacker News discussion signal; points=1, comments=0.",
-        "why": "This maps directly to Garett's AIOS / command-center direction: assistants with memory, tools, scheduled work, and human approval. It can become a personal productivity system or a client setup package.",
-        "action": "Add one small AIOS workflow: inbox capture, task triage, daily board update, or scheduled report. Keep human approval before sending anything public.",
-        "category": "Agents / Personal AIOS",
-        "score": 43,
-        "date": "2026-12-05 02:36",
-        "displayDate": "2026-12-05 02:36",
-        "url": "https://ferrow.ai/",
-        "source": "Trusted news / community signal · Source: Hacker News · Time: 2026-12-05 02:36"
       }
     ]
   },
@@ -178,8 +164,8 @@
         "state": "ok",
         "schedule": "0 9-21/6 * * *",
         "lastStatus": "ok",
-        "lastRun": "2026-12-05T09:02:46.228165+08:00",
-        "nextRun": "2026-12-05T15:00:00+08:00",
+        "lastRun": "2026-12-05T15:01:11.208857+08:00",
+        "nextRun": "2026-12-05T21:00:00+08:00",
         "message": "You are Garett’s AI-tool filter and operator. Work from the local collectors/idea ledger, then send a Telegram push ONLY when there is a genuinely useful, verified tool or workflow"
       },
       {
@@ -211,8 +197,8 @@
         "state": "ok",
         "schedule": "every 30m",
         "lastStatus": "ok",
-        "lastRun": "2026-12-05T13:17:13.865655+08:00",
-        "nextRun": "2026-12-05T14:17:14.157656+08:00",
+        "lastRun": "2026-12-05T16:18:19.329378+08:00",
+        "nextRun": "2026-12-05T17:18:19.713105+08:00",
         "message": "No recent error."
       },
       {
@@ -222,8 +208,8 @@
         "state": "ok",
         "schedule": "10 1-23/3 * * *",
         "lastStatus": "ok",
-        "lastRun": "2026-12-05T13:11:36.805398+08:00",
-        "nextRun": "2026-12-05T16:10:00+08:00",
+        "lastRun": "2026-12-05T16:11:31.245759+08:00",
+        "nextRun": "2026-12-05T19:10:00+08:00",
         "message": "You are Garett's Idea Inbox Harvester. Run autonomously every 2 hours; do not ask questions; do not create/update/remove cron jobs; do not email unless there is an error. Goal: pre"
       },
       {
@@ -233,8 +219,8 @@
         "state": "ok",
         "schedule": "every 2m",
         "lastStatus": "ok",
-        "lastRun": "2026-12-05T13:45:16.976531+08:00",
-        "nextRun": "2026-12-05T13:47:16.976531+08:00",
+        "lastRun": "2026-12-05T16:45:22.988312+08:00",
+        "nextRun": "2026-12-05T16:50:19.705078+08:00",
         "message": "unused"
       },
       {
@@ -244,8 +230,8 @@
         "state": "ok",
         "schedule": "30 1-23/3 * * *",
         "lastStatus": "ok",
-        "lastRun": "2026-12-05T13:30:42.369747+08:00",
-        "nextRun": "2026-12-05T16:30:00+08:00",
+        "lastRun": "2026-12-05T16:30:45.323002+08:00",
+        "nextRun": "2026-12-05T19:30:00+08:00",
         "message": "Collect OCC AI/news source material locally only. Do not email Garett directly. This job runs the local-only wrapper, which fetches Google News RSS + Hacker News signals and writes"
       },
       {
@@ -255,8 +241,8 @@
         "state": "ok",
         "schedule": "40 */3 * * *",
         "lastStatus": "ok",
-        "lastRun": "2026-12-05T12:44:43.142601+08:00",
-        "nextRun": "2026-12-05T15:40:00+08:00",
+        "lastRun": "2026-12-05T15:45:07.372352+08:00",
+        "nextRun": "2026-12-05T18:40:00+08:00",
         "message": "You are Garett's X AI Tools & Business Collector. Run autonomously; do not ask questions; do not create/update/remove cron jobs. Purpose: search X for AI/tools/workflows/business s"
       },
       {
@@ -315,7 +301,7 @@
         "message": "Search real X/Twitter posts using the x_search tool only. Do not use generic web search for this X job. Use at most 2 x_search calls total for this run. Return exactly 10 non-overl"
       }
     ],
-    "updatedAt": "2026-12-05T13:47:14.158658+08:00"
+    "updatedAt": "2026-12-05T16:48:19.713105+08:00"
   },
   "archive": {
     "sourceFile": "legacy-aicc-items.json",
