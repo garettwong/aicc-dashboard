@@ -1,15 +1,15 @@
 {
   "meta": {
     "schema": "aicc-dashboard-v1",
-    "generatedAt": "2026-12-06T07:48:04+08:00",
+    "generatedAt": "2026-12-06T09:19:06+08:00",
     "sourceCount": 4,
-    "dailySource": "2026-12-05_09-01-17.md",
+    "dailySource": "2026-12-06_09-01-55.md",
     "radarSource": "ai_opportunity_radar_20261206_073032.html",
     "legacyPolicy": "All preserved legacy records are included; archive cards load incrementally."
   },
   "today": {
     "headline": "Nothing worth interrupting you for",
-    "subject": "AI Everyday works tools - 2026-12-05",
+    "subject": "AI Everyday works tools - 2026-12-06",
     "message": "The quiet screen is intentional. Hermes filtered the noise.",
     "items": []
   },
@@ -178,8 +178,8 @@
         "state": "ok",
         "schedule": "0 9-21/6 * * *",
         "lastStatus": "ok",
-        "lastRun": "2026-12-05T21:02:24.685824+08:00",
-        "nextRun": "2026-12-06T09:00:00+08:00",
+        "lastRun": "2026-12-06T09:03:18.059452+08:00",
+        "nextRun": "2026-12-06T15:00:00+08:00",
         "message": "You are Garett’s AI-tool filter and operator. Work from the local collectors/idea ledger, then send a Telegram push ONLY when there is a genuinely useful, verified tool or workflow"
       },
       {
@@ -189,8 +189,8 @@
         "state": "ok",
         "schedule": "0 9 * * *",
         "lastStatus": "ok",
-        "lastRun": "2026-12-05T09:01:17.631452+08:00",
-        "nextRun": "2026-12-06T09:00:00+08:00",
+        "lastRun": "2026-12-06T09:01:55.716498+08:00",
+        "nextRun": "2026-12-07T09:00:00+08:00",
         "message": "You are Garett’s daily AI scout. Do not begin with a generic web-news search. First mine an expert-curator network: Matthew Berman / Forward Future (https://forwardfuture.com/newsl"
       },
       {
@@ -200,8 +200,8 @@
         "state": "ok",
         "schedule": "15 9 * * *",
         "lastStatus": "ok",
-        "lastRun": "2026-12-05T09:15:24.530343+08:00",
-        "nextRun": "2026-12-06T09:15:00+08:00",
+        "lastRun": "2026-12-06T09:15:22.742635+08:00",
+        "nextRun": "2026-12-07T09:15:00+08:00",
         "message": "Unused: this no-agent job runs the SMTP delivery script only. It sends the latest unsent AI Everyday works tools briefing directly to garettwong@gmail.com using a fresh authenticat"
       },
       {
@@ -211,8 +211,8 @@
         "state": "ok",
         "schedule": "every 30m",
         "lastStatus": "ok",
-        "lastRun": "2026-12-06T07:18:03.602778+08:00",
-        "nextRun": "2026-12-06T08:18:03.908036+08:00",
+        "lastRun": "2026-12-06T08:49:06.135699+08:00",
+        "nextRun": "2026-12-06T09:49:06.550909+08:00",
         "message": "No recent error."
       },
       {
@@ -233,8 +233,8 @@
         "state": "ok",
         "schedule": "every 2m",
         "lastStatus": "ok",
-        "lastRun": "2026-12-06T07:45:06.961344+08:00",
-        "nextRun": "2026-12-06T07:50:03.902033+08:00",
+        "lastRun": "2026-12-06T09:18:09.449791+08:00",
+        "nextRun": "2026-12-06T09:20:09.449791+08:00",
         "message": "unused"
       },
       {
@@ -315,7 +315,7 @@
         "message": "Search real X/Twitter posts using the x_search tool only. Do not use generic web search for this X job. Use at most 2 x_search calls total for this run. Return exactly 10 non-overl"
       }
     ],
-    "updatedAt": "2026-12-06T07:48:03.909035+08:00"
+    "updatedAt": "2026-12-06T09:19:06.551909+08:00"
   },
   "archive": {
     "sourceFile": "legacy-aicc-items.json",
