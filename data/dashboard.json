@@ -1,10 +1,10 @@
 {
   "meta": {
     "schema": "aicc-dashboard-v1",
-    "generatedAt": "2026-12-09T04:56:38+08:00",
+    "generatedAt": "2026-12-09T07:57:44+08:00",
     "sourceCount": 4,
     "dailySource": "2026-12-08_09-03-04.md",
-    "radarSource": "ai_opportunity_radar_20261209_043056.html",
+    "radarSource": "ai_opportunity_radar_20261209_073105.html",
     "legacyPolicy": "All preserved legacy records are included; archive cards load incrementally."
   },
   "today": {
@@ -14,49 +14,49 @@
     "items": []
   },
   "radar": {
-    "sourceFile": "ai_opportunity_radar_20261209_043056.html",
+    "sourceFile": "ai_opportunity_radar_20261209_073105.html",
     "items": [
       {
-        "id": "radar-4158096b455a",
+        "id": "radar-e689b3406236",
         "kind": "radar",
-        "title": "AI safety can't wait—We need bold action now to protect the public",
-        "summary": "The Official Microsoft Blog reports: AI safety can't wait—We need bold action now to protect the public The Official Microsoft Blog",
+        "title": "Ask HN: Have you given up on privacy to use AI?",
+        "summary": "Hacker News is pointing to a governance signal: AI coding/agent tools are becoming security, privacy, and jurisdiction issues, not just productivity tools.",
         "why": "This maps directly to Garett's AIOS / command-center direction: assistants with memory, tools, scheduled work, and human approval. It can become a personal productivity system or a client setup package.",
         "action": "Add one small AIOS workflow: inbox capture, task triage, daily board update, or scheduled report. Keep human approval before sending anything public.",
         "category": "Agents / Personal AIOS",
-        "score": 46,
-        "date": "2026-12-08 12:07",
-        "displayDate": "2026-12-08 12:07",
-        "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE51VXVIVUdEVWw1SWtrRV90aXdqNEE1bGExanBwbDE5R1BPSDlTa3ZaVHg3UmRtb25HNG1NUmNyRnZpTnA3aWJENHhPMnlSdFJBSzFpR0tHWm9Xb0pDNGkzU2pJTU9ONFBwbjcyeFdfeVBtdw",
-        "source": "Official / vendor signal · Source: The Official Microsoft Blog · Time: 2026-12-08 12:07"
+        "score": 53,
+        "date": "2026-12-08 21:38",
+        "displayDate": "2026-12-08 21:38",
+        "url": "https://news.ycombinator.com/item",
+        "source": "Trusted news / community signal · Source: Hacker News · Time: 2026-12-08 21:38"
       },
       {
-        "id": "radar-27f7013694d9",
+        "id": "radar-8d1fbe24282e",
         "kind": "radar",
-        "title": "Muse Ember 1.1 improves coding and AI agents, free through December 15",
-        "summary": "9to5Mac reports: Muse Ember 1.1 improves coding and AI agents, free through December 15 9to5Mac",
+        "title": "Apollo finds 1% of AI coding-agent sessions caused 20% of mistake costs",
+        "summary": "MLQ.ai reports: Apollo finds 1% of AI coding-agent sessions caused 20% of mistake costs MLQ.ai",
         "why": "This matters because AI-built apps and dashboards still need safety, review, testing, and cost control. Garett can turn this into a practical “safe vibe coding” lesson or service.",
         "action": "Create a safety checklist: dependency lock, secret scan, test run, screenshot proof, and rollback plan before accepting AI-generated code.",
         "category": "Coding / Vibe Coding Operations",
         "score": 100,
-        "date": "2026-12-08 16:51",
-        "displayDate": "2026-12-08 16:51",
-        "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQYmlldzY5cGRSWm9oWkhVWkN2QXRrQnFHb282NjdOTlVJdXJNTlB1WXR5TUhDMEQzTm8wOU5BTVJOQmZfOHZOeDlqTk91NER6QjY3OG5VdlBISjY0TmFqaWVqTmIxMDB4bEV1RzVzNTdwM0RNaGxjT2QzaDc4c2NTdGZKR084VW9lZ1lmY2hMN0ZENUtLU1FFSmJZOFJ2R0YzWnFV",
-        "source": "News signal — verify before acting · Source: 9to5Mac · Time: 2026-12-08 16:51"
+        "date": "2026-12-08 20:45",
+        "displayDate": "2026-12-08 20:45",
+        "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNSVJ6MVgzaFlHLXUxZHpBQlB1OS1OY0F3X1pCWjZCUGFodlpJcjJ0WHhkb0dtOWFPaXA0eGFrbWMyQnRhcGNJMDhKeWFRcTMyTmU2NFUyQ2Q3TjJUUm5kSlFhOFV4d1pxSGxPZldEcUU2Z2VIQllZVFJOSWVMN0NVTm1KV3NIZ0hwckJlU3VQNlNaQWhi",
+        "source": "News signal — verify before acting · Source: MLQ.ai · Time: 2026-12-08 20:45"
       },
       {
-        "id": "radar-882282149cc2",
+        "id": "radar-9beae22f27ad",
         "kind": "radar",
-        "title": "AI agents expelled every cheat in a 100-agent Google DeepMind test",
-        "summary": "PPC Land reports: AI agents expelled every cheat in a 100-agent Google DeepMind test PPC Land",
+        "title": "Google DeepMind paper shows AI agents can police their own ranks",
+        "summary": "Crypto Briefing reports: Google DeepMind paper shows AI agents can police their own ranks Crypto Briefing",
         "why": "Model and infrastructure changes affect which tools are worth using, teaching, or buying. The practical value is model choice, local-vs-cloud decisions, and reliability for real workflows.",
         "action": "Mark whether this changes your default stack: cloud model, local model, image/3D tool, or coding agent. Test only one workflow before switching.",
         "category": "Models / Infrastructure",
         "score": 82,
-        "date": "2026-12-07 22:45",
-        "displayDate": "2026-12-07 22:45",
-        "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNcW95M00tZG9fdFJvYU42LVBRbWRGclZuTHAtNzhVdUY5Z3c0Qmg4cnRlN0FqX3oyVHBhVklocGFlenM2TDhhQnZ1cWs4QWQ1QWVUVG1lODJkTm5DbmsxOXhteWF5NEt5THhMdTVtNGJIRzU1ZUpnaFA5MnYtOVVuUEhfcGRuX2htOUxYTg",
-        "source": "News signal — verify before acting · Source: PPC Land · Time: 2026-12-07 22:45"
+        "date": "2026-12-08 04:19",
+        "displayDate": "2026-12-08 04:19",
+        "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9ncHZFc2FzcUdwbmNMNk1CTlVZV3RJXzB3WG83VFlwck4tTGEyOVFGRWVYWXRMZWtvV3ZFNFRiZmh5NWlFeTZvTzduaUpQSzB6Z29fdG5Gay1CT3AyQmoyQnBKb1IyWkJXTXI0TXp0aXJVUFU",
+        "source": "News signal — verify before acting · Source: Crypto Briefing · Time: 2026-12-08 04:19"
       },
       {
         "id": "radar-27908b411982",
@@ -87,18 +87,18 @@
         "source": "News signal — verify before acting · Source: VoxelMatters · Time: 2026-12-07 08:34"
       },
       {
-        "id": "radar-7cf2b3f48660",
+        "id": "radar-27f7013694d9",
         "kind": "radar",
-        "title": "Muse Ember 1.1: Pushing the Intelligence-Efficiency Frontier",
-        "summary": "Meta AI reports: Muse Ember 1.1: Pushing the Intelligence-Efficiency Frontier Meta AI",
+        "title": "Muse Ember 1.1 improves coding and AI agents, free through December 15",
+        "summary": "9to5Mac reports: Muse Ember 1.1 improves coding and AI agents, free through December 15 9to5Mac",
         "why": "This matters because AI-built apps and dashboards still need safety, review, testing, and cost control. Garett can turn this into a practical “safe vibe coding” lesson or service.",
         "action": "Create a safety checklist: dependency lock, secret scan, test run, screenshot proof, and rollback plan before accepting AI-generated code.",
         "category": "Coding / Vibe Coding Operations",
         "score": 100,
-        "date": "2026-12-08 15:58",
-        "displayDate": "2026-12-08 15:58",
-        "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE40d1BqOC05U1gtakRDZUFvaFFSM285T0FXTVEtRmxDMkNYOHI2UTBsd1k0MUF3a2lIcEU4LVhoVFp3UXhlN28wUHJrdXhYc2d3bWY5b3VCQQ",
-        "source": "Official / vendor signal · Source: Meta AI · Time: 2026-12-08 15:58"
+        "date": "2026-12-08 16:51",
+        "displayDate": "2026-12-08 16:51",
+        "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQYmlldzY5cGRSWm9oWkhVWkN2QXRrQnFHb282NjdOTlVJdXJNTlB1WXR5TUhDMEQzTm8wOU5BTVJOQmZfOHZOeDlqTk91NER6QjY3OG5VdlBISjY0TmFqaWVqTmIxMDB4bEV1RzVzNTdwM0RNaGxjT2QzaDc4c2NTdGZKR084VW9lZ1lmY2hMN0ZENUtLU1FFSmJZOFJ2R0YzWnFV",
+        "source": "News signal — verify before acting · Source: 9to5Mac · Time: 2026-12-08 16:51"
       },
       {
         "id": "radar-a1f11b8ed875",
@@ -115,46 +115,46 @@
         "source": "News signal — verify before acting · Source: News-Medical · Time: 2026-12-08 19:15"
       },
       {
-        "id": "radar-4da6b8153b6e",
+        "id": "radar-882282149cc2",
         "kind": "radar",
-        "title": "Meta Brings Muse AI Assistant to the EU, Upping Global Rivalry",
-        "summary": "Bloomberg.com reports: Meta Brings Muse AI Assistant to the EU, Upping Global Rivalry Bloomberg.com",
+        "title": "AI agents expelled every cheat in a 100-agent Google DeepMind test",
+        "summary": "PPC Land reports: AI agents expelled every cheat in a 100-agent Google DeepMind test PPC Land",
         "why": "Model and infrastructure changes affect which tools are worth using, teaching, or buying. The practical value is model choice, local-vs-cloud decisions, and reliability for real workflows.",
         "action": "Mark whether this changes your default stack: cloud model, local model, image/3D tool, or coding agent. Test only one workflow before switching.",
         "category": "Models / Infrastructure",
-        "score": 81,
-        "date": "2026-12-07 17:45",
-        "displayDate": "2026-12-07 17:45",
-        "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPQmpnTk5HbHJSOXpzSEU2bHN2WVdGUDRtYnFUVjJQaWVWaG5NX0RhWUVsYTFJY0tBdk9HdHBEVC1fVF9yTkRqbU1IREhrRlBJNWJsUjU5NmtucXdGYUs2MEUzTERUaFFfc04xWi1WWlY0Znd1VkFobVZyRnl1M3F5MktEU1psRnd2dlFOZXdmM0NtSFVvSG1yV3FCbVFKcmpDT3E5aDk3QW45cHllclVvd0pR",
-        "source": "Trusted news / community signal · Source: Bloomberg.com · Time: 2026-12-07 17:45"
+        "score": 82,
+        "date": "2026-12-07 22:45",
+        "displayDate": "2026-12-07 22:45",
+        "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNcW95M00tZG9fdFJvYU42LVBRbWRGclZuTHAtNzhVdUY5Z3c0Qmg4cnRlN0FqX3oyVHBhVklocGFlenM2TDhhQnZ1cWs4QWQ1QWVUVG1lODJkTm5DbmsxOXhteWF5NEt5THhMdTVtNGJIRzU1ZUpnaFA5MnYtOVVuUEhfcGRuX2htOUxYTg",
+        "source": "News signal — verify before acting · Source: PPC Land · Time: 2026-12-07 22:45"
       },
       {
-        "id": "radar-22142c6430fc",
+        "id": "radar-16f6f8c273c1",
         "kind": "radar",
-        "title": "Claude Design: Anthropic’s AI Design Tool Explained (Access, Pricing, Use Cases)",
-        "summary": "Fello AI reports: Claude Design: Anthropic’s AI Design Tool Explained (Access, Pricing, Use Cases) Fello AI",
+        "title": "Canva Is Betting Agentic AI Is the Future of Its Graphic Design",
+        "summary": "CNET reports: Canva Is Betting Agentic AI Is the Future of Its Graphic Design CNET",
         "why": "This is a client-facing opportunity. Garett can package senior visual taste into repeatable critique, mockup, quotation, and presentation workflows for students or clients.",
         "action": "Create a before/after client visual audit: rough brief → improved hierarchy → final client-ready one-pager. Save it as a reusable template.",
         "category": "Design / Client Visual Workflow",
-        "score": 60,
-        "date": "2026-12-04 08:00",
-        "displayDate": "2026-12-04 08:00",
-        "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1fc0tZNDF6a1pOV0dsbGxsUF9pNl9iNlBLd0NncTR4ZjVBYjNJLW9UZl9fRDBQdkJXR2dxclM5LTZHQjJFd3hkZnVhZFJCa096V0hBX1U4cw",
-        "source": "News signal — verify before acting · Source: Fello AI · Time: 2026-12-04 08:00"
+        "score": 71,
+        "date": "2026-12-08 18:00",
+        "displayDate": "2026-12-08 18:00",
+        "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPSlJLbEc4emEzV0VUdWsxdXBINGRSN3kxN1YxV0NaSmt5Si1GLUlwSHVaQXVRbEpyUUVCWm9ZUkZkLTg0amwxdXR4TzQxVWZNVkZkXzRQNDZGbVNFS0N2VWdqVjhrQjVEU293MjZna0ZjZGtHQmU4YkJuOExNTHpMMDRPcnhTd2pHOE1qeG5UOC1DZ1BhQjl5UjZSVGM3amZJMElxTXowdm83NnlCN0k0SU93",
+        "source": "Trusted news / community signal · Source: CNET · Time: 2026-12-08 18:00"
       },
       {
-        "id": "radar-d3e8c7235ec4",
+        "id": "radar-f693c342bfc4",
         "kind": "radar",
-        "title": "Show HN: Agent Commerce Ratings",
-        "summary": "Hacker News reports: Hacker News discussion signal; points=1, comments=0.",
+        "title": "Formal raises $35M to enforce least-privilege security for AI agents at the network layer",
+        "summary": "SiliconANGLE shows market money moving into this area. Treat it as demand evidence, then verify whether the product is useful for Garett’s teaching/client workflows.",
         "why": "This maps directly to Garett's AIOS / command-center direction: assistants with memory, tools, scheduled work, and human approval. It can become a personal productivity system or a client setup package.",
         "action": "Add one small AIOS workflow: inbox capture, task triage, daily board update, or scheduled report. Keep human approval before sending anything public.",
         "category": "Agents / Personal AIOS",
-        "score": 43,
-        "date": "2026-12-08 20:29",
-        "displayDate": "2026-12-08 20:29",
-        "url": "https://agentcommerceratings.com/",
-        "source": "Trusted news / community signal · Source: Hacker News · Time: 2026-12-08 20:29"
+        "score": 50,
+        "date": "2026-12-08 22:30",
+        "displayDate": "2026-12-08 22:30",
+        "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQN3FpWHh6ZFJaZU5KdlRGdUktVkV4M19QQUlwR1J5YzQxZUlSYlFtcDdCM1JlNFRnWlI1dDE0NS1Gb1lOVW1rdmRRdHdkblRTZFA5cnNodXRjOHZ6VFJUMFJlZjhncUFLS2ZqUkRENWNrUXJ4NnBGYkJERnU0S0VBOVZvMzR5QWNKblRpN3VxWWJ1TWd4T3VBdXdoSmU4UzVkY2p4SFJJcFk0ck9nazRFMDlXaDhxUXJHN0RBUmEzQWhWeG8",
+        "source": "News signal — verify before acting · Source: SiliconANGLE · Time: 2026-12-08 22:30"
       }
     ]
   },
@@ -211,8 +211,8 @@
         "state": "ok",
         "schedule": "every 30m",
         "lastStatus": "ok",
-        "lastRun": "2026-12-09T04:26:38.015415+08:00",
-        "nextRun": "2026-12-09T05:26:38.392900+08:00",
+        "lastRun": "2026-12-09T07:27:43.820624+08:00",
+        "nextRun": "2026-12-09T08:27:44.297593+08:00",
         "message": "No recent error."
       },
       {
@@ -222,8 +222,8 @@
         "state": "ok",
         "schedule": "10 1-23/3 * * *",
         "lastStatus": "ok",
-        "lastRun": "2026-12-09T04:11:49.117514+08:00",
-        "nextRun": "2026-12-09T07:10:00+08:00",
+        "lastRun": "2026-12-09T07:12:03.027703+08:00",
+        "nextRun": "2026-12-09T10:10:00+08:00",
         "message": "You are Garett's Idea Inbox Harvester. Run autonomously every 2 hours; do not ask questions; do not create/update/remove cron jobs; do not email unless there is an error. Goal: pre"
       },
       {
@@ -233,8 +233,8 @@
         "state": "ok",
         "schedule": "every 2m",
         "lastStatus": "ok",
-        "lastRun": "2026-12-09T04:55:41.447718+08:00",
-        "nextRun": "2026-12-09T04:57:41.447718+08:00",
+        "lastRun": "2026-12-09T07:55:47.485136+08:00",
+        "nextRun": "2026-12-09T07:57:47.485136+08:00",
         "message": "unused"
       },
       {
@@ -244,8 +244,8 @@
         "state": "ok",
         "schedule": "30 1-23/3 * * *",
         "lastStatus": "ok",
-        "lastRun": "2026-12-09T04:30:56.275347+08:00",
-        "nextRun": "2026-12-09T07:30:00+08:00",
+        "lastRun": "2026-12-09T07:31:05.761556+08:00",
+        "nextRun": "2026-12-09T10:30:00+08:00",
         "message": "Collect OCC AI/news source material locally only. Do not email Garett directly. This job runs the local-only wrapper, which fetches Google News RSS + Hacker News signals and writes"
       },
       {
@@ -255,8 +255,8 @@
         "state": "ok",
         "schedule": "40 */3 * * *",
         "lastStatus": "ok",
-        "lastRun": "2026-12-09T03:46:48.605907+08:00",
-        "nextRun": "2026-12-09T06:40:00+08:00",
+        "lastRun": "2026-12-09T06:46:02.200170+08:00",
+        "nextRun": "2026-12-09T09:40:00+08:00",
         "message": "You are Garett's X AI Tools & Business Collector. Run autonomously; do not ask questions; do not create/update/remove cron jobs. Purpose: search X for AI/tools/workflows/business s"
       },
       {
@@ -315,7 +315,7 @@
         "message": "Search real X/Twitter posts using the x_search tool only. Do not use generic web search for this X job. Use at most 2 x_search calls total for this run. Return exactly 10 non-overl"
       }
     ],
-    "updatedAt": "2026-12-09T04:56:38.392900+08:00"
+    "updatedAt": "2026-12-09T07:57:44.298096+08:00"
   },
   "archive": {
     "sourceFile": "legacy-aicc-items.json",
