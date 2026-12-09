@@ -1,10 +1,10 @@
 {
   "meta": {
     "schema": "aicc-dashboard-v1",
-    "generatedAt": "2026-12-09T19:33:20+08:00",
+    "generatedAt": "2026-12-09T22:34:30+08:00",
     "sourceCount": 4,
     "dailySource": "2026-12-09_09-02-20.md",
-    "radarSource": "ai_opportunity_radar_20261209_193042.html",
+    "radarSource": "ai_opportunity_radar_20261209_223052.html",
     "legacyPolicy": "All preserved legacy records are included; archive cards load incrementally."
   },
   "today": {
@@ -14,35 +14,35 @@
     "items": []
   },
   "radar": {
-    "sourceFile": "ai_opportunity_radar_20261209_193042.html",
+    "sourceFile": "ai_opportunity_radar_20261209_223052.html",
     "items": [
       {
-        "id": "radar-231d53743309",
+        "id": "radar-f8f6e99d569f",
         "kind": "radar",
-        "title": "Microsoft runs 1 million AI agents against 200,000 employees. Its security chief says frontier AI labs won’t win the cybersecurity battle.",
-        "summary": "MarketWatch reports: Microsoft runs 1 million AI agents against 200,000 employees.",
+        "title": "Show HN: Entity MCP for AI agents – schema, UI, and RLS/FLS, not raw SQL",
+        "summary": "Hacker News reports: Hacker News discussion signal; points=1, comments=0.",
         "why": "This maps directly to Garett's AIOS / command-center direction: assistants with memory, tools, scheduled work, and human approval. It can become a personal productivity system or a client setup package.",
         "action": "Add one small AIOS workflow: inbox capture, task triage, daily board update, or scheduled report. Keep human approval before sending anything public.",
         "category": "Agents / Personal AIOS",
-        "score": 50,
-        "date": "2026-12-09 11:08",
-        "displayDate": "2026-12-09 11:08",
-        "url": "https://news.google.com/rss/articles/CBMiigJBVV95cUxQUTdTdE1WVGpUOVJLcC1sQXVkamFPVWhoUXI5WWlVcDVybi1adkpvMHhUNEQtM1djVFlQZWJ4U0tKdFFYdFI1UXZ5c1dYTWFiamtHckRneVNPX1BCdlN6UV9DNE5TTHhJTEVBQXNVN1g4MTRwdmlmTE9KN3dqblZwRHgxWHRJU0lvWWNmR3RXanhQUVpUTWxNOWViMUpHZFFNMmtkeHlWSThjWGQySGdNUl9MZC05LUp1Qjg5eTczMGRsNFQ2YU1zZERiQU9fbkNDcGNIa0VPVG45WmhBc1FhUU85WEhubHhkOUhfcHN4WW9QS0dvVHFRRE5VTWRacldnMWx6S1Zhc0NKQQ",
-        "source": "News signal — verify before acting · Source: MarketWatch · Time: 2026-12-09 11:08"
+        "score": 59,
+        "date": "2026-12-09 14:05",
+        "displayDate": "2026-12-09 14:05",
+        "url": "https://github.com/yourappspace/yourappspace-mcp",
+        "source": "Trusted news / community signal · Source: Hacker News · Time: 2026-12-09 14:05"
       },
       {
-        "id": "radar-9b7445814e54",
+        "id": "radar-4102d1651657",
         "kind": "radar",
-        "title": "RawTrail: Open-source tool records what Claude Code does on a Mac",
-        "summary": "Help Net Security reports: RawTrail: Open-source tool records what Claude Code does on a Mac Help Net Security",
+        "title": "Show HN: ponytail-sec – security review skills for AI coding agents",
+        "summary": "Hacker News reports: Hacker News discussion signal; points=1, comments=0.",
         "why": "This matters because AI-built apps and dashboards still need safety, review, testing, and cost control. Garett can turn this into a practical “safe vibe coding” lesson or service.",
         "action": "Create a safety checklist: dependency lock, secret scan, test run, screenshot proof, and rollback plan before accepting AI-generated code.",
         "category": "Coding / Vibe Coding Operations",
-        "score": 100,
-        "date": "2026-12-09 07:00",
-        "displayDate": "2026-12-09 07:00",
-        "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNV0duYmpYTHFDQlZFWUVOTWkwUmRQcnZ5bEJUTUZmZUFJdEdpejZnR1JZTDZZOFItOWJsX3hYVUFtM3ZVanNZZGhkWHlhNHNZdjl1TkZudXFfdGIzX0VVRjBfUkJKM21qTDB1UGFjTl80T2YxWGkwVE5PUEwyNm8wV25xNA",
-        "source": "News signal — verify before acting · Source: Help Net Security · Time: 2026-12-09 07:00"
+        "score": 70,
+        "date": "2026-12-09 06:59",
+        "displayDate": "2026-12-09 06:59",
+        "url": "https://github.com/andypitcher/ponytail-sec",
+        "source": "Trusted news / community signal · Source: Hacker News · Time: 2026-12-09 06:59"
       },
       {
         "id": "radar-ade0e6ecd7f8",
@@ -59,18 +59,18 @@
         "source": "Official / vendor signal · Source: OpenAI · Time: 2026-12-08 20:21"
       },
       {
-        "id": "radar-27908b411982",
+        "id": "radar-16f6f8c273c1",
         "kind": "radar",
-        "title": "Nano Banana 3 brings precise creative control to your images",
-        "summary": "blog.google is pointing to a governance signal: AI coding/agent tools are becoming security, privacy, and jurisdiction issues, not just productivity tools.",
+        "title": "Canva Is Betting Agentic AI Is the Future of Its Graphic Design",
+        "summary": "CNET reports: Canva Is Betting Agentic AI Is the Future of Its Graphic Design CNET",
         "why": "This is a client-facing opportunity. Garett can package senior visual taste into repeatable critique, mockup, quotation, and presentation workflows for students or clients.",
         "action": "Create a before/after client visual audit: rough brief → improved hierarchy → final client-ready one-pager. Save it as a reusable template.",
         "category": "Design / Client Visual Workflow",
-        "score": 72,
-        "date": "2026-12-08 17:02",
-        "displayDate": "2026-12-08 17:02",
-        "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQUXZpWEZOV1B4U0txOEI0OU5venJSQXVPWG9fQ0lFNVBVYlBmOTBRd1dobm8tUy1wUERoS01wSkFKcmNJN2xVVmNYUWNOS2lXQWR5WEJhRUhFX21YR0RiN2NydXRoWE5iZW1DMmUwTVhmT2R0dmtXb2k2dmRqR1FBZFc3aHp3RGNjVTEwWkV0UQ",
-        "source": "Official / vendor signal · Source: blog.google · Time: 2026-12-08 17:02"
+        "score": 71,
+        "date": "2026-12-08 18:00",
+        "displayDate": "2026-12-08 18:00",
+        "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPSlJLbEc4emEzV0VUdWsxdXBINGRSN3kxN1YxV0NaSmt5Si1GLUlwSHVaQXVRbEpyUUVCWm9ZUkZkLTg0amwxdXR4TzQxVWZNVkZkXzRQNDZGbVNFS0N2VWdqVjhrQjVEU293MjZna0ZjZGtHQmU4YkJuOExNTHpMMDRPcnhTd2pHOE1qeG5UOC1DZ1BhQjl5UjZSVGM3amZJMElxTXowdm83NnlCN0k0SU93",
+        "source": "Trusted news / community signal · Source: CNET · Time: 2026-12-08 18:00"
       },
       {
         "id": "radar-4add19fa0b61",
@@ -85,20 +85,6 @@
         "displayDate": "2026-12-07 08:34",
         "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOMkRIRnpwU0wtWGVMZTVWN0o2S0EweTdYNHNNNjFSbjItZ0FYb1hlR2dyNkVHZDdQdVVoZ3hsMVYxRWxiT3I0QTB0MFE5aEtOOFczSXVvd2tCN0UzdWZxOC1CVXVJcjExN1ZwR1hLeXpGWkh3Z3JyVkhpVU52SFhOcU81N0kyNFZBTkRscHdQRVkzZDRZNGVsOXRxcmdZazZCU192LUtzTdIBywFBVV95cUxQRTVZXzFFajVKVktSYUsta3A0UnUxM1l4azdSQ056cFBzX2ZTS0RZZUhGaUo0dU9Rd2pfVzFkQmFqMF9FcGFIS0ZMdm5MRThhOHhIRkNJcnNQSU9TZm5CNkJkWllwck9RaEpUWWFPLTFGeEdTRDZ0cWVzSVJrM1ZfcWlURFBtSVlxQUQtRE54VnNaNDU4NnFmNlJ5amRPMnUyeXJocF81REhQbUE3Ui1qamZhcVVDT004eERHdDVPZDVfeHVHMUtkTENTOA",
         "source": "News signal — verify before acting · Source: VoxelMatters · Time: 2026-12-07 08:34"
-      },
-      {
-        "id": "radar-60335696da8f",
-        "kind": "radar",
-        "title": "Product showcase: Adversa AI AIDR platform stops coding agent damage, accelerates development",
-        "summary": "Help Net Security reports: Product showcase: Adversa AI AIDR platform stops coding agent damage, accelerates development Help Net Security",
-        "why": "This matters because AI-built apps and dashboards still need safety, review, testing, and cost control. Garett can turn this into a practical “safe vibe coding” lesson or service.",
-        "action": "Create a safety checklist: dependency lock, secret scan, test run, screenshot proof, and rollback plan before accepting AI-generated code.",
-        "category": "Coding / Vibe Coding Operations",
-        "score": 100,
-        "date": "2026-12-09 06:30",
-        "displayDate": "2026-12-09 06:30",
-        "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNdE9ZQmlnSkp1NTN0dkRLenN1X19yN3BjNmkzX0RWakRpLTRqTVk0Ym1DSHV2LUhEQXc1Q2dyU2F3cm96NUQtQTRPaDF6Z0Z3bkJpV2daNXJhdGdrdFNBSUtzaVg0eGdLQUFMM3Rsc3dMRUo3Yzd1X25TeEJJajVJTVNHMGNEMmVxTVdPV2J3",
-        "source": "News signal — verify before acting · Source: Help Net Security · Time: 2026-12-09 06:30"
       },
       {
         "id": "radar-b93631eebbb4",
@@ -129,32 +115,46 @@
         "source": "News signal — verify before acting · Source: Computer Graphics World · Time: 2026-12-08 19:27"
       },
       {
-        "id": "radar-16f6f8c273c1",
+        "id": "radar-d0642fb554c7",
         "kind": "radar",
-        "title": "Canva Is Betting Agentic AI Is the Future of Its Graphic Design",
-        "summary": "CNET reports: Canva Is Betting Agentic AI Is the Future of Its Graphic Design CNET",
+        "title": "Show HN: openapi-mcp-gateway – OpenAPI to MCP with per-client OAuth scopes",
+        "summary": "Hacker News reports: Hacker News discussion signal; points=2, comments=0.",
         "why": "This is a client-facing opportunity. Garett can package senior visual taste into repeatable critique, mockup, quotation, and presentation workflows for students or clients.",
         "action": "Create a before/after client visual audit: rough brief → improved hierarchy → final client-ready one-pager. Save it as a reusable template.",
         "category": "Design / Client Visual Workflow",
-        "score": 71,
-        "date": "2026-12-08 18:00",
-        "displayDate": "2026-12-08 18:00",
-        "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPSlJLbEc4emEzV0VUdWsxdXBINGRSN3kxN1YxV0NaSmt5Si1GLUlwSHVaQXVRbEpyUUVCWm9ZUkZkLTg0amwxdXR4TzQxVWZNVkZkXzRQNDZGbVNFS0N2VWdqVjhrQjVEU293MjZna0ZjZGtHQmU4YkJuOExNTHpMMDRPcnhTd2pHOE1qeG5UOC1DZ1BhQjl5UjZSVGM3amZJMElxTXowdm83NnlCN0k0SU93",
-        "source": "Trusted news / community signal · Source: CNET · Time: 2026-12-08 18:00"
+        "score": 69,
+        "date": "2026-12-09 13:40",
+        "displayDate": "2026-12-09 13:40",
+        "url": "https://github.com/mroops0111/openapi-mcp-gateway",
+        "source": "Trusted news / community signal · Source: Hacker News · Time: 2026-12-09 13:40"
       },
       {
-        "id": "radar-bb257263af11",
+        "id": "radar-f8227a017655",
         "kind": "radar",
-        "title": "Trust in Autonomous AI Agents Starts With Validation",
-        "summary": "BankInfoSecurity is pointing to a governance signal: AI coding/agent tools are becoming security, privacy, and jurisdiction issues, not just productivity tools.",
+        "title": "CIA Creates Secretive Unit to Brief OpenAI, Anthropic, Google, Meta and Elon Musk’s SpaceXSI on China’s AI Advances and Espionage Threats: Report",
+        "summary": "TradingView reports: CIA Creates Secretive Unit to Brief OpenAI, Anthropic, Google, Meta and Elon Musk’s SpaceXSI on China’s AI Advances and Espionage Threats: Report TradingView",
+        "why": "This matters because AI-built apps and dashboards still need safety, review, testing, and cost control. Garett can turn this into a practical “safe vibe coding” lesson or service.",
+        "action": "Create a safety checklist: dependency lock, secret scan, test run, screenshot proof, and rollback plan before accepting AI-generated code.",
+        "category": "Coding / Vibe Coding Operations",
+        "score": 64,
+        "date": "2026-12-09 07:36",
+        "displayDate": "2026-12-09 07:36",
+        "url": "https://news.google.com/rss/articles/CBMipwJBVV95cUxOdk8zWXJuWTR4RExGXzFtdER1aW90eWN2eFRnYWVIOElPQUV2TEEtVDNmTFpzaWstYV9ub1Jxd3JnWkxlOENiNVdqMEdDeU1vZ191SzhEVWkyVGFBaU1reFlNaURtSl81MVBuVF8ya01MY0Z2OUV4V1RGQ2RleU0wWnVtMVlLc20wVDdQNFVaX1JocDZVZzVkOThlUElFTms2NjJTNDJpWnZOTHp5Q0dWd1djd2xzbmVZcXB4cEppeHIxdmtvYURvMlc4SXVDYWZWSGdPRUxmdzg3YUVfZ1JHdkxzRGM5QUxBYTk2cm1Jek1PZWtscFVIWjZuWTVFbXpGcUwyY0pNajQtdDFjUmZUQzVDd2pjeWFybXp2akFlc3piQXpIOXZN",
+        "source": "News signal — verify before acting · Source: TradingView · Time: 2026-12-09 07:36"
+      },
+      {
+        "id": "radar-f35956221f63",
+        "kind": "radar",
+        "title": "Microsoft’s AI safety framework treats AI agents as insider risks",
+        "summary": "Help Net Security reports: Microsoft’s AI safety framework treats AI agents as insider risks Help Net Security",
         "why": "This maps directly to Garett's AIOS / command-center direction: assistants with memory, tools, scheduled work, and human approval. It can become a personal productivity system or a client setup package.",
         "action": "Add one small AIOS workflow: inbox capture, task triage, daily board update, or scheduled report. Keep human approval before sending anything public.",
         "category": "Agents / Personal AIOS",
         "score": 50,
-        "date": "2026-12-09 08:25",
-        "displayDate": "2026-12-09 08:25",
-        "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOTXZ4aTJ0SHJPX1BwQTVac3JfOGRHZ0tPU0QxaC1FOGE3X0VDcWZHZ3AxMFFMb1paNUlGX1RPU2lKM3RXc3V3V2tyTDRWSTVLMVNuYUJMVVljUld5eDgxZG01WFhQTGlIYVpnNkVpRkZ4VEk2b3l1WnNjeEhObEd3bDl0aVAtWnpURU9GT0QtRlBBZw",
-        "source": "News signal — verify before acting · Source: BankInfoSecurity · Time: 2026-12-09 08:25"
+        "date": "2026-12-09 07:30",
+        "displayDate": "2026-12-09 07:30",
+        "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNRlVaUjRWU2x1aEQ3VmJtM016WWdGQlRRX2NFcjI4cElQeERuWFRfcDZ4SkVxT2dZRS1zNHdnX3BGUVBfOUxsQU1ESHVRRnU4dkZQRWd2MlpQQUJuNTk0a2pFWjNDcF9RWDZkMW42Z2E2X1d0RE93azdiOVVfd1NxaGpTcHNoUEJjTjkw",
+        "source": "News signal — verify before acting · Source: Help Net Security · Time: 2026-12-09 07:30"
       }
     ]
   },
@@ -178,8 +178,8 @@
         "state": "ok",
         "schedule": "0 9-21/6 * * *",
         "lastStatus": "ok",
-        "lastRun": "2026-12-09T15:01:56.646032+08:00",
-        "nextRun": "2026-12-09T21:00:00+08:00",
+        "lastRun": "2026-12-09T21:03:57.168752+08:00",
+        "nextRun": "2026-12-10T09:00:00+08:00",
         "message": "You are Garett’s AI-tool filter and operator. Work from the local collectors/idea ledger, then send a Telegram push ONLY when there is a genuinely useful, verified tool or workflow"
       },
       {
@@ -211,8 +211,8 @@
         "state": "ok",
         "schedule": "every 30m",
         "lastStatus": "ok",
-        "lastRun": "2026-12-09T19:03:19.604369+08:00",
-        "nextRun": "2026-12-09T20:03:19.971901+08:00",
+        "lastRun": "2026-12-09T22:04:29.356056+08:00",
+        "nextRun": "2026-12-09T23:04:29.787452+08:00",
         "message": "No recent error."
       },
       {
@@ -222,8 +222,8 @@
         "state": "ok",
         "schedule": "10 1-23/3 * * *",
         "lastStatus": "ok",
-        "lastRun": "2026-12-09T19:12:15.577319+08:00",
-        "nextRun": "2026-12-09T22:10:00+08:00",
+        "lastRun": "2026-12-09T22:11:46.126651+08:00",
+        "nextRun": "2026-12-10T01:10:00+08:00",
         "message": "You are Garett's Idea Inbox Harvester. Run autonomously every 2 hours; do not ask questions; do not create/update/remove cron jobs; do not email unless there is an error. Goal: pre"
       },
       {
@@ -233,8 +233,8 @@
         "state": "ok",
         "schedule": "every 2m",
         "lastStatus": "ok",
-        "lastRun": "2026-12-09T19:30:23.121442+08:00",
-        "nextRun": "2026-12-09T19:35:19.964552+08:00",
+        "lastRun": "2026-12-09T22:32:33.491465+08:00",
+        "nextRun": "2026-12-09T22:34:33.491465+08:00",
         "message": "unused"
       },
       {
@@ -244,8 +244,8 @@
         "state": "ok",
         "schedule": "30 1-23/3 * * *",
         "lastStatus": "ok",
-        "lastRun": "2026-12-09T19:30:43.065531+08:00",
-        "nextRun": "2026-12-09T22:30:00+08:00",
+        "lastRun": "2026-12-09T22:30:52.992708+08:00",
+        "nextRun": "2026-12-10T01:30:00+08:00",
         "message": "Collect OCC AI/news source material locally only. Do not email Garett directly. This job runs the local-only wrapper, which fetches Google News RSS + Hacker News signals and writes"
       },
       {
@@ -255,8 +255,8 @@
         "state": "ok",
         "schedule": "40 */3 * * *",
         "lastStatus": "ok",
-        "lastRun": "2026-12-09T18:44:32.353941+08:00",
-        "nextRun": "2026-12-09T21:40:00+08:00",
+        "lastRun": "2026-12-09T21:46:13.785599+08:00",
+        "nextRun": "2026-12-10T00:40:00+08:00",
         "message": "You are Garett's X AI Tools & Business Collector. Run autonomously; do not ask questions; do not create/update/remove cron jobs. Purpose: search X for AI/tools/workflows/business s"
       },
       {
@@ -315,7 +315,7 @@
         "message": "Search real X/Twitter posts using the x_search tool only. Do not use generic web search for this X job. Use at most 2 x_search calls total for this run. Return exactly 10 non-overl"
       }
     ],
-    "updatedAt": "2026-12-09T19:33:19.971901+08:00"
+    "updatedAt": "2026-12-09T22:34:29.788455+08:00"
   },
   "archive": {
     "sourceFile": "legacy-aicc-items.json",
