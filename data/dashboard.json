@@ -1,10 +1,10 @@
 {
   "meta": {
     "schema": "aicc-dashboard-v1",
-    "generatedAt": "2026-12-10T13:52:44+08:00",
+    "generatedAt": "2026-12-10T16:53:48+08:00",
     "sourceCount": 4,
     "dailySource": "2026-12-10_09-01-50.md",
-    "radarSource": "ai_opportunity_radar_20261210_133101.html",
+    "radarSource": "ai_opportunity_radar_20261210_163105.html",
     "legacyPolicy": "All preserved legacy records are included; archive cards load incrementally."
   },
   "today": {
@@ -14,13 +14,13 @@
     "items": []
   },
   "radar": {
-    "sourceFile": "ai_opportunity_radar_20261210_133101.html",
+    "sourceFile": "ai_opportunity_radar_20261210_163105.html",
     "items": [
       {
         "id": "radar-4d7e2d19ecbe",
         "kind": "radar",
         "title": "Finding doom loops in agents' memory in the AI Village",
-        "summary": "Hacker News reports: Hacker News discussion signal; points=1, comments=0.",
+        "summary": "Hacker News reports: Hacker News discussion signal; points=2, comments=0.",
         "why": "This maps directly to Garett's AIOS / command-center direction: assistants with memory, tools, scheduled work, and human approval. It can become a personal productivity system or a client setup package.",
         "action": "Add one small AIOS workflow: inbox capture, task triage, daily board update, or scheduled report. Keep human approval before sending anything public.",
         "category": "Agents / Personal AIOS",
@@ -31,7 +31,7 @@
         "source": "Trusted news / community signal · Source: Hacker News · Time: 2026-12-10 04:29"
       },
       {
-        "id": "radar-766ca1102f6d",
+        "id": "radar-4a04a00fb389",
         "kind": "radar",
         "title": "JetBrains opens early access for Slack-based AI coding agent Kite",
         "summary": "TechGig reports: JetBrains opens early access for Slack-based AI coding agent Kite TechGig",
@@ -39,10 +39,10 @@
         "action": "Create a safety checklist: dependency lock, secret scan, test run, screenshot proof, and rollback plan before accepting AI-generated code.",
         "category": "Coding / Vibe Coding Operations",
         "score": 100,
-        "date": "2026-12-10 02:31",
-        "displayDate": "2026-12-10 02:31",
-        "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQYU5OT21VVmxOMUhGSkMwN1JJUVA0dU5BNENBQUYzVmFKUFppVVpKN1RGYko1dkpfNzNyd1phTnRlOUliTFhtcUtOWkk4eTVQR3lWU2YybGFuaGZ2YWcxY3E2enFhSmZPdHZUYXZSdEtfVEk3QmpOejV5eDJra1B0cjBCMjc0d0VFV2ZITmVrZ09VbjNSdGVsU2hDd1ZHWFlJTGxXblpLbnRVSl9NMzlSR0lmczZRWW5UYWZ0cmxlY0hKazlfamhyQ0lYamxIZUV5UW5hejNVdjh2TGNQcXZ3NWJ30gGrAUFVX3lxTE5PdkVQYXN0VUdyZFlCUjRhSV9xS3A0TmlBeERWekxQQS1jczJmMzE4V0ZBMjBmYUJFemNNbU13RHZ4a3hCeWVWMlZFSVVIOVdvUFhQRFFBTzdVcnhoYTVFZ1BlQ1BtenFURm1LQTAwVFhncFBzQWo2dGIwcjZVdHdmV216a3llX0ItcFNyTVNBbm9jVjRLa1FVTkliQUVIYnVoQnhfeVh5dWEySQ",
-        "source": "News signal — verify before acting · Source: TechGig · Time: 2026-12-10 02:31"
+        "date": "2026-12-10 07:07",
+        "displayDate": "2026-12-10 07:07",
+        "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOZ21GOHFzZU1lZWpBeno3MGlTZndUNVdpUlNQRmZQRVlEOGlRU2VwaEgyQnFQa1Jpdl9CQmdnNVhsX1c4ZXItYUNwSjBtaDBqeEdad1FsLWJuNmhMSlVvVjQwekIxOHNyakt3ZEZpeUpTcHFnOVJTXzZOQzE4YnUtdU9vRXlhYTN3cmktZ1NacWxSeGFnYUVSVFFQdWkzTDVoN1pnV0Vn0gGrAUFVX3lxTE5PdkVQYXN0VUdyZFlCUjRhSV9xS3A0TmlBeERWekxQQS1jczJmMzE4V0ZBMjBmYUJFemNNbU13RHZ4a3hCeWVWMlZFSVVIOVdvUFhQRFFBTzdVcnhoYTVFZ1BlQ1BtenFURm1LQTAwVFhncFBzQWo2dGIwcjZVdHdmV216a3llX0ItcFNyTVNBbm9jVjRLa1FVTkliQUVIYnVoQnhfeVh5dWEySQ",
+        "source": "News signal — verify before acting · Source: TechGig · Time: 2026-12-10 07:07"
       },
       {
         "id": "radar-ade0e6ecd7f8",
@@ -59,18 +59,18 @@
         "source": "Official / vendor signal · Source: OpenAI · Time: 2026-12-08 20:21"
       },
       {
-        "id": "radar-d7a1effafa50",
+        "id": "radar-16f6f8c273c1",
         "kind": "radar",
-        "title": "How Mazda and OpenAI are rethinking automotive design with Astra",
-        "summary": "OpenAI reports: How Mazda and OpenAI are rethinking automotive design with Astra OpenAI",
+        "title": "Canva Is Betting Agentic AI Is the Future of Its Graphic Design",
+        "summary": "CNET reports: Canva Is Betting Agentic AI Is the Future of Its Graphic Design CNET",
         "why": "This is a client-facing opportunity. Garett can package senior visual taste into repeatable critique, mockup, quotation, and presentation workflows for students or clients.",
         "action": "Create a before/after client visual audit: rough brief → improved hierarchy → final client-ready one-pager. Save it as a reusable template.",
         "category": "Design / Client Visual Workflow",
-        "score": 68,
-        "date": "2026-12-09 16:33",
-        "displayDate": "2026-12-09 16:33",
-        "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9BVVN5MFNJMHVscndtV1JyYXVXZDZvdHZGczFoRmNMSGV3UzhwbEk2Z2hCeUlPOTZGMFZiV3FxOWlsMGZqMzlGaU1HTmVTcnI0SlVSbVltWU1UUG0zVlZkYUNMUzZpWGRtNG1OMnRQTQ",
-        "source": "Official / vendor signal · Source: OpenAI · Time: 2026-12-09 16:33"
+        "score": 71,
+        "date": "2026-12-08 18:00",
+        "displayDate": "2026-12-08 18:00",
+        "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPSlJLbEc4emEzV0VUdWsxdXBINGRSN3kxN1YxV0NaSmt5Si1GLUlwSHVaQXVRbEpyUUVCWm9ZUkZkLTg0amwxdXR4TzQxVWZNVkZkXzRQNDZGbVNFS0N2VWdqVjhrQjVEU293MjZna0ZjZGtHQmU4YkJuOExNTHpMMDRPcnhTd2pHOE1qeG5UOC1DZ1BhQjl5UjZSVGM3amZJMElxTXowdm83NnlCN0k0SU93",
+        "source": "Trusted news / community signal · Source: CNET · Time: 2026-12-08 18:00"
       },
       {
         "id": "radar-b7d84fed654e",
@@ -85,20 +85,6 @@
         "displayDate": "2026-12-09 18:20",
         "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNUUdhbFVzaTk5NVN6MHFnWDNKTHVLREQ1Y25LVm1tWVRFUXA3ZU1CX0NtUG5scjU4b1BRcTdnWEQ0TDNRMHpGQ3c2TEVYUWVtSV8zTksxbGlaRVIycjNEdW54dnVXTEtna243Ymx3cTB6TFlyZHBEem54ZlJxZmd6Szl1NXZXa2pkWnlfdmcyUWhaU211LUg1YXBtd3owdEcwZ1R1MW54WUhidw",
         "source": "News signal — verify before acting · Source: Databricks · Time: 2026-12-09 18:20"
-      },
-      {
-        "id": "radar-04ffa6a034e3",
-        "kind": "radar",
-        "title": "Free – Agent to find job, practise and coach",
-        "summary": "Hacker News reports: Hacker News discussion signal; points=1, comments=0.",
-        "why": "This is a direct signal for workshops, course modules, client audits, or freelance service offers. The key is turning the news into one clear offer with proof and pricing.",
-        "action": "Turn it into a micro-offer: target audience, pain point, 20-minute demo, deliverable, price range, and proof needed before selling.",
-        "category": "Teaching / Consulting Opportunity",
-        "score": 43,
-        "date": "2026-12-10 02:02",
-        "displayDate": "2026-12-10 02:02",
-        "url": "https://prepin.ai/",
-        "source": "Trusted news / community signal · Source: Hacker News · Time: 2026-12-10 02:02"
       },
       {
         "id": "radar-8a9bb227cdb5",
@@ -129,32 +115,46 @@
         "source": "News signal — verify before acting · Source: VoxelMatters · Time: 2026-12-07 08:34"
       },
       {
-        "id": "radar-b93631eebbb4",
+        "id": "radar-892ca33eb1c1",
         "kind": "radar",
-        "title": "How Cisco’s comms team got employees past the AI agent launch",
-        "summary": "Ragan Communications flags a new tool/workflow candidate. The useful question is not “is it cool?” but whether it can become a repeatable class demo, client service, or AIOS module.",
+        "title": "As Google launches its AI agent ‘minis,’ Meta’s Muse comes to Messenger",
+        "summary": "TechCrunch flags a new tool/workflow candidate. The useful question is not “is it cool?” but whether it can become a repeatable class demo, client service, or AIOS module.",
         "why": "Model and infrastructure changes affect which tools are worth using, teaching, or buying. The practical value is model choice, local-vs-cloud decisions, and reliability for real workflows.",
         "action": "Mark whether this changes your default stack: cloud model, local model, image/3D tool, or coding agent. Test only one workflow before switching.",
         "category": "Models / Infrastructure",
-        "score": 96,
-        "date": "2026-12-09 11:00",
-        "displayDate": "2026-12-09 11:00",
-        "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1uSEtKamt2V3JKcDQxZmZ4ZEF0cVg4LWlGX2o0XzZGYzJSem16SzFGQVZMQzNpNDQ0V0JjdE9QVmlZZXBZcHpDZUp6Nk1GT2lGQmRiM0tWUmt6TUxJUmE4TWRn",
-        "source": "News signal — verify before acting · Source: Ragan Communications · Time: 2026-12-09 11:00"
+        "score": 87,
+        "date": "2026-12-09 17:50",
+        "displayDate": "2026-12-09 17:50",
+        "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNOS1BQ0pBbFFJb04zckdMMk9TeWxjbkJpUUhGbkFCQlhsYUFUVUk1R3hLY2gySGhJSkdKR2FiczRTQjBnTE0xaFM2NUlkSDNMQ3NOZWNVWkdXVGtZY0wzWHBPNXEtTnVnM2ljam9YYWtYYnBUNTJ2Z0pTaURoRWcyd0NtbGtiMkdQaGpObWhnYkhXUVExN3RZd3NuLThNam9OcGkwdw",
+        "source": "Trusted news / community signal · Source: TechCrunch · Time: 2026-12-09 17:50"
       },
       {
-        "id": "radar-0930e55c2a61",
+        "id": "radar-d7a1effafa50",
         "kind": "radar",
-        "title": "Xage Security raises $65M to protect critical infrastructure and AI agents",
-        "summary": "SiliconANGLE shows market money moving into this area. Treat it as demand evidence, then verify whether the product is useful for Garett’s teaching/client workflows.",
+        "title": "How Mazda and OpenAI are rethinking automotive design with Astra",
+        "summary": "OpenAI reports: How Mazda and OpenAI are rethinking automotive design with Astra OpenAI",
+        "why": "This is a client-facing opportunity. Garett can package senior visual taste into repeatable critique, mockup, quotation, and presentation workflows for students or clients.",
+        "action": "Create a before/after client visual audit: rough brief → improved hierarchy → final client-ready one-pager. Save it as a reusable template.",
+        "category": "Design / Client Visual Workflow",
+        "score": 68,
+        "date": "2026-12-09 16:33",
+        "displayDate": "2026-12-09 16:33",
+        "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9BVVN5MFNJMHVscndtV1JyYXVXZDZvdHZGczFoRmNMSGV3UzhwbEk2Z2hCeUlPOTZGMFZiV3FxOWlsMGZqMzlGaU1HTmVTcnI0SlVSbVltWU1UUG0zVlZkYUNMUzZpWGRtNG1OMnRQTQ",
+        "source": "Official / vendor signal · Source: OpenAI · Time: 2026-12-09 16:33"
+      },
+      {
+        "id": "radar-4e14cc77acd8",
+        "kind": "radar",
+        "title": "Just 7% of organizations using AI agents can track, stop and identify them",
+        "summary": "Help Net Security reports: Just 7% of organizations using AI agents can track, stop and identify them Help Net Security",
         "why": "This maps directly to Garett's AIOS / command-center direction: assistants with memory, tools, scheduled work, and human approval. It can become a personal productivity system or a client setup package.",
         "action": "Add one small AIOS workflow: inbox capture, task triage, daily board update, or scheduled report. Keep human approval before sending anything public.",
         "category": "Agents / Personal AIOS",
         "score": 50,
-        "date": "2026-12-09 22:24",
-        "displayDate": "2026-12-09 22:24",
-        "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOUVlZbHB6RXk4N1lCdS1MOFdiVEJBSmN0Z1QzdFZQWl9OYjFFMkVEbUpNVk53SGhGNnZpQTNiSFBFTUxCaXNQS2kxTVU2RkJuWXNpQ1VhTFNYQjFrU2V5UTRnQWQtcFhsbm0yR1U0bjk1alMyd2JPNlA1WXJNWnF2aEE3b2hmU2h4T1A1c2ZpY29HWnlBdVdhVUFiMWV3YTM2YUdMb1VyV0UxaS1oOG9n",
-        "source": "News signal — verify before acting · Source: SiliconANGLE · Time: 2026-12-09 22:24"
+        "date": "2026-12-10 05:30",
+        "displayDate": "2026-12-10 05:30",
+        "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9jamNhZ3ozOTRWUDh5MHBQLUNsYVMyQ3pmdUFsQ2tOalBtU09lYUZIN2xTNXVhQXRIajlmWW5pcUtFbEZjemhqb08yUU4ycXctWENsdDdMRDZYMzVTODJwYnpLcWJ4ZDdnQUp5ZnJWQ19rcjdka1djTA",
+        "source": "News signal — verify before acting · Source: Help Net Security · Time: 2026-12-10 05:30"
       }
     ]
   },
@@ -178,8 +178,8 @@
         "state": "ok",
         "schedule": "0 9-21/6 * * *",
         "lastStatus": "ok",
-        "lastRun": "2026-12-10T09:03:52.433938+08:00",
-        "nextRun": "2026-12-10T15:00:00+08:00",
+        "lastRun": "2026-12-10T15:01:41.909546+08:00",
+        "nextRun": "2026-12-10T21:00:00+08:00",
         "message": "You are Garett’s AI-tool filter and operator. Work from the local collectors/idea ledger, then send a Telegram push ONLY when there is a genuinely useful, verified tool or workflow"
       },
       {
@@ -211,8 +211,8 @@
         "state": "ok",
         "schedule": "every 30m",
         "lastStatus": "ok",
-        "lastRun": "2026-12-10T13:22:43.940212+08:00",
-        "nextRun": "2026-12-10T14:22:44.086904+08:00",
+        "lastRun": "2026-12-10T16:23:48.459720+08:00",
+        "nextRun": "2026-12-10T17:23:48.618307+08:00",
         "message": "No recent error."
       },
       {
@@ -222,8 +222,8 @@
         "state": "ok",
         "schedule": "10 1-23/3 * * *",
         "lastStatus": "ok",
-        "lastRun": "2026-12-10T13:11:40.638865+08:00",
-        "nextRun": "2026-12-10T16:10:00+08:00",
+        "lastRun": "2026-12-10T16:11:48.380945+08:00",
+        "nextRun": "2026-12-10T19:10:00+08:00",
         "message": "You are Garett's Idea Inbox Harvester. Run autonomously every 2 hours; do not ask questions; do not create/update/remove cron jobs; do not email unless there is an error. Goal: pre"
       },
       {
@@ -233,8 +233,8 @@
         "state": "ok",
         "schedule": "every 2m",
         "lastStatus": "ok",
-        "lastRun": "2026-12-10T13:49:47.629253+08:00",
-        "nextRun": "2026-12-10T13:54:44.080369+08:00",
+        "lastRun": "2026-12-10T16:52:52.008636+08:00",
+        "nextRun": "2026-12-10T16:54:52.008636+08:00",
         "message": "unused"
       },
       {
@@ -244,8 +244,8 @@
         "state": "ok",
         "schedule": "30 1-23/3 * * *",
         "lastStatus": "ok",
-        "lastRun": "2026-12-10T13:31:01.913817+08:00",
-        "nextRun": "2026-12-10T16:30:00+08:00",
+        "lastRun": "2026-12-10T16:31:05.499221+08:00",
+        "nextRun": "2026-12-10T19:30:00+08:00",
         "message": "Collect OCC AI/news source material locally only. Do not email Garett directly. This job runs the local-only wrapper, which fetches Google News RSS + Hacker News signals and writes"
       },
       {
@@ -255,8 +255,8 @@
         "state": "ok",
         "schedule": "40 */3 * * *",
         "lastStatus": "ok",
-        "lastRun": "2026-12-10T12:44:44.021606+08:00",
-        "nextRun": "2026-12-10T15:40:00+08:00",
+        "lastRun": "2026-12-10T15:46:15.241061+08:00",
+        "nextRun": "2026-12-10T18:40:00+08:00",
         "message": "You are Garett's X AI Tools & Business Collector. Run autonomously; do not ask questions; do not create/update/remove cron jobs. Purpose: search X for AI/tools/workflows/business s"
       },
       {
@@ -315,7 +315,7 @@
         "message": "Search real X/Twitter posts using the x_search tool only. Do not use generic web search for this X job. Use at most 2 x_search calls total for this run. Return exactly 10 non-overl"
       }
     ],
-    "updatedAt": "2026-12-10T13:52:44.086904+08:00"
+    "updatedAt": "2026-12-10T16:53:48.618810+08:00"
   },
   "archive": {
     "sourceFile": "legacy-aicc-items.json",
