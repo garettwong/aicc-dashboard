@@ -1,10 +1,10 @@
 {
   "meta": {
     "schema": "aicc-dashboard-v1",
-    "generatedAt": "2026-12-10T09:20:37+08:00",
+    "generatedAt": "2026-12-10T10:51:39+08:00",
     "sourceCount": 4,
     "dailySource": "2026-12-10_09-01-50.md",
-    "radarSource": "ai_opportunity_radar_20261210_073123.html",
+    "radarSource": "ai_opportunity_radar_20261210_103055.html",
     "legacyPolicy": "All preserved legacy records are included; archive cards load incrementally."
   },
   "today": {
@@ -14,7 +14,7 @@
     "items": []
   },
   "radar": {
-    "sourceFile": "ai_opportunity_radar_20261210_073123.html",
+    "sourceFile": "ai_opportunity_radar_20261210_103055.html",
     "items": [
       {
         "id": "radar-0930e55c2a61",
@@ -31,32 +31,46 @@
         "source": "News signal — verify before acting · Source: SiliconANGLE · Time: 2026-12-09 22:24"
       },
       {
-        "id": "radar-a1ea996a4e5a",
+        "id": "radar-8a9bb227cdb5",
         "kind": "radar",
-        "title": "AI Coding Agents Choose Quantum-Vulnerable Cryptography in 67% of Encryption Tests",
-        "summary": "OX Security reports: AI Coding Agents Choose Quantum-Vulnerable Cryptography in 67% of Encryption Tests OX Security",
+        "title": "How to Optimize AI Coding Costs: Lessons From inDrive’s Engineering Playbook",
+        "summary": "HackerNoon reports: How to Optimize AI Coding Costs: Lessons From inDrive’s Engineering Playbook HackerNoon",
         "why": "This matters because AI-built apps and dashboards still need safety, review, testing, and cost control. Garett can turn this into a practical “safe vibe coding” lesson or service.",
         "action": "Create a safety checklist: dependency lock, secret scan, test run, screenshot proof, and rollback plan before accepting AI-generated code.",
         "category": "Coding / Vibe Coding Operations",
         "score": 100,
-        "date": "2026-12-09 20:05",
-        "displayDate": "2026-12-09 20:05",
-        "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPY3VwOXR4Z0tCaDMxSWZrOGtlVTFrWGpPQmNRc0FubUVzOEVzdE1GZHZHWlJPWTN2YkluZDhWTFR1R0ZRZGNDVXYzNl9EWk56SlNhWllteFV0eHZIeVYwQ1pBQ0VIY0dZbFoyRVBPMDcwXy15QWs3TUpCMEVUUmVfMTBaRG5QdzZEQi02cWFTMUNrNlBzVVV2YkZRdm5xMHZHT1dZNUNPQmp3RS1uRmRWSQ",
-        "source": "News signal — verify before acting · Source: OX Security · Time: 2026-12-09 20:05"
+        "date": "2026-12-10 01:10",
+        "displayDate": "2026-12-10 01:10",
+        "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNNmFWYlhFQzNvbDRWaGRaeWZNekp3NmxMM19qRzdNejRaZDM1WmEtWWJ2VUFPV1JRTHNuTldCUF9fTU9uX05mV3VWTU81blBfQ3lqa05YZFZPNFdxNXZhN1d5VEtWM1MzS0l1Nmx4akM2MnpyQjI2QlBhbUtDckFWY3Jhem1xanlJYU42MGlZRmlMVE9CNmZYSndYdlJUQQ",
+        "source": "News signal — verify before acting · Source: HackerNoon · Time: 2026-12-10 01:10"
       },
       {
-        "id": "radar-ade0e6ecd7f8",
+        "id": "radar-b93631eebbb4",
         "kind": "radar",
-        "title": "Update-aware reasoning in an internal OpenAI model",
-        "summary": "OpenAI reports: Update-aware reasoning in an internal OpenAI model OpenAI",
+        "title": "How Cisco’s comms team got employees past the AI agent launch",
+        "summary": "Ragan Communications flags a new tool/workflow candidate. The useful question is not “is it cool?” but whether it can become a repeatable class demo, client service, or AIOS module.",
         "why": "Model and infrastructure changes affect which tools are worth using, teaching, or buying. The practical value is model choice, local-vs-cloud decisions, and reliability for real workflows.",
         "action": "Mark whether this changes your default stack: cloud model, local model, image/3D tool, or coding agent. Test only one workflow before switching.",
         "category": "Models / Infrastructure",
-        "score": 98,
-        "date": "2026-12-08 20:21",
-        "displayDate": "2026-12-08 20:21",
-        "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE96eTFFakR6YzlFZlhGRGhPR2syazZRSEI4QVEwd2FlZDNlYVYwZ2JsLS00WVo2MTZCTjd6M1RKMVR0OUlRbmNBNVNORkd3QmdTaG1fWHByQTlqVC04NnFMbGZ6SlV4b252anlN",
-        "source": "Official / vendor signal · Source: OpenAI · Time: 2026-12-08 20:21"
+        "score": 96,
+        "date": "2026-12-09 11:00",
+        "displayDate": "2026-12-09 11:00",
+        "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1uSEtKamt2V3JKcDQxZmZ4ZEF0cVg4LWlGX2o0XzZGYzJSem16SzFGQVZMQzNpNDQ0V0JjdE9QVmlZZXBZcHpDZUp6Nk1GT2lGQmRiM0tWUmt6TUxJUmE4TWRn",
+        "source": "News signal — verify before acting · Source: Ragan Communications · Time: 2026-12-09 11:00"
+      },
+      {
+        "id": "radar-e526a6c05a9d",
+        "kind": "radar",
+        "title": "Lomenett: Open-source, offline-by-design USB hardware password manager",
+        "summary": "Hacker News reports: Hacker News discussion signal; points=2, comments=0.",
+        "why": "This is a client-facing opportunity. Garett can package senior visual taste into repeatable critique, mockup, quotation, and presentation workflows for students or clients.",
+        "action": "Create a before/after client visual audit: rough brief → improved hierarchy → final client-ready one-pager. Save it as a reusable template.",
+        "category": "Design / Client Visual Workflow",
+        "score": 37,
+        "date": "2026-12-10 01:18",
+        "displayDate": "2026-12-10 01:18",
+        "url": "https://github.com/SidKook/lomenett",
+        "source": "Trusted news / community signal · Source: Hacker News · Time: 2026-12-10 01:18"
       },
       {
         "id": "radar-b7d84fed654e",
@@ -73,32 +87,32 @@
         "source": "News signal — verify before acting · Source: Databricks · Time: 2026-12-09 18:20"
       },
       {
-        "id": "radar-ec7d4a7174a3",
+        "id": "radar-04ffa6a034e3",
         "kind": "radar",
-        "title": "How reusable guardrails can help enterprises deploy AI agents faster",
-        "summary": "CIO highlights the risk side of agent work: autonomous tools need permission limits, rollback plans, logs, and human approval before touching production systems.",
+        "title": "Free – Agent to find job, practise and coach",
+        "summary": "Hacker News reports: Hacker News discussion signal; points=1, comments=0.",
         "why": "This is a direct signal for workshops, course modules, client audits, or freelance service offers. The key is turning the news into one clear offer with proof and pricing.",
         "action": "Turn it into a micro-offer: target audience, pain point, 20-minute demo, deliverable, price range, and proof needed before selling.",
         "category": "Teaching / Consulting Opportunity",
-        "score": 38,
-        "date": "2026-12-09 19:27",
-        "displayDate": "2026-12-09 19:27",
-        "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPT0tmbWcyYTZxSGtqM0V2aTZ0bi12UUlRSGFEN0E1Z0hEeEdiTmwtc01fWHJZdUhiaC1sSGlGSTEzTFBIZFRRZ0JpRzRmdFI3NmRmTWNwcEt1Ymp3YmdHcGlTSmFvdDJfWkF6RTJ3dktsWDJMVWkxNXVicXlUcERxUjY2djJmaWNqMEFtek5NNUV0TnVNYU5hU1RYQzZRNjZPLXVFME5BbDZ3U3pHUFE",
-        "source": "News signal — verify before acting · Source: CIO · Time: 2026-12-09 19:27"
+        "score": 43,
+        "date": "2026-12-10 02:02",
+        "displayDate": "2026-12-10 02:02",
+        "url": "https://prepin.ai/",
+        "source": "Trusted news / community signal · Source: Hacker News · Time: 2026-12-10 02:02"
       },
       {
-        "id": "radar-81a0d0791e01",
+        "id": "radar-345928663cab",
         "kind": "radar",
-        "title": "How the Growing Adoption of Open-Weight LLM Models Impacts AI-Enabled Coding",
-        "summary": "Communications of the ACM reports: How the Growing Adoption of Open-Weight LLM Models Impacts AI-Enabled Coding Communications of the ACM",
+        "title": "Security flaw in Kong Model Context Protocol server exposes AI coding assistants",
+        "summary": "SC Media reports: Security flaw in Kong Model Context Protocol server exposes AI coding assistants SC Media",
         "why": "This matters because AI-built apps and dashboards still need safety, review, testing, and cost control. Garett can turn this into a practical “safe vibe coding” lesson or service.",
         "action": "Create a safety checklist: dependency lock, secret scan, test run, screenshot proof, and rollback plan before accepting AI-generated code.",
         "category": "Coding / Vibe Coding Operations",
         "score": 100,
-        "date": "2026-12-09 19:04",
-        "displayDate": "2026-12-09 19:04",
-        "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOVi11Mzl1eXlfcGxYb1ZIOHdwbU1SaGh3UlJjMFRRcG1ua2lOWjhFenVrWEdULWFYejNadjRxcDE2Zy05SG9wQmlxc3RrZUhRdnFZUU5wZVpKSWFtTnY1NzZ3YVVCWkFkWnJBNlo2VzNqMUt5NURCQXNlR1F4aVprQVYzQl9NbUdySUQxTEZlWlZXS0tITnA0TTJnS0RXNWQtV2pXNW1R",
-        "source": "News signal — verify before acting · Source: Communications of the ACM · Time: 2026-12-09 19:04"
+        "date": "2026-12-10 01:01",
+        "displayDate": "2026-12-10 01:01",
+        "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNNE10UEJseGd3TF9TTmNsdi1vZzI0NzBLT2lOWm5wX1pzQnZid05VbmVVSVRwd09tYXpSRkNiRF9JTHVMRzRCaHZLWDlob3cyY3lpeXk1VWc0aFgzckE4SEhpMF9UU1JRaUFQcjA1RUxVdFZfQUtmWGdyb0d1S0kzbFBKUUczOHlWREZ6RDJRQkdNejB0dlFVR3JCRk1LU0JybjJjcGxNQU80eHNEc2xZ",
+        "source": "News signal — verify before acting · Source: SC Media · Time: 2026-12-10 01:01"
       },
       {
         "id": "radar-4add19fa0b61",
@@ -129,18 +143,18 @@
         "source": "Trusted news / community signal · Source: TechCrunch · Time: 2026-12-09 17:50"
       },
       {
-        "id": "radar-2d22c96fba9f",
+        "id": "radar-7e983b2f39e5",
         "kind": "radar",
-        "title": "One Does Not Simply Panic About Agentic AI",
+        "title": "Show HN: I built a trading terminal style FIRE simulation suite",
         "summary": "Hacker News reports: Hacker News discussion signal; points=1, comments=0.",
         "why": "This maps directly to Garett's AIOS / command-center direction: assistants with memory, tools, scheduled work, and human approval. It can become a personal productivity system or a client setup package.",
         "action": "Add one small AIOS workflow: inbox capture, task triage, daily board update, or scheduled report. Keep human approval before sending anything public.",
         "category": "Agents / Personal AIOS",
         "score": 43,
-        "date": "2026-12-09 19:59",
-        "displayDate": "2026-12-09 19:59",
-        "url": "https://isc.sans.edu/diary/33582",
-        "source": "Trusted news / community signal · Source: Hacker News · Time: 2026-12-09 19:59"
+        "date": "2026-12-10 01:18",
+        "displayDate": "2026-12-10 01:18",
+        "url": "https://nixieterminal.com/",
+        "source": "Trusted news / community signal · Source: Hacker News · Time: 2026-12-10 01:18"
       }
     ]
   },
@@ -153,8 +167,8 @@
         "state": "error",
         "schedule": "30 9 * * *",
         "lastStatus": "error",
-        "lastRun": "2026-12-09T09:30:49.963777+08:00",
-        "nextRun": "2026-12-10T09:30:00+08:00",
+        "lastRun": "2026-12-10T09:30:40.462218+08:00",
+        "nextRun": "2026-12-11T09:30:00+08:00",
         "message": "RuntimeError: Skipped to prevent unintended spend: global inference config drifted since this job was created (model 'gpt-5.6-terra' -> 'gpt-6-astra'), and this job is unpinned. No inference call was made. To run on the new config, pin it e"
       },
       {
@@ -197,8 +211,8 @@
         "state": "ok",
         "schedule": "every 30m",
         "lastStatus": "ok",
-        "lastRun": "2026-12-10T08:50:36.485336+08:00",
-        "nextRun": "2026-12-10T09:50:36.902161+08:00",
+        "lastRun": "2026-12-10T10:21:39.418830+08:00",
+        "nextRun": "2026-12-10T11:21:39.642854+08:00",
         "message": "No recent error."
       },
       {
@@ -208,8 +222,8 @@
         "state": "ok",
         "schedule": "10 1-23/3 * * *",
         "lastStatus": "ok",
-        "lastRun": "2026-12-10T07:13:08.146356+08:00",
-        "nextRun": "2026-12-10T10:10:00+08:00",
+        "lastRun": "2026-12-10T10:14:17.025159+08:00",
+        "nextRun": "2026-12-10T13:10:00+08:00",
         "message": "You are Garett's Idea Inbox Harvester. Run autonomously every 2 hours; do not ask questions; do not create/update/remove cron jobs; do not email unless there is an error. Goal: pre"
       },
       {
@@ -219,8 +233,8 @@
         "state": "ok",
         "schedule": "every 2m",
         "lastStatus": "ok",
-        "lastRun": "2026-12-10T09:19:40.381973+08:00",
-        "nextRun": "2026-12-10T09:21:40.381973+08:00",
+        "lastRun": "2026-12-10T10:49:42.970413+08:00",
+        "nextRun": "2026-12-10T10:51:42.970413+08:00",
         "message": "unused"
       },
       {
@@ -230,8 +244,8 @@
         "state": "ok",
         "schedule": "30 1-23/3 * * *",
         "lastStatus": "ok",
-        "lastRun": "2026-12-10T07:31:28.648503+08:00",
-        "nextRun": "2026-12-10T10:30:00+08:00",
+        "lastRun": "2026-12-10T10:30:55.406151+08:00",
+        "nextRun": "2026-12-10T13:30:00+08:00",
         "message": "Collect OCC AI/news source material locally only. Do not email Garett directly. This job runs the local-only wrapper, which fetches Google News RSS + Hacker News signals and writes"
       },
       {
@@ -241,8 +255,8 @@
         "state": "ok",
         "schedule": "40 */3 * * *",
         "lastStatus": "ok",
-        "lastRun": "2026-12-10T06:48:27.585906+08:00",
-        "nextRun": "2026-12-10T09:40:00+08:00",
+        "lastRun": "2026-12-10T09:46:10.802314+08:00",
+        "nextRun": "2026-12-10T12:40:00+08:00",
         "message": "You are Garett's X AI Tools & Business Collector. Run autonomously; do not ask questions; do not create/update/remove cron jobs. Purpose: search X for AI/tools/workflows/business s"
       },
       {
@@ -301,7 +315,7 @@
         "message": "Search real X/Twitter posts using the x_search tool only. Do not use generic web search for this X job. Use at most 2 x_search calls total for this run. Return exactly 10 non-overl"
       }
     ],
-    "updatedAt": "2026-12-10T09:20:36.902161+08:00"
+    "updatedAt": "2026-12-10T10:51:39.642854+08:00"
   },
   "archive": {
     "sourceFile": "legacy-aicc-items.json",
