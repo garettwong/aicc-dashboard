@@ -1,10 +1,10 @@
 {
   "meta": {
     "schema": "aicc-dashboard-v1",
-    "generatedAt": "2026-12-12T22:37:16+08:00",
+    "generatedAt": "2026-12-13T01:39:28+08:00",
     "sourceCount": 4,
     "dailySource": "2026-12-12_09-03-00.md",
-    "radarSource": "ai_opportunity_radar_20261212_223039.html",
+    "radarSource": "ai_opportunity_radar_20261213_013047.html",
     "legacyPolicy": "All preserved legacy records are included; archive cards load incrementally."
   },
   "today": {
@@ -14,7 +14,7 @@
     "items": []
   },
   "radar": {
-    "sourceFile": "ai_opportunity_radar_20261212_223039.html",
+    "sourceFile": "ai_opportunity_radar_20261213_013047.html",
     "items": [
       {
         "id": "radar-adc0a2e681dd",
@@ -87,18 +87,18 @@
         "source": "News signal — verify before acting · Source: VoxelMatters · Time: 2026-12-07 08:34"
       },
       {
-        "id": "radar-f49d673bc860",
+        "id": "radar-a80f37c2c503",
         "kind": "radar",
-        "title": "Ask HN: Anyone using Agentic AI for business networking?",
-        "summary": "Hacker News reports: Hacker News discussion signal; points=2, comments=0.",
+        "title": "Real-world business test shows leading AI agents still cannot turn a profit",
+        "summary": "The Decoder reports: Real-world business test shows leading AI agents still cannot turn a profit The Decoder",
         "why": "This is a direct signal for workshops, course modules, client audits, or freelance service offers. The key is turning the news into one clear offer with proof and pricing.",
         "action": "Turn it into a micro-offer: target audience, pain point, 20-minute demo, deliverable, price range, and proof needed before selling.",
         "category": "Teaching / Consulting Opportunity",
-        "score": 43,
-        "date": "2026-12-12 10:06",
-        "displayDate": "2026-12-12 10:06",
-        "url": "https://news.ycombinator.com/item",
-        "source": "Trusted news / community signal · Source: Hacker News · Time: 2026-12-12 10:06"
+        "score": 38,
+        "date": "2026-12-12 11:58",
+        "displayDate": "2026-12-12 11:58",
+        "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQRDdDY0hoV21yMGZPdDBucFlxRmczMmUxNUVRUHRraTB1ZXk4UmZpVnY3NW1wMUFFd2loMk14UTBVcjBOUms1YVdSZkpIaTVTUUtGRExpQjdZdTBuRFFnYzViUUNINjNEMDJMVnp2a2RmRkFhWGdFQ3J2Uk9GY1JpRlhsWV93clNkaHhQbG53aWZBY1liRUd0ajA5aVlMU0NRc1ZtMTVMa29MekI3ZHB3TUlmczY",
+        "source": "News signal — verify before acting · Source: The Decoder · Time: 2026-12-12 11:58"
       },
       {
         "id": "radar-a7791a878fcb",
@@ -211,8 +211,8 @@
         "state": "ok",
         "schedule": "every 30m",
         "lastStatus": "ok",
-        "lastRun": "2026-12-12T22:06:16.225921+08:00",
-        "nextRun": "2026-12-12T23:07:15.710901+08:00",
+        "lastRun": "2026-12-13T01:08:38.561800+08:00",
+        "nextRun": "2026-12-13T02:09:27.376908+08:00",
         "message": "No recent error."
       },
       {
@@ -222,8 +222,8 @@
         "state": "ok",
         "schedule": "10 1-23/3 * * *",
         "lastStatus": "ok",
-        "lastRun": "2026-12-12T22:12:13.271296+08:00",
-        "nextRun": "2026-12-13T01:10:00+08:00",
+        "lastRun": "2026-12-13T01:15:54.980466+08:00",
+        "nextRun": "2026-12-13T04:10:00+08:00",
         "message": "You are Garett's Idea Inbox Harvester. Run autonomously every 2 hours; do not ask questions; do not create/update/remove cron jobs; do not email unless there is an error. Goal: pre"
       },
       {
@@ -233,8 +233,8 @@
         "state": "ok",
         "schedule": "every 2m",
         "lastStatus": "ok",
-        "lastRun": "2026-12-12T22:36:20.437293+08:00",
-        "nextRun": "2026-12-12T22:38:20.437293+08:00",
+        "lastRun": "2026-12-13T01:36:32.054830+08:00",
+        "nextRun": "2026-12-13T01:41:27.367440+08:00",
         "message": "unused"
       },
       {
@@ -244,8 +244,8 @@
         "state": "ok",
         "schedule": "30 1-23/3 * * *",
         "lastStatus": "ok",
-        "lastRun": "2026-12-12T22:30:39.524473+08:00",
-        "nextRun": "2026-12-13T01:30:00+08:00",
+        "lastRun": "2026-12-13T01:30:47.978977+08:00",
+        "nextRun": "2026-12-13T04:30:00+08:00",
         "message": "Collect OCC AI/news source material locally only. Do not email Garett directly. This job runs the local-only wrapper, which fetches Google News RSS + Hacker News signals and writes"
       },
       {
@@ -255,8 +255,8 @@
         "state": "ok",
         "schedule": "40 */3 * * *",
         "lastStatus": "ok",
-        "lastRun": "2026-12-12T21:44:23.325598+08:00",
-        "nextRun": "2026-12-13T00:40:00+08:00",
+        "lastRun": "2026-12-13T00:46:08.351749+08:00",
+        "nextRun": "2026-12-13T03:40:00+08:00",
         "message": "You are Garett's X AI Tools & Business Collector. Run autonomously; do not ask questions; do not create/update/remove cron jobs. Purpose: search X for AI/tools/workflows/business s"
       },
       {
@@ -315,7 +315,7 @@
         "message": "Search real X/Twitter posts using the x_search tool only. Do not use generic web search for this X job. Use at most 2 x_search calls total for this run. Return exactly 10 non-overl"
       }
     ],
-    "updatedAt": "2026-12-12T22:37:15.712404+08:00"
+    "updatedAt": "2026-12-13T01:39:27.377908+08:00"
   },
   "archive": {
     "sourceFile": "legacy-aicc-items.json",
