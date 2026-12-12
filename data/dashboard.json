@@ -1,10 +1,10 @@
 {
   "meta": {
     "schema": "aicc-dashboard-v1",
-    "generatedAt": "2026-12-13T01:39:28+08:00",
+    "generatedAt": "2026-12-13T04:53:53+08:00",
     "sourceCount": 4,
     "dailySource": "2026-12-12_09-03-00.md",
-    "radarSource": "ai_opportunity_radar_20261213_013047.html",
+    "radarSource": "ai_opportunity_radar_20261213_043114.html",
     "legacyPolicy": "All preserved legacy records are included; archive cards load incrementally."
   },
   "today": {
@@ -14,7 +14,7 @@
     "items": []
   },
   "radar": {
-    "sourceFile": "ai_opportunity_radar_20261213_013047.html",
+    "sourceFile": "ai_opportunity_radar_20261213_043114.html",
     "items": [
       {
         "id": "radar-adc0a2e681dd",
@@ -39,10 +39,10 @@
         "action": "Create a safety checklist: dependency lock, secret scan, test run, screenshot proof, and rollback plan before accepting AI-generated code.",
         "category": "Coding / Vibe Coding Operations",
         "score": 100,
-        "date": "2026-12-12 13:12",
-        "displayDate": "2026-12-12 13:12",
+        "date": "2026-12-12 13:11",
+        "displayDate": "2026-12-12 13:11",
         "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQd0QxS0JJMnlOemFaQTM1bkhRWXF5QTlrQnk2QlhLczlyTnA1WXYtakczUG8tUjV4bTFJcng0Um5zRmo4dGlrejc3MU9yLUxFZWx1a2FiZXhPUWJXVVNrWDdmSWpkN1hCYmJnZUx1aGx6NEpSWVZRWDdhWGpoZzAtZ2V1bnNkM01QS2Q5SlZRbw",
-        "source": "News signal — verify before acting · Source: KDnuggets · Time: 2026-12-12 13:12"
+        "source": "News signal — verify before acting · Source: KDnuggets · Time: 2026-12-12 13:11"
       },
       {
         "id": "radar-ade0e6ecd7f8",
@@ -115,6 +115,20 @@
         "source": "News signal — verify before acting · Source: Fello AI · Time: 2026-12-12 07:11"
       },
       {
+        "id": "radar-b93631eebbb4",
+        "kind": "radar",
+        "title": "How Cisco’s comms team got employees past the AI agent launch",
+        "summary": "Ragan Communications flags a new tool/workflow candidate. The useful question is not “is it cool?” but whether it can become a repeatable class demo, client service, or AIOS module.",
+        "why": "Model and infrastructure changes affect which tools are worth using, teaching, or buying. The practical value is model choice, local-vs-cloud decisions, and reliability for real workflows.",
+        "action": "Mark whether this changes your default stack: cloud model, local model, image/3D tool, or coding agent. Test only one workflow before switching.",
+        "category": "Models / Infrastructure",
+        "score": 96,
+        "date": "2026-12-09 11:00",
+        "displayDate": "2026-12-09 11:00",
+        "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1uSEtKamt2V3JKcDQxZmZ4ZEF0cVg4LWlGX2o0XzZGYzJSem16SzFGQVZMQzNpNDQ0V0JjdE9QVmlZZXBZcHpDZUp6Nk1GT2lGQmRiM0tWUmt6TUxJUmE4TWRn",
+        "source": "News signal — verify before acting · Source: Ragan Communications · Time: 2026-12-09 11:00"
+      },
+      {
         "id": "radar-abbc7e78c8fb",
         "kind": "radar",
         "title": "Tripo AI's H3.5 Turns One Image Into a Print-Ready 3D Model",
@@ -127,20 +141,6 @@
         "displayDate": "2026-12-10 21:45",
         "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOYmE5Q3EyWlBSUlJLYk93X2M1NE16TEhDazFVWGNPeWFURjY3WmlXLXlkclhQdXM5WFVxanE5OGMteFFKUzhXSmNLdndteGhPSWdNM3RScWlJYkM4LXRXZ1lvZE8xdmg5dFd4UFlGWEYwSzlsOW5iSVhhOENyc0ZGMQ",
         "source": "News signal — verify before acting · Source: Animation World Network · Time: 2026-12-10 21:45"
-      },
-      {
-        "id": "radar-b52fb51e76bf",
-        "kind": "radar",
-        "title": "The SCALE framework: Turning quick AI wins into sustained growth",
-        "summary": "Google Cloud reports: The SCALE framework: Turning quick AI wins into sustained growth Google Cloud",
-        "why": "Model and infrastructure changes affect which tools are worth using, teaching, or buying. The practical value is model choice, local-vs-cloud decisions, and reliability for real workflows.",
-        "action": "Mark whether this changes your default stack: cloud model, local model, image/3D tool, or coding agent. Test only one workflow before switching.",
-        "category": "Models / Infrastructure",
-        "score": 86,
-        "date": "2026-12-09 20:32",
-        "displayDate": "2026-12-09 20:32",
-        "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQT0ltU0tqMHBqUGs4VU1LVHllVGJrdm4yUElYZ3FubV9WMnpteG95VUpFWjEyQVZGUGZGYVZoRmVmcHJfeXo4X1h4SU5tNjA4a2I4TFpZNFpwTFVYNjVtd18zLW9TWHF3QlUxeTVuYTdCS3k3V1czSk1IWHh6QmdHRXZDY2hNN09aSEtKZmZpd0pzRGdHVnl2enloSkNkb282SENUcGhOc2ttdw",
-        "source": "Official / vendor signal · Source: Google Cloud · Time: 2026-12-09 20:32"
       },
       {
         "id": "radar-16f6f8c273c1",
@@ -211,8 +211,8 @@
         "state": "ok",
         "schedule": "every 30m",
         "lastStatus": "ok",
-        "lastRun": "2026-12-13T01:08:38.561800+08:00",
-        "nextRun": "2026-12-13T02:09:27.376908+08:00",
+        "lastRun": "2026-12-13T04:23:51.602758+08:00",
+        "nextRun": "2026-12-13T05:23:51.815817+08:00",
         "message": "No recent error."
       },
       {
@@ -222,8 +222,8 @@
         "state": "ok",
         "schedule": "10 1-23/3 * * *",
         "lastStatus": "ok",
-        "lastRun": "2026-12-13T01:15:54.980466+08:00",
-        "nextRun": "2026-12-13T04:10:00+08:00",
+        "lastRun": "2026-12-13T04:12:42.501851+08:00",
+        "nextRun": "2026-12-13T07:10:00+08:00",
         "message": "You are Garett's Idea Inbox Harvester. Run autonomously every 2 hours; do not ask questions; do not create/update/remove cron jobs; do not email unless there is an error. Goal: pre"
       },
       {
@@ -233,8 +233,8 @@
         "state": "ok",
         "schedule": "every 2m",
         "lastStatus": "ok",
-        "lastRun": "2026-12-13T01:36:32.054830+08:00",
-        "nextRun": "2026-12-13T01:41:27.367440+08:00",
+        "lastRun": "2026-12-13T04:51:56.921756+08:00",
+        "nextRun": "2026-12-13T04:53:56.921756+08:00",
         "message": "unused"
       },
       {
@@ -244,8 +244,8 @@
         "state": "ok",
         "schedule": "30 1-23/3 * * *",
         "lastStatus": "ok",
-        "lastRun": "2026-12-13T01:30:47.978977+08:00",
-        "nextRun": "2026-12-13T04:30:00+08:00",
+        "lastRun": "2026-12-13T04:31:14.731829+08:00",
+        "nextRun": "2026-12-13T07:30:00+08:00",
         "message": "Collect OCC AI/news source material locally only. Do not email Garett directly. This job runs the local-only wrapper, which fetches Google News RSS + Hacker News signals and writes"
       },
       {
@@ -255,8 +255,8 @@
         "state": "ok",
         "schedule": "40 */3 * * *",
         "lastStatus": "ok",
-        "lastRun": "2026-12-13T00:46:08.351749+08:00",
-        "nextRun": "2026-12-13T03:40:00+08:00",
+        "lastRun": "2026-12-13T03:52:55.077529+08:00",
+        "nextRun": "2026-12-13T06:40:00+08:00",
         "message": "You are Garett's X AI Tools & Business Collector. Run autonomously; do not ask questions; do not create/update/remove cron jobs. Purpose: search X for AI/tools/workflows/business s"
       },
       {
@@ -315,7 +315,7 @@
         "message": "Search real X/Twitter posts using the x_search tool only. Do not use generic web search for this X job. Use at most 2 x_search calls total for this run. Return exactly 10 non-overl"
       }
     ],
-    "updatedAt": "2026-12-13T01:39:27.377908+08:00"
+    "updatedAt": "2026-12-13T04:53:51.816817+08:00"
   },
   "archive": {
     "sourceFile": "legacy-aicc-items.json",
