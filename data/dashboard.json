@@ -1,10 +1,10 @@
 {
   "meta": {
     "schema": "aicc-dashboard-v1",
-    "generatedAt": "2026-12-13T13:35:44+08:00",
+    "generatedAt": "2026-12-13T16:38:14+08:00",
     "sourceCount": 4,
     "dailySource": "2026-12-13_09-05-44.md",
-    "radarSource": "ai_opportunity_radar_20261213_133103.html",
+    "radarSource": "ai_opportunity_radar_20261213_163034.html",
     "legacyPolicy": "All preserved legacy records are included; archive cards load incrementally."
   },
   "today": {
@@ -14,7 +14,7 @@
     "items": []
   },
   "radar": {
-    "sourceFile": "ai_opportunity_radar_20261213_133103.html",
+    "sourceFile": "ai_opportunity_radar_20261213_163034.html",
     "items": [
       {
         "id": "radar-adc0a2e681dd",
@@ -31,32 +31,32 @@
         "source": "News signal — verify before acting · Source: Stark Insider · Time: 2026-12-11 22:06"
       },
       {
-        "id": "radar-7154cb0a673f",
+        "id": "radar-c41a46f390fc",
         "kind": "radar",
-        "title": "Superpowers Plugin Benchmark: Sol Cost $2.19 vs $0.75",
-        "summary": "explainx.ai reports: Superpowers Plugin Benchmark: Sol Cost $2.19 vs $0.75 explainx.ai",
+        "title": "Claude Code learning mode demoed: the key lines are left for you to write, then it comments",
+        "summary": "Howl.Link reports: Claude Code learning mode demoed: the key lines are left for you to write, then it comments Howl.Link",
         "why": "This matters because AI-built apps and dashboards still need safety, review, testing, and cost control. Garett can turn this into a practical “safe vibe coding” lesson or service.",
         "action": "Create a safety checklist: dependency lock, secret scan, test run, screenshot proof, and rollback plan before accepting AI-generated code.",
         "category": "Coding / Vibe Coding Operations",
         "score": 100,
-        "date": "2026-12-13 00:00",
-        "displayDate": "2026-12-13 00:00",
-        "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPUFMwOGhWcHhOSi1iSEg1MGZGNUdzVnJ2Z0d1T1A4ZlpyU3hpQmhGd2FoVlBiWE1WQXpsVGdjdkpQeVVIMUNRbUstbnpUWDhTcnplcmphemkzOENTNlNMSU8zX0VoS2xNY3V4M09oY25rNXFZdFZVOTJWVkQxQjVtS2Y4QTRmRjU4allGWWRvdjFKUQ",
-        "source": "News signal — verify before acting · Source: explainx.ai · Time: 2026-12-13 00:00"
+        "date": "2026-12-13 04:44",
+        "displayDate": "2026-12-13 04:44",
+        "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE1JeG9qcGpNRDdRdjF0VkhXdGxvLVlzLVNKbld2N1h6YmhodXIzbFBiaEtVTE1COW4zQ1ow",
+        "source": "News signal — verify before acting · Source: Howl.Link · Time: 2026-12-13 04:44"
       },
       {
-        "id": "radar-74f21188596b",
+        "id": "radar-ade0e6ecd7f8",
         "kind": "radar",
-        "title": "I Let OpenAI and Meta AI Agents Shop for the Holidays. Both Failed at 1 Critical Step",
-        "summary": "Inc.com reports: I Let OpenAI and Meta AI Agents Shop for the Holidays.",
+        "title": "Update-aware reasoning in an internal OpenAI model",
+        "summary": "OpenAI reports: Update-aware reasoning in an internal OpenAI model OpenAI",
         "why": "Model and infrastructure changes affect which tools are worth using, teaching, or buying. The practical value is model choice, local-vs-cloud decisions, and reliability for real workflows.",
         "action": "Mark whether this changes your default stack: cloud model, local model, image/3D tool, or coding agent. Test only one workflow before switching.",
         "category": "Models / Infrastructure",
-        "score": 82,
-        "date": "2026-12-11 20:04",
-        "displayDate": "2026-12-11 20:04",
-        "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNdFVDV0h1VGViS2k5S2NzSFZqUVpjSXZCV3VKaXRTRlNRR24yLUxXRVc1VWwwRHhNSF85NDY4WnBFU21DYnEtUXlSUEtvT0w4VEEzdWhPZFpzMGY0MEItOWdKLWpfN1VNS3hZdjBMeUpEUGtDbmtIbXBVbWwzMWN6bXU2UndaTkRYbXRKT0dNWQ",
-        "source": "News signal — verify before acting · Source: Inc.com · Time: 2026-12-11 20:04"
+        "score": 98,
+        "date": "2026-12-08 20:21",
+        "displayDate": "2026-12-08 20:21",
+        "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE96eTFFakR6YzlFZlhGRGhPR2syazZRSEI4QVEwd2FlZDNlYVYwZ2JsLS00WVo2MTZCTjd6M1RKMVR0OUlRbmNBNVNORkd3QmdTaG1fWHByQTlqVC04NnFMbGZ6SlV4b252anlN",
+        "source": "Official / vendor signal · Source: OpenAI · Time: 2026-12-08 20:21"
       },
       {
         "id": "radar-0d14e727c862",
@@ -101,18 +101,18 @@
         "source": "News signal — verify before acting · Source: The Decoder · Time: 2026-12-12 11:58"
       },
       {
-        "id": "radar-e2b9aae59900",
+        "id": "radar-6bd7d6f5c3ba",
         "kind": "radar",
-        "title": "Anthropic prepares to merge Chat and Code in Claude",
-        "summary": "TestingCatalog AI News reports: Anthropic prepares to merge Chat and Code in Claude TestingCatalog AI News",
+        "title": "GLM vs Claude, GPT, Gemini, Grok & DeepSeek (2026)",
+        "summary": "Fello AI reports: GLM vs Claude, GPT, Gemini, Grok & DeepSeek (2026) Fello AI",
         "why": "This matters because AI-built apps and dashboards still need safety, review, testing, and cost control. Garett can turn this into a practical “safe vibe coding” lesson or service.",
         "action": "Create a safety checklist: dependency lock, secret scan, test run, screenshot proof, and rollback plan before accepting AI-generated code.",
         "category": "Coding / Vibe Coding Operations",
         "score": 100,
-        "date": "2026-12-12 23:44",
-        "displayDate": "2026-12-12 23:44",
-        "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPcTVaOG1RMEhOYmNTR3dPb0NuX2pYZ1FJY2w0US1LemhVeVhuVy1YSWlrbTl3OVlLalVVaHgzblpRcU0tVGU1WWl1ejZjT19JOHFCa2RfRk1hXzBLYmgzd01sdW9nQ0lNSHNqdlNubXJWelhMLVMyNS1NUHdjenNQbUJWRjBIT3JXdUF3",
-        "source": "News signal — verify before acting · Source: TestingCatalog AI News · Time: 2026-12-12 23:44"
+        "date": "2026-12-13 03:34",
+        "displayDate": "2026-12-13 03:34",
+        "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBiYXd1aUcxZzNvWkN5cTVRa1pUOVQ5SFUyRDdVQkNWSy01SWNFeHkwT1Z2Sl9iSnROZFRLMTE0aTBkWlg0MWxkTnFNbEk",
+        "source": "News signal — verify before acting · Source: Fello AI · Time: 2026-12-13 03:34"
       },
       {
         "id": "radar-abbc7e78c8fb",
@@ -129,32 +129,32 @@
         "source": "News signal — verify before acting · Source: Animation World Network · Time: 2026-12-10 21:45"
       },
       {
-        "id": "radar-1e22eb94b7ef",
+        "id": "radar-ee1607f4f3c5",
         "kind": "radar",
-        "title": "AI Privacy & Oversight: Why they are not mutually exclusive",
-        "summary": "Google DeepMind is pointing to a governance signal: AI coding/agent tools are becoming security, privacy, and jurisdiction issues, not just productivity tools.",
+        "title": "AI in HR: Redesigning the HR operating model",
+        "summary": "PwC reports: AI in HR: Redesigning the HR operating model PwC",
+        "why": "This is a client-facing opportunity. Garett can package senior visual taste into repeatable critique, mockup, quotation, and presentation workflows for students or clients.",
+        "action": "Create a before/after client visual audit: rough brief → improved hierarchy → final client-ready one-pager. Save it as a reusable template.",
+        "category": "Design / Client Visual Workflow",
+        "score": 90,
+        "date": "2026-12-09 23:43",
+        "displayDate": "2026-12-09 23:43",
+        "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOaWJJa1c3TVBQZUVudW9mbS1xMzE1VmJCdl9zckx0aDJNTlEzczhVT0R5RWRmQU9IaUFlV3ptbkpRd2tGR2FjX1ZPX05QUTBVTGhieEVPZy1mWUpTRldTdTlwQnFpbkxXNmwtSU5JdmZoRlIwWk9waHR4R3FObS10US11R2Y5TUxyT09EcTFLbnBKcHAwLUE3T28zbjVnZw",
+        "source": "News signal — verify before acting · Source: PwC · Time: 2026-12-09 23:43"
+      },
+      {
+        "id": "radar-74f21188596b",
+        "kind": "radar",
+        "title": "I Let OpenAI and Meta AI Agents Shop for the Holidays. Both Failed at 1 Critical Step",
+        "summary": "Inc.com reports: I Let OpenAI and Meta AI Agents Shop for the Holidays.",
         "why": "Model and infrastructure changes affect which tools are worth using, teaching, or buying. The practical value is model choice, local-vs-cloud decisions, and reliability for real workflows.",
         "action": "Mark whether this changes your default stack: cloud model, local model, image/3D tool, or coding agent. Test only one workflow before switching.",
         "category": "Models / Infrastructure",
         "score": 82,
-        "date": "2026-12-11 14:50",
-        "displayDate": "2026-12-11 14:50",
-        "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNZWViTjBZY3ZYbGdjdEpHclVWYW03SVhwUWhhR2g2Z184Y29qQk11Q2dqQVFmUmp4YlpldWtqTkZpbWttcFVvTHJ5N2Yxc2c1Q3Z0dVJ0SXhzNXB4MU14eWJNZG1JaUhIYXhydVlteDZzRllXR2hUNUl0dVZ4OWFKVE9qa1hZSGszVDh0a2lBcFI",
-        "source": "Official / vendor signal · Source: Google DeepMind · Time: 2026-12-11 14:50"
-      },
-      {
-        "id": "radar-d7a1effafa50",
-        "kind": "radar",
-        "title": "How Mazda and OpenAI are rethinking automotive design with Astra",
-        "summary": "OpenAI reports: How Mazda and OpenAI are rethinking automotive design with Astra OpenAI",
-        "why": "This is a client-facing opportunity. Garett can package senior visual taste into repeatable critique, mockup, quotation, and presentation workflows for students or clients.",
-        "action": "Create a before/after client visual audit: rough brief → improved hierarchy → final client-ready one-pager. Save it as a reusable template.",
-        "category": "Design / Client Visual Workflow",
-        "score": 68,
-        "date": "2026-12-09 16:33",
-        "displayDate": "2026-12-09 16:33",
-        "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9BVVN5MFNJMHVscndtV1JyYXVXZDZvdHZGczFoRmNMSGV3UzhwbEk2Z2hCeUlPOTZGMFZiV3FxOWlsMGZqMzlGaU1HTmVTcnI0SlVSbVltWU1UUG0zVlZkYUNMUzZpWGRtNG1OMnRQTQ",
-        "source": "Official / vendor signal · Source: OpenAI · Time: 2026-12-09 16:33"
+        "date": "2026-12-11 20:04",
+        "displayDate": "2026-12-11 20:04",
+        "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNdFVDV0h1VGViS2k5S2NzSFZqUVpjSXZCV3VKaXRTRlNRR24yLUxXRVc1VWwwRHhNSF85NDY4WnBFU21DYnEtUXlSUEtvT0w4VEEzdWhPZFpzMGY0MEItOWdKLWpfN1VNS3hZdjBMeUpEUGtDbmtIbXBVbWwzMWN6bXU2UndaTkRYbXRKT0dNWQ",
+        "source": "News signal — verify before acting · Source: Inc.com · Time: 2026-12-11 20:04"
       }
     ]
   },
@@ -178,8 +178,8 @@
         "state": "ok",
         "schedule": "0 9-21/6 * * *",
         "lastStatus": "ok",
-        "lastRun": "2026-12-13T09:04:13.984490+08:00",
-        "nextRun": "2026-12-13T15:00:00+08:00",
+        "lastRun": "2026-12-13T15:03:44.658972+08:00",
+        "nextRun": "2026-12-13T21:00:00+08:00",
         "message": "You are Garett’s AI-tool filter and operator. Work from the local collectors/idea ledger, then send a Telegram push ONLY when there is a genuinely useful, verified tool or workflow"
       },
       {
@@ -211,8 +211,8 @@
         "state": "ok",
         "schedule": "every 30m",
         "lastStatus": "ok",
-        "lastRun": "2026-12-13T13:04:43.597207+08:00",
-        "nextRun": "2026-12-13T14:05:43.246731+08:00",
+        "lastRun": "2026-12-13T16:07:46.031935+08:00",
+        "nextRun": "2026-12-13T17:08:13.251223+08:00",
         "message": "No recent error."
       },
       {
@@ -222,8 +222,8 @@
         "state": "ok",
         "schedule": "10 1-23/3 * * *",
         "lastStatus": "ok",
-        "lastRun": "2026-12-13T13:11:53.418041+08:00",
-        "nextRun": "2026-12-13T16:10:00+08:00",
+        "lastRun": "2026-12-13T16:16:24.428905+08:00",
+        "nextRun": "2026-12-13T19:10:00+08:00",
         "message": "You are Garett's Idea Inbox Harvester. Run autonomously every 2 hours; do not ask questions; do not create/update/remove cron jobs; do not email unless there is an error. Goal: pre"
       },
       {
@@ -233,8 +233,8 @@
         "state": "ok",
         "schedule": "every 2m",
         "lastStatus": "ok",
-        "lastRun": "2026-12-13T13:33:47.619398+08:00",
-        "nextRun": "2026-12-13T13:35:47.619398+08:00",
+        "lastRun": "2026-12-13T16:36:17.495545+08:00",
+        "nextRun": "2026-12-13T16:38:17.495545+08:00",
         "message": "unused"
       },
       {
@@ -244,8 +244,8 @@
         "state": "ok",
         "schedule": "30 1-23/3 * * *",
         "lastStatus": "ok",
-        "lastRun": "2026-12-13T13:31:03.754288+08:00",
-        "nextRun": "2026-12-13T16:30:00+08:00",
+        "lastRun": "2026-12-13T16:30:34.315848+08:00",
+        "nextRun": "2026-12-13T19:30:00+08:00",
         "message": "Collect OCC AI/news source material locally only. Do not email Garett directly. This job runs the local-only wrapper, which fetches Google News RSS + Hacker News signals and writes"
       },
       {
@@ -255,8 +255,8 @@
         "state": "ok",
         "schedule": "40 */3 * * *",
         "lastStatus": "ok",
-        "lastRun": "2026-12-13T12:44:23.123223+08:00",
-        "nextRun": "2026-12-13T15:40:00+08:00",
+        "lastRun": "2026-12-13T15:47:46.038510+08:00",
+        "nextRun": "2026-12-13T18:40:00+08:00",
         "message": "You are Garett's X AI Tools & Business Collector. Run autonomously; do not ask questions; do not create/update/remove cron jobs. Purpose: search X for AI/tools/workflows/business s"
       },
       {
@@ -315,7 +315,7 @@
         "message": "Search real X/Twitter posts using the x_search tool only. Do not use generic web search for this X job. Use at most 2 x_search calls total for this run. Return exactly 10 non-overl"
       }
     ],
-    "updatedAt": "2026-12-13T13:35:43.246731+08:00"
+    "updatedAt": "2026-12-13T16:38:13.252725+08:00"
   },
   "archive": {
     "sourceFile": "legacy-aicc-items.json",
