@@ -1,15 +1,15 @@
 {
   "meta": {
     "schema": "aicc-dashboard-v1",
-    "generatedAt": "2026-12-14T07:47:26+08:00",
+    "generatedAt": "2026-12-14T09:17:44+08:00",
     "sourceCount": 4,
-    "dailySource": "2026-12-13_09-05-44.md",
+    "dailySource": "2026-12-14_09-01-59.md",
     "radarSource": "ai_opportunity_radar_20261214_073040.html",
     "legacyPolicy": "All preserved legacy records are included; archive cards load incrementally."
   },
   "today": {
     "headline": "Nothing worth interrupting you for",
-    "subject": "AI Everyday works tools - 2026-12-13",
+    "subject": "AI Everyday works tools - 2026-12-14",
     "message": "The quiet screen is intentional. Hermes filtered the noise.",
     "items": []
   },
@@ -161,6 +161,17 @@
   "health": {
     "jobs": [
       {
+        "id": "a21bade0ba2a",
+        "name": "ai-everyday-work-tools-smtp-delivery",
+        "enabled": true,
+        "state": "error",
+        "schedule": "15 9 * * *",
+        "lastStatus": "error",
+        "lastRun": "2026-12-14T09:15:55.303870+08:00",
+        "nextRun": "2026-12-15T09:15:00+08:00",
+        "message": "Script exited with code 1 stderr: AI everyday-tools SMTP delivery failed: [Errno 11001] getaddrinfo failed Traceback (most recent call last): File \"D:\\Hermes\\scripts\\send_ai_everyday_tools_brief.py\", line 166, in <module> raise SystemExit(m"
+      },
+      {
         "id": "a0a3b6174708",
         "name": "WhatsApp link Q&A digest — daily",
         "enabled": true,
@@ -178,8 +189,8 @@
         "state": "ok",
         "schedule": "0 9-21/6 * * *",
         "lastStatus": "ok",
-        "lastRun": "2026-12-13T21:03:14.380819+08:00",
-        "nextRun": "2026-12-14T09:00:00+08:00",
+        "lastRun": "2026-12-14T09:04:31.728091+08:00",
+        "nextRun": "2026-12-14T15:00:00+08:00",
         "message": "You are Garett’s AI-tool filter and operator. Work from the local collectors/idea ledger, then send a Telegram push ONLY when there is a genuinely useful, verified tool or workflow"
       },
       {
@@ -189,20 +200,9 @@
         "state": "ok",
         "schedule": "0 9 * * *",
         "lastStatus": "ok",
-        "lastRun": "2026-12-13T09:05:44.953114+08:00",
-        "nextRun": "2026-12-14T09:00:00+08:00",
+        "lastRun": "2026-12-14T09:01:59.274512+08:00",
+        "nextRun": "2026-12-15T09:00:00+08:00",
         "message": "You are Garett’s daily AI scout. Do not begin with a generic web-news search. First mine an expert-curator network: Matthew Berman / Forward Future (https://forwardfuture.com/newsl"
-      },
-      {
-        "id": "a21bade0ba2a",
-        "name": "ai-everyday-work-tools-smtp-delivery",
-        "enabled": true,
-        "state": "ok",
-        "schedule": "15 9 * * *",
-        "lastStatus": "ok",
-        "lastRun": "2026-12-13T09:15:35.315501+08:00",
-        "nextRun": "2026-12-14T09:15:00+08:00",
-        "message": "Unused: this no-agent job runs the SMTP delivery script only. It sends the latest unsent AI Everyday works tools briefing directly to garettwong@gmail.com using a fresh authenticat"
       },
       {
         "id": "7c5cdfdce2e0",
@@ -211,8 +211,8 @@
         "state": "ok",
         "schedule": "every 30m",
         "lastStatus": "ok",
-        "lastRun": "2026-12-14T07:17:05.959955+08:00",
-        "nextRun": "2026-12-14T08:17:25.658014+08:00",
+        "lastRun": "2026-12-14T08:47:43.688930+08:00",
+        "nextRun": "2026-12-14T09:47:43.811092+08:00",
         "message": "No recent error."
       },
       {
@@ -233,8 +233,8 @@
         "state": "ok",
         "schedule": "every 2m",
         "lastStatus": "ok",
-        "lastRun": "2026-12-14T07:44:30.490653+08:00",
-        "nextRun": "2026-12-14T07:49:25.472789+08:00",
+        "lastRun": "2026-12-14T09:15:06.998897+08:00",
+        "nextRun": "2026-12-14T09:19:43.779297+08:00",
         "message": "unused"
       },
       {
@@ -315,7 +315,7 @@
         "message": "Search real X/Twitter posts using the x_search tool only. Do not use generic web search for this X job. Use at most 2 x_search calls total for this run. Return exactly 10 non-overl"
       }
     ],
-    "updatedAt": "2026-12-14T07:47:25.659014+08:00"
+    "updatedAt": "2026-12-14T09:17:43.811092+08:00"
   },
   "archive": {
     "sourceFile": "legacy-aicc-items.json",
