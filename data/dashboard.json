@@ -1,10 +1,10 @@
 {
   "meta": {
     "schema": "aicc-dashboard-v1",
-    "generatedAt": "2026-12-14T10:50:48+08:00",
+    "generatedAt": "2026-12-14T13:52:12+08:00",
     "sourceCount": 4,
     "dailySource": "2026-12-14_09-01-59.md",
-    "radarSource": "ai_opportunity_radar_20261214_103108.html",
+    "radarSource": "ai_opportunity_radar_20261214_133029.html",
     "legacyPolicy": "All preserved legacy records are included; archive cards load incrementally."
   },
   "today": {
@@ -14,21 +14,21 @@
     "items": []
   },
   "radar": {
-    "sourceFile": "ai_opportunity_radar_20261214_103108.html",
+    "sourceFile": "ai_opportunity_radar_20261214_133029.html",
     "items": [
       {
-        "id": "radar-590953611643",
+        "id": "radar-9e29779b00d4",
         "kind": "radar",
-        "title": "Why AI Agents Require a New Approach to Security Assurance",
-        "summary": "Cybersecurity Insiders reports: Why AI Agents Require a New Approach to Security Assurance Cybersecurity Insiders",
+        "title": "Show HN: Mict – A Nix bundle of tools for code tracing and network control",
+        "summary": "Hacker News reports: Hacker News discussion signal; points=2, comments=1.",
         "why": "This maps directly to Garett's AIOS / command-center direction: assistants with memory, tools, scheduled work, and human approval. It can become a personal productivity system or a client setup package.",
         "action": "Add one small AIOS workflow: inbox capture, task triage, daily board update, or scheduled report. Keep human approval before sending anything public.",
         "category": "Agents / Personal AIOS",
-        "score": 50,
-        "date": "2026-12-13 13:43",
-        "displayDate": "2026-12-13 13:43",
-        "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPaUZTVm9HNXpSeVdXMlNfX1JVR3hhS2VZa1RiQmRCSEZXbVo4WHYtbmpEaThTdmJyYzl5UXNKbTVJeUlxcnRhc25sS3BWT012VXJzV3IyMUZncjhBLUItcHZ4eTBLOE1DX3pEeTAxbjlrSFdBM3RpSVBINnBBTGJLS2RlU1ZZN0gtLWgxTzZ2OElhYjNKVnhsMDRxUm1Za3M",
-        "source": "News signal — verify before acting · Source: Cybersecurity Insiders · Time: 2026-12-13 13:43"
+        "score": 43,
+        "date": "2026-12-14 03:35",
+        "displayDate": "2026-12-14 03:35",
+        "url": "https://github.com/Crux-xurC/mict",
+        "source": "Trusted news / community signal · Source: Hacker News · Time: 2026-12-14 03:35"
       },
       {
         "id": "radar-226b12d6ec8f",
@@ -143,18 +143,18 @@
         "source": "News signal — verify before acting · Source: EY · Time: 2026-12-09 08:00"
       },
       {
-        "id": "radar-06ea4e7a1a1d",
+        "id": "radar-131ea200d120",
         "kind": "radar",
-        "title": "AI agents emerge as next tech ecosystem, fuelling partnership scramble",
-        "summary": "디지털투데이 reports: AI agents emerge as next tech ecosystem, fuelling partnership scramble 디지털투데이",
+        "title": "AI Agent War: Pickle Surge Meets Big Tech and Naver as ‘AI for All’ Faces Test",
+        "summary": "조선일보 reports: AI Agent War: Pickle Surge Meets Big Tech and Naver as ‘AI for All’ Faces Test 조선일보",
         "why": "Model and infrastructure changes affect which tools are worth using, teaching, or buying. The practical value is model choice, local-vs-cloud decisions, and reliability for real workflows.",
         "action": "Mark whether this changes your default stack: cloud model, local model, image/3D tool, or coding agent. Test only one workflow before switching.",
         "category": "Models / Infrastructure",
         "score": 82,
-        "date": "2026-12-13 22:30",
-        "displayDate": "2026-12-13 22:30",
-        "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQLU9RTDlKM2VTTXVWN2p4bjVWbWliUEJBbU1selNhX3dHbEpvc01mLVpGdm1aOG83YkM0R3NmUkZJekxXYmZVTERkMktHc0FNbndacGVHTDVWUjJTbGxYRVFHeHYyVHRUS3Q3OWlyUmJ2aVpETkM4WndJVXJ6WlR5TWEyNVJFaERPc0ZPY2UxTnZ2Q05xQXZmZm8xc09ONFR1aXFDV2U5ZkhaVVJ4c2dwNTFn",
-        "source": "News signal — verify before acting · Source: 디지털투데이 · Time: 2026-12-13 22:30"
+        "date": "2026-12-14 05:13",
+        "displayDate": "2026-12-14 05:13",
+        "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQZlNGWVRCM1lmeWdTRUNXUlUteHF5enRGVU02OXdNcTdHTnJYZ1hnbTdIM01rMUdrX08teU14bWE2eklqQW5IZkFJRWxBQkkwRjBXRVB0bHNyUWJ3ZUU3SEp0YVhGS0lYVzdQenF0aGNjVDJKV0hoaGhvUW4wX1JnYU0wSGJyR2li",
+        "source": "News signal — verify before acting · Source: 조선일보 · Time: 2026-12-14 05:13"
       }
     ]
   },
@@ -211,8 +211,8 @@
         "state": "ok",
         "schedule": "every 30m",
         "lastStatus": "ok",
-        "lastRun": "2026-12-14T10:19:50.568413+08:00",
-        "nextRun": "2026-12-14T11:20:47.805102+08:00",
+        "lastRun": "2026-12-14T13:22:04.230596+08:00",
+        "nextRun": "2026-12-14T14:22:11.898959+08:00",
         "message": "No recent error."
       },
       {
@@ -222,8 +222,8 @@
         "state": "ok",
         "schedule": "10 1-23/3 * * *",
         "lastStatus": "ok",
-        "lastRun": "2026-12-14T10:13:04.971772+08:00",
-        "nextRun": "2026-12-14T13:10:00+08:00",
+        "lastRun": "2026-12-14T13:11:26.056030+08:00",
+        "nextRun": "2026-12-14T16:10:00+08:00",
         "message": "You are Garett's Idea Inbox Harvester. Run autonomously every 2 hours; do not ask questions; do not create/update/remove cron jobs; do not email unless there is an error. Goal: pre"
       },
       {
@@ -233,8 +233,8 @@
         "state": "ok",
         "schedule": "every 2m",
         "lastStatus": "ok",
-        "lastRun": "2026-12-14T10:47:53.267723+08:00",
-        "nextRun": "2026-12-14T10:52:47.793086+08:00",
+        "lastRun": "2026-12-14T13:51:16.737786+08:00",
+        "nextRun": "2026-12-14T13:53:16.737786+08:00",
         "message": "unused"
       },
       {
@@ -244,8 +244,8 @@
         "state": "ok",
         "schedule": "30 1-23/3 * * *",
         "lastStatus": "ok",
-        "lastRun": "2026-12-14T10:31:08.421400+08:00",
-        "nextRun": "2026-12-14T13:30:00+08:00",
+        "lastRun": "2026-12-14T13:30:29.587565+08:00",
+        "nextRun": "2026-12-14T16:30:00+08:00",
         "message": "Collect OCC AI/news source material locally only. Do not email Garett directly. This job runs the local-only wrapper, which fetches Google News RSS + Hacker News signals and writes"
       },
       {
@@ -255,8 +255,8 @@
         "state": "ok",
         "schedule": "40 */3 * * *",
         "lastStatus": "ok",
-        "lastRun": "2026-12-14T09:44:26.628783+08:00",
-        "nextRun": "2026-12-14T12:40:00+08:00",
+        "lastRun": "2026-12-14T12:44:54.601740+08:00",
+        "nextRun": "2026-12-14T15:40:00+08:00",
         "message": "You are Garett's X AI Tools & Business Collector. Run autonomously; do not ask questions; do not create/update/remove cron jobs. Purpose: search X for AI/tools/workflows/business s"
       },
       {
@@ -315,7 +315,7 @@
         "message": "Search real X/Twitter posts using the x_search tool only. Do not use generic web search for this X job. Use at most 2 x_search calls total for this run. Return exactly 10 non-overl"
       }
     ],
-    "updatedAt": "2026-12-14T10:50:47.806607+08:00"
+    "updatedAt": "2026-12-14T13:52:11.898959+08:00"
   },
   "archive": {
     "sourceFile": "legacy-aicc-items.json",
