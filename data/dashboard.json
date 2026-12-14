@@ -1,10 +1,10 @@
 {
   "meta": {
     "schema": "aicc-dashboard-v1",
-    "generatedAt": "2026-12-15T01:40:30+08:00",
+    "generatedAt": "2026-12-15T04:51:19+08:00",
     "sourceCount": 4,
     "dailySource": "2026-12-14_09-01-59.md",
-    "radarSource": "ai_opportunity_radar_20261215_013050.html",
+    "radarSource": "ai_opportunity_radar_20261215_043043.html",
     "legacyPolicy": "All preserved legacy records are included; archive cards load incrementally."
   },
   "today": {
@@ -14,63 +14,63 @@
     "items": []
   },
   "radar": {
-    "sourceFile": "ai_opportunity_radar_20261215_013050.html",
+    "sourceFile": "ai_opportunity_radar_20261215_043043.html",
     "items": [
       {
-        "id": "radar-ed47182e5ab4",
+        "id": "radar-5efbbc9508b9",
         "kind": "radar",
-        "title": "Gemini Live becomes a proactive personal agent",
+        "title": "Moltbunker – decentralised container runtime for AI agents",
         "summary": "Hacker News reports: Hacker News discussion signal; points=1, comments=0.",
         "why": "This maps directly to Garett's AIOS / command-center direction: assistants with memory, tools, scheduled work, and human approval. It can become a personal productivity system or a client setup package.",
         "action": "Add one small AIOS workflow: inbox capture, task triage, daily board update, or scheduled report. Keep human approval before sending anything public.",
         "category": "Agents / Personal AIOS",
         "score": 43,
-        "date": "2026-12-14 17:28",
-        "displayDate": "2026-12-14 17:28",
-        "url": "https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-live-agent",
-        "source": "Trusted news / community signal · Source: Hacker News · Time: 2026-12-14 17:28"
+        "date": "2026-12-14 18:54",
+        "displayDate": "2026-12-14 18:54",
+        "url": "https://github.com/moltbunker",
+        "source": "Trusted news / community signal · Source: Hacker News · Time: 2026-12-14 18:54"
       },
       {
-        "id": "radar-c70a1a5663aa",
+        "id": "radar-319a8dc3f633",
         "kind": "radar",
-        "title": "The TechBeat: AI Coding Tip 042 - Reject Any Vibe-coded Diff That Goes Beyond the Spec (12/14/2026)",
-        "summary": "HackerNoon reports: The TechBeat: AI Coding Tip 042 - Reject Any Vibe-coded Diff That Goes Beyond the Spec (12/14/2026) HackerNoon",
+        "title": "Vite Flaw Harvests Claude Code, Codex, Gemini CLI Credentials",
+        "summary": "AI Weekly reports: Vite Flaw Harvests Claude Code, Codex, Gemini CLI Credentials AI Weekly",
         "why": "This matters because AI-built apps and dashboards still need safety, review, testing, and cost control. Garett can turn this into a practical “safe vibe coding” lesson or service.",
         "action": "Create a safety checklist: dependency lock, secret scan, test run, screenshot proof, and rollback plan before accepting AI-generated code.",
         "category": "Coding / Vibe Coding Operations",
         "score": 100,
-        "date": "2026-12-14 15:37",
-        "displayDate": "2026-12-14 15:37",
-        "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE81RDREazFCNFpCMmc2bGpEQjJZQmlBTmhrT05NbllCMTFEZmc2NkwxcVItQWFPR0JBVEgtdksyajZDeXFvVlZIaWVkQW5SeXhfV3M1Qg",
-        "source": "News signal — verify before acting · Source: HackerNoon · Time: 2026-12-14 15:37"
+        "date": "2026-12-14 20:00",
+        "displayDate": "2026-12-14 20:00",
+        "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPSEVkTzhzek5xX0tSbG55WGJXNEdQSWkxQ3FxeU16bENVbm55c252YWl5Y1VfdTNYcTVMM0F2bEtSdGlPZEdONmRvTXdlVWJ3cl9pazRwTzd6UGVscmNEZDM3T3dYYVZ0ZWdMZHVLd1JNUnktdnA3OXl2LUZpTVJyTnVva0hfX1V0UkZRTFNJcw",
+        "source": "News signal — verify before acting · Source: AI Weekly · Time: 2026-12-14 20:00"
       },
       {
-        "id": "radar-0f57798e19f9",
+        "id": "radar-9f57c3ab4c7c",
         "kind": "radar",
-        "title": "Google Launches Gemini AI Agent to Compete With Meta, OpenAI",
-        "summary": "Bloomberg flags a new tool/workflow candidate. The useful question is not “is it cool?” but whether it can become a repeatable class demo, client service, or AIOS module.",
+        "title": "Data, Logistics & Security Solutions Expands AI, Cybersecurity and ISO Advisory Services to Florida's Emerald Coast",
+        "summary": "El Paso Times reports: Data, Logistics & Security Solutions Expands AI, Cybersecurity and ISO Advisory Services to Florida's Emerald Coast El Paso Times",
         "why": "Model and infrastructure changes affect which tools are worth using, teaching, or buying. The practical value is model choice, local-vs-cloud decisions, and reliability for real workflows.",
         "action": "Mark whether this changes your default stack: cloud model, local model, image/3D tool, or coding agent. Test only one workflow before switching.",
         "category": "Models / Infrastructure",
-        "score": 87,
-        "date": "2026-12-14 17:00",
-        "displayDate": "2026-12-14 17:00",
-        "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQR3JxNzNvVEc4Z2hGS2lUM1ZWSDNubTRoSVFveVd1YlJ3VF9GRXpBT3d2aGowTGVLS3M3b3JIdDJxSkJvRzBfZ1E4UDBScjBtWVRGQVNnTU0xdTF1OGp5bnFKRDNrQkRjckxhajFEZWU3LU9BZkJYSWpTVGM4SWx4QjlfcXBET0kzZUlxRUs0em9NYmJMM21IVU9OZFNyZkdqTUwtZlZBRjM0bHNJX0Iw",
-        "source": "Trusted news / community signal · Source: Bloomberg · Time: 2026-12-14 17:00"
+        "score": 90,
+        "date": "2026-12-14 18:04",
+        "displayDate": "2026-12-14 18:04",
+        "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxORkg4eTRuNk53ckhXQTM2R2I1S0RwME9iMkQtRzZkU3JMWXdseVdZZmRQb3VRZWNuNnBoeHJBenhYLWcxWm9xLUhkTE5wSXpqMi05M3lSMTNtYzE4ZUlSbUlKSk9NOFh1ZTc4bjJxUFYzOFQtdVRTakJXWVVodkNtSzBJaEtjMXhQbjU1dFFtOVBib3lyeEQ0WnVLdWlpSzk2RDdjdWNPa2F6SGFDU1lMTTdjQXB2eXBWLVAxY2t4T0tCYllQN1A5MzNPVUh1Y1YzVGxFUzRaQlhoYllHdVY3clJwVDlDZEV6aG05U1VsdnJIdXJYMzI1V0x3",
+        "source": "News signal — verify before acting · Source: El Paso Times · Time: 2026-12-14 18:04"
       },
       {
-        "id": "radar-ee1607f4f3c5",
+        "id": "radar-049c6820ca09",
         "kind": "radar",
-        "title": "AI in HR: Redesigning the HR operating model",
-        "summary": "PwC reports: AI in HR: Redesigning the HR operating model PwC",
+        "title": "Google Unveils Redesigned Personal Agent for Gemini",
+        "summary": "WSJ reports: Google Unveils Redesigned Personal Agent for Gemini WSJ",
         "why": "This is a client-facing opportunity. Garett can package senior visual taste into repeatable critique, mockup, quotation, and presentation workflows for students or clients.",
         "action": "Create a before/after client visual audit: rough brief → improved hierarchy → final client-ready one-pager. Save it as a reusable template.",
         "category": "Design / Client Visual Workflow",
-        "score": 90,
-        "date": "2026-12-09 23:43",
-        "displayDate": "2026-12-09 23:43",
-        "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOaWJJa1c3TVBQZUVudW9mbS1xMzE1VmJCdl9zckx0aDJNTlEzczhVT0R5RWRmQU9IaUFlV3ptbkpRd2tGR2FjX1ZPX05QUTBVTGhieEVPZy1mWUpTRldTdTlwQnFpbkxXNmwtSU5JdmZoRlIwWk9waHR4R3FObS10US11R2Y5TUxyT09EcTFLbnBKcHAwLUE3T28zbjVnZw",
-        "source": "News signal — verify before acting · Source: PwC · Time: 2026-12-09 23:43"
+        "score": 94,
+        "date": "2026-12-14 17:00",
+        "displayDate": "2026-12-14 17:00",
+        "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQTjY5Vm5wU0NlbFlNU3Z4c2VlaUF2eTkyZjdubmZUVGtGM0lPTVBPbVlBaUxQanA2N296RldmVEdkeXdIeUJfTjdWUnlLYktXNGJ3QUF6cmpUVmZGTzNCN1VmRkxvbWFMYlpMZjZ4aHA1Y0xRZXdpMkdqZ0lLVkxNNjJrYnc0bzk0QmNsRVdyM2ZlQQ",
+        "source": "News signal — verify before acting · Source: WSJ · Time: 2026-12-14 17:00"
       },
       {
         "id": "radar-e7d6a524fc38",
@@ -87,32 +87,32 @@
         "source": "News signal — verify before acting · Source: 3D Printing Industry · Time: 2026-12-14 10:16"
       },
       {
-        "id": "radar-49fb59f82d5e",
+        "id": "radar-775658d03feb",
         "kind": "radar",
-        "title": "Scaling the Gemini agent for every business",
-        "summary": "Hacker News reports: Hacker News discussion signal; points=1, comments=0.",
+        "title": "Show HN: EigenEnterprise – Your whole company on your VPS",
+        "summary": "Hacker News reports: Hacker News discussion signal; points=2, comments=0.",
         "why": "This is a direct signal for workshops, course modules, client audits, or freelance service offers. The key is turning the news into one clear offer with proof and pricing.",
         "action": "Turn it into a micro-offer: target audience, pain point, 20-minute demo, deliverable, price range, and proof needed before selling.",
         "category": "Teaching / Consulting Opportunity",
         "score": 43,
-        "date": "2026-12-14 17:29",
-        "displayDate": "2026-12-14 17:29",
-        "url": "https://cloud.google.com/blog/products/ai-machine-learning/whats-new-gemini-agent",
-        "source": "Trusted news / community signal · Source: Hacker News · Time: 2026-12-14 17:29"
+        "date": "2026-12-14 18:00",
+        "displayDate": "2026-12-14 18:00",
+        "url": "https://eigenenterprise.app/en",
+        "source": "Trusted news / community signal · Source: Hacker News · Time: 2026-12-14 18:00"
       },
       {
-        "id": "radar-fb6ae14fd3de",
+        "id": "radar-bd0ac21cc773",
         "kind": "radar",
-        "title": "Stack Overflow Builds AI Agent Site as Coding Shifts",
-        "summary": "The Tech Buzz reports: Stack Overflow Builds AI Agent Site as Coding Shifts The Tech Buzz",
+        "title": "AI Hulud: 54% of Accounts Were Already Hit by wfx-loot",
+        "summary": "GitGuardian Blog reports: AI Hulud: 54% of Accounts Were Already Hit by wfx-loot GitGuardian Blog",
         "why": "This matters because AI-built apps and dashboards still need safety, review, testing, and cost control. Garett can turn this into a practical “safe vibe coding” lesson or service.",
         "action": "Create a safety checklist: dependency lock, secret scan, test run, screenshot proof, and rollback plan before accepting AI-generated code.",
         "category": "Coding / Vibe Coding Operations",
         "score": 100,
-        "date": "2026-12-14 15:33",
-        "displayDate": "2026-12-14 15:33",
-        "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOVUszMUFsVWFiUm5NdEVNaHVMY2VaY2JjSU9sUFA3ek9vaUE2UFlGQ3g5OGlsYXQtNjNIajBYbmdnOWZHZ0tSOENkYmY4c0JUN2ZfYXZqbWlHcm9VUks4OGpQRFctSXQxcGM1N0t2NDFydlJVWFJKcTh1LTlrRVBUMEIyTklhbUQwS3ZYMi13",
-        "source": "News signal — verify before acting · Source: The Tech Buzz · Time: 2026-12-14 15:33"
+        "date": "2026-12-14 16:25",
+        "displayDate": "2026-12-14 16:25",
+        "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1VZlVwRDZSc0wyMXdZb1QyZkowX18xdy1BQTVuTzE0aEZBWWZaUGFKWENjTFcyX1o3YWxNcEtwb0ctM2EzMVpqV0pjUkpCNG5HdWZpTExGQmFfQVFKbXlqcEJ4OWFYVk1DOFNjWEtR",
+        "source": "News signal — verify before acting · Source: GitGuardian Blog · Time: 2026-12-14 16:25"
       },
       {
         "id": "radar-c73744d01127",
@@ -129,32 +129,32 @@
         "source": "News signal — verify before acting · Source: 3DPrint.com · Time: 2026-12-11 14:40"
       },
       {
-        "id": "radar-475dfbb29885",
+        "id": "radar-ee1607f4f3c5",
         "kind": "radar",
-        "title": "Will AI reshape work by default or create value by design?",
-        "summary": "EY reports: Will AI reshape work by default or create value by design?",
+        "title": "AI in HR: Redesigning the HR operating model",
+        "summary": "PwC reports: AI in HR: Redesigning the HR operating model PwC",
         "why": "This is a client-facing opportunity. Garett can package senior visual taste into repeatable critique, mockup, quotation, and presentation workflows for students or clients.",
         "action": "Create a before/after client visual audit: rough brief → improved hierarchy → final client-ready one-pager. Save it as a reusable template.",
         "category": "Design / Client Visual Workflow",
         "score": 90,
-        "date": "2026-12-09 08:00",
-        "displayDate": "2026-12-09 08:00",
-        "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9tVE92bkdIZ25YNG9oMXNEU3JaeVB3aVhzTnZxeXM0Mk1rWXFRQmRpQlZQRzZobGt1SG5RUE9mWF9haUdabkRGUWl4WTNMd1RjbDllZmdseVNacjdvMXlkOHZuVDB5dENzNWtSbUFfSXY0MHdP",
-        "source": "News signal — verify before acting · Source: EY · Time: 2026-12-09 08:00"
+        "date": "2026-12-09 23:43",
+        "displayDate": "2026-12-09 23:43",
+        "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOaWJJa1c3TVBQZUVudW9mbS1xMzE1VmJCdl9zckx0aDJNTlEzczhVT0R5RWRmQU9IaUFlV3ptbkpRd2tGR2FjX1ZPX05QUTBVTGhieEVPZy1mWUpTRldTdTlwQnFpbkxXNmwtSU5JdmZoRlIwWk9waHR4R3FObS10US11R2Y5TUxyT09EcTFLbnBKcHAwLUE3T28zbjVnZw",
+        "source": "News signal — verify before acting · Source: PwC · Time: 2026-12-09 23:43"
       },
       {
-        "id": "radar-b6f252eb1c79",
+        "id": "radar-7483082d0ba4",
         "kind": "radar",
-        "title": "What’s a forward deployed engineer? A hybrid tech consulting role on the rise",
-        "summary": "CIO reports: What’s a forward deployed engineer?",
+        "title": "Google Takes on Meta’s Muse With Gemini Agent",
+        "summary": "WIRED reports: Google Takes on Meta’s Muse With Gemini Agent WIRED",
         "why": "Model and infrastructure changes affect which tools are worth using, teaching, or buying. The practical value is model choice, local-vs-cloud decisions, and reliability for real workflows.",
         "action": "Mark whether this changes your default stack: cloud model, local model, image/3D tool, or coding agent. Test only one workflow before switching.",
         "category": "Models / Infrastructure",
-        "score": 78,
-        "date": "2026-12-14 10:06",
-        "displayDate": "2026-12-14 10:06",
-        "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOdFhpSWJuTS1ZSjFIYlhPaUN1SXV4ZXktMGtndHpSYnFPWTd3UEs4bHprWXlJRVpZVUNmYmNkaFR1UG5MQjVmeXNRS1lwb1VGXzYxT1lnSGsxRWRLQ0t1eElBdWdJVU8zbkdVZ0IwOFp4dHRnYkR2bnB4Z3lPeVJYanNOY0dEV1ltMV9FTThQUld2RGhaa2t1aGs5c0RUSmZFczMzSk5LUFFVM1BKY2IwVHFrYVdtUFU",
-        "source": "News signal — verify before acting · Source: CIO · Time: 2026-12-14 10:06"
+        "score": 87,
+        "date": "2026-12-14 17:01",
+        "displayDate": "2026-12-14 17:01",
+        "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1HOEpjZFZQekZoeGdLZ1MzNy02MnZJak8xMEFpM1Q4LXB3VUR0Ymg1Z1VaN0xmYzFUM3pKbmRaU2o1bWRTaDFicy15UXRYQ1pEa2t2YWlnZS1MY0R0NjR5OHJtMktmV3RqdTYwWHpsNEg4RUhvLXBWdklhOFRZdw",
+        "source": "Trusted news / community signal · Source: WIRED · Time: 2026-12-14 17:01"
       }
     ]
   },
@@ -211,8 +211,8 @@
         "state": "ok",
         "schedule": "every 30m",
         "lastStatus": "ok",
-        "lastRun": "2026-12-15T01:09:31.001445+08:00",
-        "nextRun": "2026-12-15T02:10:30.190003+08:00",
+        "lastRun": "2026-12-15T04:20:18.998967+08:00",
+        "nextRun": "2026-12-15T05:21:18.640309+08:00",
         "message": "No recent error."
       },
       {
@@ -222,8 +222,8 @@
         "state": "ok",
         "schedule": "10 1-23/3 * * *",
         "lastStatus": "ok",
-        "lastRun": "2026-12-15T01:12:19.246416+08:00",
-        "nextRun": "2026-12-15T04:10:00+08:00",
+        "lastRun": "2026-12-15T04:12:17.125622+08:00",
+        "nextRun": "2026-12-15T07:10:00+08:00",
         "message": "You are Garett's Idea Inbox Harvester. Run autonomously every 2 hours; do not ask questions; do not create/update/remove cron jobs; do not email unless there is an error. Goal: pre"
       },
       {
@@ -233,8 +233,8 @@
         "state": "ok",
         "schedule": "every 2m",
         "lastStatus": "ok",
-        "lastRun": "2026-12-15T01:39:35.117173+08:00",
-        "nextRun": "2026-12-15T01:41:35.117173+08:00",
+        "lastRun": "2026-12-15T04:50:23.394734+08:00",
+        "nextRun": "2026-12-15T04:52:23.394734+08:00",
         "message": "unused"
       },
       {
@@ -244,8 +244,8 @@
         "state": "ok",
         "schedule": "30 1-23/3 * * *",
         "lastStatus": "ok",
-        "lastRun": "2026-12-15T01:30:50.351338+08:00",
-        "nextRun": "2026-12-15T04:30:00+08:00",
+        "lastRun": "2026-12-15T04:30:43.962980+08:00",
+        "nextRun": "2026-12-15T07:30:00+08:00",
         "message": "Collect OCC AI/news source material locally only. Do not email Garett directly. This job runs the local-only wrapper, which fetches Google News RSS + Hacker News signals and writes"
       },
       {
@@ -255,8 +255,8 @@
         "state": "ok",
         "schedule": "40 */3 * * *",
         "lastStatus": "ok",
-        "lastRun": "2026-12-15T00:45:03.062698+08:00",
-        "nextRun": "2026-12-15T03:40:00+08:00",
+        "lastRun": "2026-12-15T03:50:14.230844+08:00",
+        "nextRun": "2026-12-15T06:40:00+08:00",
         "message": "You are Garett's X AI Tools & Business Collector. Run autonomously; do not ask questions; do not create/update/remove cron jobs. Purpose: search X for AI/tools/workflows/business s"
       },
       {
@@ -315,7 +315,7 @@
         "message": "Search real X/Twitter posts using the x_search tool only. Do not use generic web search for this X job. Use at most 2 x_search calls total for this run. Return exactly 10 non-overl"
       }
     ],
-    "updatedAt": "2026-12-15T01:40:30.190507+08:00"
+    "updatedAt": "2026-12-15T04:51:18.640309+08:00"
   },
   "archive": {
     "sourceFile": "legacy-aicc-items.json",
