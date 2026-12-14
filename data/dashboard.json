@@ -1,7 +1,7 @@
 {
   "meta": {
     "schema": "aicc-dashboard-v1",
-    "generatedAt": "2026-12-14T09:17:44+08:00",
+    "generatedAt": "2026-12-14T09:48:45+08:00",
     "sourceCount": 4,
     "dailySource": "2026-12-14_09-01-59.md",
     "radarSource": "ai_opportunity_radar_20261214_073040.html",
@@ -172,14 +172,25 @@
         "message": "Script exited with code 1 stderr: AI everyday-tools SMTP delivery failed: [Errno 11001] getaddrinfo failed Traceback (most recent call last): File \"D:\\Hermes\\scripts\\send_ai_everyday_tools_brief.py\", line 166, in <module> raise SystemExit(m"
       },
       {
+        "id": "7c5cdfdce2e0",
+        "name": "AICC Dashboard Data Sync",
+        "enabled": true,
+        "state": "error",
+        "schedule": "every 30m",
+        "lastStatus": "error",
+        "lastRun": "2026-12-14T09:17:56.661560+08:00",
+        "nextRun": "2026-12-14T10:18:44.981975+08:00",
+        "message": "Script exited with code 1 stderr: Traceback (most recent call last): File \"D:\\AI_COMMAND_CENTER_PERSONAL\\AICC_V2\\scripts\\publish_if_changed.py\", line 45, in <module> raise SystemExit(main()) ^^^^^^ File \"D:\\AI_COMMAND_CENTER_PERSONAL\\AICC_V"
+      },
+      {
         "id": "a0a3b6174708",
         "name": "WhatsApp link Q&A digest — daily",
         "enabled": true,
         "state": "error",
         "schedule": "30 9 * * *",
         "lastStatus": "error",
-        "lastRun": "2026-12-13T09:30:22.758791+08:00",
-        "nextRun": "2026-12-14T09:30:00+08:00",
+        "lastRun": "2026-12-14T09:30:46.637714+08:00",
+        "nextRun": "2026-12-15T09:30:00+08:00",
         "message": "RuntimeError: Skipped to prevent unintended spend: global inference config drifted since this job was created (model 'gpt-5.6-terra' -> 'gpt-6-astra'), and this job is unpinned. No inference call was made. To run on the new config, pin it e"
       },
       {
@@ -205,17 +216,6 @@
         "message": "You are Garett’s daily AI scout. Do not begin with a generic web-news search. First mine an expert-curator network: Matthew Berman / Forward Future (https://forwardfuture.com/newsl"
       },
       {
-        "id": "7c5cdfdce2e0",
-        "name": "AICC Dashboard Data Sync",
-        "enabled": true,
-        "state": "ok",
-        "schedule": "every 30m",
-        "lastStatus": "ok",
-        "lastRun": "2026-12-14T08:47:43.688930+08:00",
-        "nextRun": "2026-12-14T09:47:43.811092+08:00",
-        "message": "No recent error."
-      },
-      {
         "id": "cac8032fb676",
         "name": "Idea Inbox Harvester — absorb Garett ideas — Every 3 Hours",
         "enabled": true,
@@ -233,8 +233,8 @@
         "state": "ok",
         "schedule": "every 2m",
         "lastStatus": "ok",
-        "lastRun": "2026-12-14T09:15:06.998897+08:00",
-        "nextRun": "2026-12-14T09:19:43.779297+08:00",
+        "lastRun": "2026-12-14T09:47:49.660897+08:00",
+        "nextRun": "2026-12-14T09:49:49.660897+08:00",
         "message": "unused"
       },
       {
@@ -255,8 +255,8 @@
         "state": "ok",
         "schedule": "40 */3 * * *",
         "lastStatus": "ok",
-        "lastRun": "2026-12-14T06:46:44.260205+08:00",
-        "nextRun": "2026-12-14T09:40:00+08:00",
+        "lastRun": "2026-12-14T09:44:26.628783+08:00",
+        "nextRun": "2026-12-14T12:40:00+08:00",
         "message": "You are Garett's X AI Tools & Business Collector. Run autonomously; do not ask questions; do not create/update/remove cron jobs. Purpose: search X for AI/tools/workflows/business s"
       },
       {
@@ -315,7 +315,7 @@
         "message": "Search real X/Twitter posts using the x_search tool only. Do not use generic web search for this X job. Use at most 2 x_search calls total for this run. Return exactly 10 non-overl"
       }
     ],
-    "updatedAt": "2026-12-14T09:17:43.811092+08:00"
+    "updatedAt": "2026-12-14T09:48:44.981975+08:00"
   },
   "archive": {
     "sourceFile": "legacy-aicc-items.json",
