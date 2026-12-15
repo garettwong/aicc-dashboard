@@ -1,7 +1,7 @@
 {
   "meta": {
     "schema": "aicc-dashboard-v1",
-    "generatedAt": "2026-12-15T13:37:06+08:00",
+    "generatedAt": "2026-12-15T15:45:57+08:00",
     "sourceCount": 4,
     "dailySource": "2026-12-15_09-02-10.md",
     "radarSource": "ai_opportunity_radar_20261215_133028.html",
@@ -172,25 +172,14 @@
         "message": "RuntimeError: Skipped to prevent unintended spend: global inference config drifted since this job was created (model 'gpt-5.6-terra' -> 'gpt-6-astra'), and this job is unpinned. No inference call was made. To run on the new config, pin it e"
       },
       {
-        "id": "198f213f6827",
-        "name": "X AI Tools & Business Collector — local only — every 3 hours",
-        "enabled": true,
-        "state": "error",
-        "schedule": "40 */3 * * *",
-        "lastStatus": "error",
-        "lastRun": "2026-12-15T12:41:02.137296+08:00",
-        "nextRun": "2026-12-15T15:40:00+08:00",
-        "message": "RuntimeError: [Errno 11001] getaddrinfo failed"
-      },
-      {
         "id": "e00ffbee1272",
         "name": "AI Command Brief — only useful Telegram push — every 6 hours",
         "enabled": true,
         "state": "ok",
         "schedule": "0 9-21/6 * * *",
         "lastStatus": "ok",
-        "lastRun": "2026-12-15T09:04:33.583109+08:00",
-        "nextRun": "2026-12-15T15:00:00+08:00",
+        "lastRun": "2026-12-15T15:01:58.121452+08:00",
+        "nextRun": "2026-12-15T21:00:00+08:00",
         "message": "You are Garett’s AI-tool filter and operator. Work from the local collectors/idea ledger, then send a Telegram push ONLY when there is a genuinely useful, verified tool or workflow"
       },
       {
@@ -222,8 +211,8 @@
         "state": "ok",
         "schedule": "every 30m",
         "lastStatus": "ok",
-        "lastRun": "2026-12-15T13:06:05.183149+08:00",
-        "nextRun": "2026-12-15T14:07:00.954640+08:00",
+        "lastRun": "2026-12-15T15:10:05.059949+08:00",
+        "nextRun": "2026-12-15T16:11:04.868307+08:00",
         "message": "No recent error."
       },
       {
@@ -244,8 +233,8 @@
         "state": "ok",
         "schedule": "every 2m",
         "lastStatus": "ok",
-        "lastRun": "2026-12-15T13:35:05.330403+08:00",
-        "nextRun": "2026-12-15T13:37:05.330403+08:00",
+        "lastRun": "2026-12-15T15:45:08.351863+08:00",
+        "nextRun": "2026-12-15T15:47:08.351863+08:00",
         "message": "unused"
       },
       {
@@ -258,6 +247,17 @@
         "lastRun": "2026-12-15T13:30:29.004227+08:00",
         "nextRun": "2026-12-15T16:30:00+08:00",
         "message": "Collect OCC AI/news source material locally only. Do not email Garett directly. This job runs the local-only wrapper, which fetches Google News RSS + Hacker News signals and writes"
+      },
+      {
+        "id": "198f213f6827",
+        "name": "X AI Tools & Business Collector — local only — every 3 hours",
+        "enabled": true,
+        "state": "ok",
+        "schedule": "40 */3 * * *",
+        "lastStatus": "ok",
+        "lastRun": "2026-12-15T15:45:57.050428+08:00",
+        "nextRun": "2026-12-15T18:40:00+08:00",
+        "message": "You are Garett's X AI Tools & Business Collector. Run autonomously; do not ask questions; do not create/update/remove cron jobs. Purpose: search X for AI/tools/workflows/business s"
       },
       {
         "id": "4ff5b057b118",
@@ -315,7 +315,7 @@
         "message": "Search real X/Twitter posts using the x_search tool only. Do not use generic web search for this X job. Use at most 2 x_search calls total for this run. Return exactly 10 non-overl"
       }
     ],
-    "updatedAt": "2026-12-15T13:37:00.955639+08:00"
+    "updatedAt": "2026-12-15T15:45:57.051428+08:00"
   },
   "archive": {
     "sourceFile": "legacy-aicc-items.json",
