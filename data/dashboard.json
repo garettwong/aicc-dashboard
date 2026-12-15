@@ -1,10 +1,10 @@
 {
   "meta": {
     "schema": "aicc-dashboard-v1",
-    "generatedAt": "2026-12-15T09:30:26+08:00",
+    "generatedAt": "2026-12-15T10:32:27+08:00",
     "sourceCount": 4,
     "dailySource": "2026-12-15_09-02-10.md",
-    "radarSource": "ai_opportunity_radar_20261215_073046.html",
+    "radarSource": "ai_opportunity_radar_20261215_103049.html",
     "legacyPolicy": "All preserved legacy records are included; archive cards load incrementally."
   },
   "today": {
@@ -14,21 +14,21 @@
     "items": []
   },
   "radar": {
-    "sourceFile": "ai_opportunity_radar_20261215_073046.html",
+    "sourceFile": "ai_opportunity_radar_20261215_103049.html",
     "items": [
       {
-        "id": "radar-825d82041136",
+        "id": "radar-1e51860afdcf",
         "kind": "radar",
-        "title": "Show HN: N-fold, an MCP group chat for AI agents",
-        "summary": "Hacker News reports: Hacker News discussion signal; points=2, comments=0.",
+        "title": "Brazil's Nubank will provide an MCP server for AI agents",
+        "summary": "Hacker News is pointing to a governance signal: AI coding/agent tools are becoming security, privacy, and jurisdiction issues, not just productivity tools.",
         "why": "This maps directly to Garett's AIOS / command-center direction: assistants with memory, tools, scheduled work, and human approval. It can become a personal productivity system or a client setup package.",
         "action": "Add one small AIOS workflow: inbox capture, task triage, daily board update, or scheduled report. Keep human approval before sending anything public.",
         "category": "Agents / Personal AIOS",
         "score": 59,
-        "date": "2026-12-14 22:02",
-        "displayDate": "2026-12-14 22:02",
-        "url": "https://nfoldai.com/",
-        "source": "Trusted news / community signal · Source: Hacker News · Time: 2026-12-14 22:02"
+        "date": "2026-12-15 01:24",
+        "displayDate": "2026-12-15 01:24",
+        "url": "https://nu-mcp.nubank.com.br/",
+        "source": "Trusted news / community signal · Source: Hacker News · Time: 2026-12-15 01:24"
       },
       {
         "id": "radar-06d8d56f34c4",
@@ -167,7 +167,7 @@
         "state": "error",
         "schedule": "30 9 * * *",
         "lastStatus": "error",
-        "lastRun": "2026-12-14T09:30:46.637714+08:00",
+        "lastRun": "2026-12-15T09:30:32.928909+08:00",
         "nextRun": "2026-12-16T09:30:00+08:00",
         "message": "RuntimeError: Skipped to prevent unintended spend: global inference config drifted since this job was created (model 'gpt-5.6-terra' -> 'gpt-6-astra'), and this job is unpinned. No inference call was made. To run on the new config, pin it e"
       },
@@ -211,8 +211,8 @@
         "state": "ok",
         "schedule": "every 30m",
         "lastStatus": "ok",
-        "lastRun": "2026-12-15T08:59:26.007096+08:00",
-        "nextRun": "2026-12-15T10:00:25.619588+08:00",
+        "lastRun": "2026-12-15T10:01:27.585793+08:00",
+        "nextRun": "2026-12-15T11:02:27.203276+08:00",
         "message": "No recent error."
       },
       {
@@ -222,8 +222,8 @@
         "state": "ok",
         "schedule": "10 1-23/3 * * *",
         "lastStatus": "ok",
-        "lastRun": "2026-12-15T07:12:27.223980+08:00",
-        "nextRun": "2026-12-15T10:10:00+08:00",
+        "lastRun": "2026-12-15T10:12:48.282398+08:00",
+        "nextRun": "2026-12-15T13:10:00+08:00",
         "message": "You are Garett's Idea Inbox Harvester. Run autonomously every 2 hours; do not ask questions; do not create/update/remove cron jobs; do not email unless there is an error. Goal: pre"
       },
       {
@@ -233,8 +233,8 @@
         "state": "ok",
         "schedule": "every 2m",
         "lastStatus": "ok",
-        "lastRun": "2026-12-15T09:29:29.564900+08:00",
-        "nextRun": "2026-12-15T09:31:29.564900+08:00",
+        "lastRun": "2026-12-15T10:29:31.180216+08:00",
+        "nextRun": "2026-12-15T10:34:27.175206+08:00",
         "message": "unused"
       },
       {
@@ -244,8 +244,8 @@
         "state": "ok",
         "schedule": "30 1-23/3 * * *",
         "lastStatus": "ok",
-        "lastRun": "2026-12-15T07:30:46.331175+08:00",
-        "nextRun": "2026-12-15T10:30:00+08:00",
+        "lastRun": "2026-12-15T10:30:49.275689+08:00",
+        "nextRun": "2026-12-15T13:30:00+08:00",
         "message": "Collect OCC AI/news source material locally only. Do not email Garett directly. This job runs the local-only wrapper, which fetches Google News RSS + Hacker News signals and writes"
       },
       {
@@ -255,8 +255,8 @@
         "state": "ok",
         "schedule": "40 */3 * * *",
         "lastStatus": "ok",
-        "lastRun": "2026-12-15T06:44:32.005449+08:00",
-        "nextRun": "2026-12-15T09:40:00+08:00",
+        "lastRun": "2026-12-15T09:46:04.068744+08:00",
+        "nextRun": "2026-12-15T12:40:00+08:00",
         "message": "You are Garett's X AI Tools & Business Collector. Run autonomously; do not ask questions; do not create/update/remove cron jobs. Purpose: search X for AI/tools/workflows/business s"
       },
       {
@@ -315,7 +315,7 @@
         "message": "Search real X/Twitter posts using the x_search tool only. Do not use generic web search for this X job. Use at most 2 x_search calls total for this run. Return exactly 10 non-overl"
       }
     ],
-    "updatedAt": "2026-12-15T09:30:25.631591+08:00"
+    "updatedAt": "2026-12-15T10:32:27.204276+08:00"
   },
   "archive": {
     "sourceFile": "legacy-aicc-items.json",
