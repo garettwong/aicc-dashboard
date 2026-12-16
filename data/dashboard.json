@@ -1,10 +1,10 @@
 {
   "meta": {
     "schema": "aicc-dashboard-v1",
-    "generatedAt": "2026-12-17T01:52:41+08:00",
+    "generatedAt": "2026-12-17T04:58:05+08:00",
     "sourceCount": 4,
     "dailySource": "2026-12-16_09-00-59.md",
-    "radarSource": "ai_opportunity_radar_20261217_013101.html",
+    "radarSource": "ai_opportunity_radar_20261217_043028.html",
     "legacyPolicy": "All preserved legacy records are included; archive cards load incrementally."
   },
   "today": {
@@ -14,21 +14,21 @@
     "items": []
   },
   "radar": {
-    "sourceFile": "ai_opportunity_radar_20261217_013101.html",
+    "sourceFile": "ai_opportunity_radar_20261217_043028.html",
     "items": [
       {
-        "id": "radar-1843c1ffe3d0",
+        "id": "radar-b97af37c42d9",
         "kind": "radar",
-        "title": "Endor Labs CEO warns: AI agents are racing ahead of cybersecurity guardrails",
-        "summary": "Help Net Security highlights the risk side of agent work: autonomous tools need permission limits, rollback plans, logs, and human approval before touching production systems.",
+        "title": "Announcing CEL Skills: Empowering AI agents to author, test, debug, and optimize CEL expressions",
+        "summary": "Google Open Source Blog reports: Announcing CEL Skills: Empowering AI agents to author, test, debug, and optimize CEL expressions Google Open Source Blog",
         "why": "This maps directly to Garett's AIOS / command-center direction: assistants with memory, tools, scheduled work, and human approval. It can become a personal productivity system or a client setup package.",
         "action": "Add one small AIOS workflow: inbox capture, task triage, daily board update, or scheduled report. Keep human approval before sending anything public.",
         "category": "Agents / Personal AIOS",
-        "score": 50,
-        "date": "2026-12-16 08:11",
-        "displayDate": "2026-12-16 08:11",
-        "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQazY0TVpoeWlWM3NCZWkwYUh6Q3dWNjQwN1U3Q0xWR0hWNGhHZVhtRTczYVhWclpJYi1VQnpBRnV6d3l3cFdOaGxtMXBic3laS1RFSFF0REl0WFFSYU1BSThMcGpIUko1TlQ3aENNYW1xcldKQkVkc29kMnowMFl6Sm1nMlRtbmhEMXpKeVRXT0xENFE",
-        "source": "News signal — verify before acting · Source: Help Net Security · Time: 2026-12-16 08:11"
+        "score": 46,
+        "date": "2026-12-16 19:30",
+        "displayDate": "2026-12-16 19:30",
+        "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNYTFBUjI4SUZEVXJ0dzJsd0E5R1NNOVBUVTF0SDdnWXJLR3R0bnhRZFhOcjJUUkVoVGRNNEFZSnp4czNNUHN3Zkt4ZW1JT1RtNUJyY3JlWFoySnhjU2gyR0ZZWENqRGpvNHpDalUyZXFmOU93RVF2cmd6MGM5dGtwTHN3ckNSWDBaTHlUcEI1Q1EyRmdZS2t0OE5kYUQ4MUd5Z3pHYmxRekJKSUg0Rm9qRi1RZmNQSEhfUjQ3UEh0bHJnNzBJZ2djRXhwS0hxaXhOMTlfVEt3",
+        "source": "Official / vendor signal · Source: Google Open Source Blog · Time: 2026-12-16 19:30"
       },
       {
         "id": "radar-78300c3f5d63",
@@ -57,6 +57,20 @@
         "displayDate": "2026-12-14 18:04",
         "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxORkg4eTRuNk53ckhXQTM2R2I1S0RwME9iMkQtRzZkU3JMWXdseVdZZmRQb3VRZWNuNnBoeHJBenhYLWcxWm9xLUhkTE5wSXpqMi05M3lSMTNtYzE4ZUlSbUlKSk9NOFh1ZTc4bjJxUFYzOFQtdVRTakJXWVVodkNtSzBJaEtjMXhQbjU1dFFtOVBib3lyeEQ0WnVLdWlpSzk2RDdjdWNPa2F6SGFDU1lMTTdjQXB2eXBWLVAxY2t4T0tCYllQN1A5MzNPVUh1Y1YzVGxFUzRaQlhoYllHdVY3clJwVDlDZEV6aG05U1VsdnJIdXJYMzI1V0x3",
         "source": "News signal — verify before acting · Source: El Paso Times · Time: 2026-12-14 18:04"
+      },
+      {
+        "id": "radar-9ff69e44aaab",
+        "kind": "radar",
+        "title": "Autodesk Fusion MCP Explained: How to Connect AI to Your Design and Engineering Workflows",
+        "summary": "Autodesk reports: Autodesk Fusion MCP Explained: How to Connect AI to Your Design and Engineering Workflows Autodesk",
+        "why": "This is a client-facing opportunity. Garett can package senior visual taste into repeatable critique, mockup, quotation, and presentation workflows for students or clients.",
+        "action": "Create a before/after client visual audit: rough brief → improved hierarchy → final client-ready one-pager. Save it as a reusable template.",
+        "category": "Design / Client Visual Workflow",
+        "score": 77,
+        "date": "2026-12-11 18:25",
+        "displayDate": "2026-12-11 18:25",
+        "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNa1RwM1hJbTZGTXJlTkkya3JFOHczQWxBTHZjMC1YSFV5NmtfU2k2N0xEU2oteFd6Y0JqME14SWFpYnhkTHY3amJnOTZjVC1PeE9PRG96WTZIcy1FcXRuRVNlSm01Ykt0VlVRb1hIdlZWdFNaRy1GOGwyQ3luYS1CMFhnZnNiWnBpMGJuSElwQnlldU1qQ20wSG5hSUNoMVhxYkU0",
+        "source": "News signal — verify before acting · Source: Autodesk · Time: 2026-12-11 18:25"
       },
       {
         "id": "radar-6c7dacda8595",
@@ -101,32 +115,46 @@
         "source": "News signal — verify before acting · Source: 3d adept · Time: 2026-12-11 14:00"
       },
       {
-        "id": "radar-7e5b868bb721",
+        "id": "radar-17a541e47deb",
         "kind": "radar",
-        "title": "CSU students turn AI innovation into real-world impact through Microsoft partnership",
-        "summary": "Colorado State University is an education signal: AI use is becoming normal in learning environments, which creates room for practical, workflow-based teaching rather than abstract AI theory.",
+        "title": "What is Anthropic’s Model 7? Alignment Risks and AI Safety",
+        "summary": "AI Magazine reports: What is Anthropic’s Model 7?",
         "why": "Model and infrastructure changes affect which tools are worth using, teaching, or buying. The practical value is model choice, local-vs-cloud decisions, and reliability for real workflows.",
         "action": "Mark whether this changes your default stack: cloud model, local model, image/3D tool, or coding agent. Test only one workflow before switching.",
         "category": "Models / Infrastructure",
-        "score": 78,
-        "date": "2026-12-15 23:02",
-        "displayDate": "2026-12-15 23:02",
-        "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPckg3Q2tybWRGN1pSc0NJOW8zSDVPTW9tM0RJV1RPdDZhcGlUNVJPZG9uTk1nbXlwYnk4WXN2dGd2UnUza0psTTFvV05xT1ZSZGh6dl9LLTl0eFRYa05PMXR1aUF6SXFHd0dxRkItYzhLOW03UkxDTDI3OThmN09weHpZWUYyR3V3cEV6Ny1HNEJjd2dqbGRjVUp1RHhid01vUWhmRkRtcUtTeC1ySlJsOWZMU2M",
-        "source": "News signal — verify before acting · Source: Colorado State University · Time: 2026-12-15 23:02"
+        "score": 90,
+        "date": "2026-12-14 14:00",
+        "displayDate": "2026-12-14 14:00",
+        "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQaXFYbWt6czlDNnFjSDRzN0ZBRmR3V0d0RWpJRWxKY2Y2NExPOGxPU3k2R2NlNFJoTDdMZkt2Z2RWaElJdTI0QWlFQ1dXWG8tNHJkT0pCUUNwc3FlOFpIYkEyVnlLN3Z6ckZNQ1UzZ0JUTDBnVkQyZFRMS2huaHRmTXVrWl8zbkhFUzBtUmdzVXhsLThsOVpWV3ZmUFc4c2VVbW1zd0RhWXBmempOd2NwOVRTSWlfUQ",
+        "source": "News signal — verify before acting · Source: AI Magazine · Time: 2026-12-14 14:00"
       },
       {
-        "id": "radar-2073157078dc",
+        "id": "radar-e7ea762abfa6",
         "kind": "radar",
-        "title": "AI agent working a dozen retail shops, Many Popped in US, Australia, and Europe",
-        "summary": "Hacker News reports: Hacker News discussion signal; points=2, comments=0.",
+        "title": "Can AI Agent be a Teammate? Ethical Design in AI-Enabled Workplaces",
+        "summary": "UNESCO reports: Can AI Agent be a Teammate?",
+        "why": "This is a client-facing opportunity. Garett can package senior visual taste into repeatable critique, mockup, quotation, and presentation workflows for students or clients.",
+        "action": "Create a before/after client visual audit: rough brief → improved hierarchy → final client-ready one-pager. Save it as a reusable template.",
+        "category": "Design / Client Visual Workflow",
+        "score": 66,
+        "date": "2026-12-14 10:26",
+        "displayDate": "2026-12-14 10:26",
+        "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPc0h1Uk9TUTlQT2Zwa0dxbDJLa3BFOWNqR3BCUTN1bm00Nml1b0o3WnM0bC1OOEF3ZW9TSjFOVTNBb0oxLVE0WHhMOHFTVmw0QTVIMXhDY0NoZThQLUZMNVBwMzZKTV9DeENHeHdUVEdZREg2Tl8tb2hVY0FzV1JjemdlRk56X0REX2JpWHhCVkZSSDZmcUFoZWdOUHFWNU5wb3ZSRVlzMUtKUQ",
+        "source": "News signal — verify before acting · Source: UNESCO · Time: 2026-12-14 10:26"
+      },
+      {
+        "id": "radar-a429cc50e2ba",
+        "kind": "radar",
+        "title": "Show HN: Pittari – open-source and transparent data brokering service",
+        "summary": "Hacker News reports: Hacker News discussion signal; points=1, comments=0.",
         "why": "This maps directly to Garett's AIOS / command-center direction: assistants with memory, tools, scheduled work, and human approval. It can become a personal productivity system or a client setup package.",
         "action": "Add one small AIOS workflow: inbox capture, task triage, daily board update, or scheduled report. Keep human approval before sending anything public.",
         "category": "Agents / Personal AIOS",
         "score": 43,
-        "date": "2026-12-16 17:02",
-        "displayDate": "2026-12-16 17:02",
-        "url": "https://lupovis.io/blog/ai-agent-authorised-pentest-retail-shops",
-        "source": "Trusted news / community signal · Source: Hacker News · Time: 2026-12-16 17:02"
+        "date": "2026-12-16 20:28",
+        "displayDate": "2026-12-16 20:28",
+        "url": "https://github.com/pittari-hq/pittari",
+        "source": "Trusted news / community signal · Source: Hacker News · Time: 2026-12-16 20:28"
       }
     ]
   },
@@ -183,8 +211,8 @@
         "state": "ok",
         "schedule": "every 30m",
         "lastStatus": "ok",
-        "lastRun": "2026-12-17T01:22:40.873170+08:00",
-        "nextRun": "2026-12-17T02:22:40.959442+08:00",
+        "lastRun": "2026-12-17T04:27:04.514133+08:00",
+        "nextRun": "2026-12-17T05:28:04.249127+08:00",
         "message": "No recent error."
       },
       {
@@ -194,8 +222,8 @@
         "state": "ok",
         "schedule": "10 1-23/3 * * *",
         "lastStatus": "ok",
-        "lastRun": "2026-12-17T01:12:28.011362+08:00",
-        "nextRun": "2026-12-17T04:10:00+08:00",
+        "lastRun": "2026-12-17T04:11:56.048527+08:00",
+        "nextRun": "2026-12-17T07:10:00+08:00",
         "message": "You are Garett's Idea Inbox Harvester. Run autonomously every 2 hours; do not ask questions; do not create/update/remove cron jobs; do not email unless there is an error. Goal: pre"
       },
       {
@@ -205,8 +233,8 @@
         "state": "ok",
         "schedule": "every 2m",
         "lastStatus": "ok",
-        "lastRun": "2026-12-17T01:51:46.204804+08:00",
-        "nextRun": "2026-12-17T01:53:46.204804+08:00",
+        "lastRun": "2026-12-17T04:55:10.034153+08:00",
+        "nextRun": "2026-12-17T05:00:04.242604+08:00",
         "message": "unused"
       },
       {
@@ -216,8 +244,8 @@
         "state": "ok",
         "schedule": "30 1-23/3 * * *",
         "lastStatus": "ok",
-        "lastRun": "2026-12-17T01:31:01.364062+08:00",
-        "nextRun": "2026-12-17T04:30:00+08:00",
+        "lastRun": "2026-12-17T04:30:28.781134+08:00",
+        "nextRun": "2026-12-17T07:30:00+08:00",
         "message": "Collect OCC AI/news source material locally only. Do not email Garett directly. This job runs the local-only wrapper, which fetches Google News RSS + Hacker News signals and writes"
       },
       {
@@ -227,8 +255,8 @@
         "state": "ok",
         "schedule": "40 */3 * * *",
         "lastStatus": "ok",
-        "lastRun": "2026-12-17T00:46:09.647285+08:00",
-        "nextRun": "2026-12-17T03:40:00+08:00",
+        "lastRun": "2026-12-17T03:46:30.024204+08:00",
+        "nextRun": "2026-12-17T06:40:00+08:00",
         "message": "You are Garett's X AI Tools & Business Collector. Run autonomously; do not ask questions; do not create/update/remove cron jobs. Purpose: search X for AI/tools/workflows/business s"
       },
       {
@@ -287,7 +315,7 @@
         "message": "Search real X/Twitter posts using the x_search tool only. Do not use generic web search for this X job. Use at most 2 x_search calls total for this run. Return exactly 10 non-overl"
       }
     ],
-    "updatedAt": "2026-12-17T01:52:40.960450+08:00"
+    "updatedAt": "2026-12-17T04:58:04.249127+08:00"
   },
   "archive": {
     "sourceFile": "legacy-aicc-items.json",
