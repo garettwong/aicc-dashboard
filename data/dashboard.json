@@ -1,10 +1,10 @@
 {
   "meta": {
     "schema": "aicc-dashboard-v1",
-    "generatedAt": "2026-12-16T13:58:16+08:00",
+    "generatedAt": "2026-12-16T16:37:20+08:00",
     "sourceCount": 4,
     "dailySource": "2026-12-16_09-00-59.md",
-    "radarSource": "ai_opportunity_radar_20261216_133043.html",
+    "radarSource": "ai_opportunity_radar_20261216_163044.html",
     "legacyPolicy": "All preserved legacy records are included; archive cards load incrementally."
   },
   "today": {
@@ -14,35 +14,35 @@
     "items": []
   },
   "radar": {
-    "sourceFile": "ai_opportunity_radar_20261216_133043.html",
+    "sourceFile": "ai_opportunity_radar_20261216_163044.html",
     "items": [
       {
-        "id": "radar-ab7038db455b",
+        "id": "radar-c4ab2075c5f6",
         "kind": "radar",
-        "title": "Cloud Security Alliance Outlines Framework for Securing Autonomous AI Agents",
-        "summary": "Campus Technology reports: Cloud Security Alliance Outlines Framework for Securing Autonomous AI Agents Campus Technology",
+        "title": "0security: Open-source AI security agents",
+        "summary": "Help Net Security reports: 0security: Open-source AI security agents Help Net Security",
         "why": "This maps directly to Garett's AIOS / command-center direction: assistants with memory, tools, scheduled work, and human approval. It can become a personal productivity system or a client setup package.",
         "action": "Add one small AIOS workflow: inbox capture, task triage, daily board update, or scheduled report. Keep human approval before sending anything public.",
         "category": "Agents / Personal AIOS",
         "score": 50,
-        "date": "2026-12-15 18:49",
-        "displayDate": "2026-12-15 18:49",
-        "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOR1hFMGtCYi1yZXN4RHh4SkIzUkJfYWVWcXJYZkxLR28yRUdVYS1OQVUxTnFjSF9FdS0xSTM1M0RVaTFXcHRJLXJDRmtJR0d4Y0FBRk10dE5QWHBQUjlERGw1Q1plZlNBMWdTUXRiZ0hsYXpER2F0MjVSQk02dzBnbThJZmprVnktT21IcmhOci1GelFsY1RzalhxZ1pJM2NxenpfanRBSXRtMmZRcThvdXZxT0VNVXlVVXdjSWtnaXY1MmkwOUJiOFhn",
-        "source": "News signal — verify before acting · Source: Campus Technology · Time: 2026-12-15 18:49"
+        "date": "2026-12-16 07:00",
+        "displayDate": "2026-12-16 07:00",
+        "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQSDAtcmFOTi1EemVGSzlEXzI0OTlLVklacUtYYV9uWDNZejZhQUNFdHpjRFJibzk4Rnl5WGt2bVBKbzBicGNjb1hzVmswa3NwUEhXcjFpNVRGUzc4YzVjbGltNlZONEUzS3lXUHNEcEx3MFgwSkVCeFJBelJqSExsc2ltZ0hDVUx0alVQaA",
+        "source": "News signal — verify before acting · Source: Help Net Security · Time: 2026-12-16 07:00"
       },
       {
-        "id": "radar-57f0e46c89b2",
+        "id": "radar-69a3a72e6d69",
         "kind": "radar",
-        "title": "Sakana Code: Apache 2.0 Coding Agent, Fugu Max v2",
-        "summary": "shattered.io reports: Sakana Code: Apache 2.0 Coding Agent, Fugu Max v2 shattered.io",
+        "title": "OpenCode vs Claude Code: Which to Use Now That Your Claude Plan Works in Both",
+        "summary": "Fello AI reports: OpenCode vs Claude Code: Which to Use Now That Your Claude Plan Works in Both Fello AI",
         "why": "This matters because AI-built apps and dashboards still need safety, review, testing, and cost control. Garett can turn this into a practical “safe vibe coding” lesson or service.",
         "action": "Create a safety checklist: dependency lock, secret scan, test run, screenshot proof, and rollback plan before accepting AI-generated code.",
         "category": "Coding / Vibe Coding Operations",
         "score": 100,
-        "date": "2026-12-16 05:11",
-        "displayDate": "2026-12-16 05:11",
-        "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPelI0bV81UXdHV1NBNzluLUpEeFBkT3Zzdi03N3V6b1g3OG92RlY0bzlXSm1LN2FKdlNyTXFaREs0SjhxakxwaTd5TldXVnFQeHBlNkhHNjluN1h2UUZHeFg2TEFTZzhVQkxpZkxlWHJ2c25mQWJ0c1QxdE96TnZmNHNiVDFYeUYyLXhzQ0VETQ",
-        "source": "News signal — verify before acting · Source: shattered.io · Time: 2026-12-16 05:11"
+        "date": "2026-12-16 06:07",
+        "displayDate": "2026-12-16 06:07",
+        "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE51ZkpFN3VUZ1BpeUo4WG56S2VSZkZzVWl5cTh0YmU0cVZPQ21MLVB5Nm9zeTBUUTNIb2I1bTlCWWpPX0doNk1SODZ6cFlkS3hjQmFXVEk1NA",
+        "source": "News signal — verify before acting · Source: Fello AI · Time: 2026-12-16 06:07"
       },
       {
         "id": "radar-9f57c3ab4c7c",
@@ -87,32 +87,18 @@
         "source": "Trusted news / community signal · Source: Tom's Hardware · Time: 2026-12-14 15:37"
       },
       {
-        "id": "radar-04a8b4b4dfa7",
+        "id": "radar-57f0e46c89b2",
         "kind": "radar",
-        "title": "Live Workshop: Detecting Unauthorized AI Agents (OpenClaw) in Microsoft Intune",
-        "summary": "Hacker News is an education signal: AI use is becoming normal in learning environments, which creates room for practical, workflow-based teaching rather than abstract AI theory.",
-        "why": "This is a direct signal for workshops, course modules, client audits, or freelance service offers. The key is turning the news into one clear offer with proof and pricing.",
-        "action": "Turn it into a micro-offer: target audience, pain point, 20-minute demo, deliverable, price range, and proof needed before selling.",
-        "category": "Teaching / Consulting Opportunity",
-        "score": 57,
-        "date": "2026-12-16 00:51",
-        "displayDate": "2026-12-16 00:51",
-        "url": "https://eventbrite.co.uk/e/mastering-ai-powered-endpoint-management-with-microsoft-intune-and-security-tickets-2003425817551",
-        "source": "Trusted news / community signal · Source: Hacker News · Time: 2026-12-16 00:51"
-      },
-      {
-        "id": "radar-7f6b38234fe9",
-        "kind": "radar",
-        "title": "GitHub Says Copilot Fusion Cuts Coding-Agent Costs 58%, Energy 41% vs. Claude Code",
-        "summary": "BigGo Finance reports: GitHub Says Copilot Fusion Cuts Coding-Agent Costs 58%, Energy 41% vs.",
+        "title": "Sakana Code: Apache 2.0 Coding Agent, Fugu Max v2",
+        "summary": "shattered.io reports: Sakana Code: Apache 2.0 Coding Agent, Fugu Max v2 shattered.io",
         "why": "This matters because AI-built apps and dashboards still need safety, review, testing, and cost control. Garett can turn this into a practical “safe vibe coding” lesson or service.",
         "action": "Create a safety checklist: dependency lock, secret scan, test run, screenshot proof, and rollback plan before accepting AI-generated code.",
         "category": "Coding / Vibe Coding Operations",
         "score": 100,
-        "date": "2026-12-16 03:05",
-        "displayDate": "2026-12-16 03:05",
-        "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5lVklLQkhaQkl1eVhsZ2hUTW5iTEJURnpZYVpoUVc1U2NEM1hNTGlBX1gzekd2NWNpT09JdlRRWnBGWm5CenNQYjVaLVlZVnlFV1ptVzhBTHVGRHVoMl9GM0JzODducTAzT0VWN3RqODVHMnQ5ZWc",
-        "source": "News signal — verify before acting · Source: BigGo Finance · Time: 2026-12-16 03:05"
+        "date": "2026-12-16 05:11",
+        "displayDate": "2026-12-16 05:11",
+        "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPelI0bV81UXdHV1NBNzluLUpEeFBkT3Zzdi03N3V6b1g3OG92RlY0bzlXSm1LN2FKdlNyTXFaREs0SjhxakxwaTd5TldXVnFQeHBlNkhHNjluN1h2UUZHeFg2TEFTZzhVQkxpZkxlWHJ2c25mQWJ0c1QxdE96TnZmNHNiVDFYeUYyLXhzQ0VETQ",
+        "source": "News signal — verify before acting · Source: shattered.io · Time: 2026-12-16 05:11"
       },
       {
         "id": "radar-ad00c7f44093",
@@ -155,6 +141,20 @@
         "displayDate": "2026-12-14 10:26",
         "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPc0h1Uk9TUTlQT2Zwa0dxbDJLa3BFOWNqR3BCUTN1bm00Nml1b0o3WnM0bC1OOEF3ZW9TSjFOVTNBb0oxLVE0WHhMOHFTVmw0QTVIMXhDY0NoZThQLUZMNVBwMzZKTV9DeENHeHdUVEdZREg2Tl8tb2hVY0FzV1JjemdlRk56X0REX2JpWHhCVkZSSDZmcUFoZWdOUHFWNU5wb3ZSRVlzMUtKUQ",
         "source": "News signal — verify before acting · Source: UNESCO · Time: 2026-12-14 10:26"
+      },
+      {
+        "id": "radar-ab7038db455b",
+        "kind": "radar",
+        "title": "Cloud Security Alliance Outlines Framework for Securing Autonomous AI Agents",
+        "summary": "Campus Technology reports: Cloud Security Alliance Outlines Framework for Securing Autonomous AI Agents Campus Technology",
+        "why": "This maps directly to Garett's AIOS / command-center direction: assistants with memory, tools, scheduled work, and human approval. It can become a personal productivity system or a client setup package.",
+        "action": "Add one small AIOS workflow: inbox capture, task triage, daily board update, or scheduled report. Keep human approval before sending anything public.",
+        "category": "Agents / Personal AIOS",
+        "score": 50,
+        "date": "2026-12-15 18:49",
+        "displayDate": "2026-12-15 18:49",
+        "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOR1hFMGtCYi1yZXN4RHh4SkIzUkJfYWVWcXJYZkxLR28yRUdVYS1OQVUxTnFjSF9FdS0xSTM1M0RVaTFXcHRJLXJDRmtJR0d4Y0FBRk10dE5QWHBQUjlERGw1Q1plZlNBMWdTUXRiZ0hsYXpER2F0MjVSQk02dzBnbThJZmprVnktT21IcmhOci1GelFsY1RzalhxZ1pJM2NxenpfanRBSXRtMmZRcThvdXZxT0VNVXlVVXdjSWtnaXY1MmkwOUJiOFhn",
+        "source": "News signal — verify before acting · Source: Campus Technology · Time: 2026-12-15 18:49"
       }
     ]
   },
@@ -178,8 +178,8 @@
         "state": "ok",
         "schedule": "0 9-21/6 * * *",
         "lastStatus": "ok",
-        "lastRun": "2026-12-16T09:02:37.135533+08:00",
-        "nextRun": "2026-12-16T15:00:00+08:00",
+        "lastRun": "2026-12-16T15:04:47.250865+08:00",
+        "nextRun": "2026-12-16T21:00:00+08:00",
         "message": "You are Garett’s AI-tool filter and operator. Work from the local collectors/idea ledger, then send a Telegram push ONLY when there is a genuinely useful, verified tool or workflow"
       },
       {
@@ -211,8 +211,8 @@
         "state": "ok",
         "schedule": "every 30m",
         "lastStatus": "ok",
-        "lastRun": "2026-12-16T13:27:16.169565+08:00",
-        "nextRun": "2026-12-16T14:28:15.763109+08:00",
+        "lastRun": "2026-12-16T16:06:20.436955+08:00",
+        "nextRun": "2026-12-16T17:07:20.051371+08:00",
         "message": "No recent error."
       },
       {
@@ -222,8 +222,8 @@
         "state": "ok",
         "schedule": "10 1-23/3 * * *",
         "lastStatus": "ok",
-        "lastRun": "2026-12-16T13:12:18.390978+08:00",
-        "nextRun": "2026-12-16T16:10:00+08:00",
+        "lastRun": "2026-12-16T16:12:46.946069+08:00",
+        "nextRun": "2026-12-16T19:10:00+08:00",
         "message": "You are Garett's Idea Inbox Harvester. Run autonomously every 2 hours; do not ask questions; do not create/update/remove cron jobs; do not email unless there is an error. Goal: pre"
       },
       {
@@ -233,8 +233,8 @@
         "state": "ok",
         "schedule": "every 2m",
         "lastStatus": "ok",
-        "lastRun": "2026-12-16T13:57:20.316000+08:00",
-        "nextRun": "2026-12-16T13:59:20.316000+08:00",
+        "lastRun": "2026-12-16T16:36:26.356602+08:00",
+        "nextRun": "2026-12-16T16:38:26.356602+08:00",
         "message": "unused"
       },
       {
@@ -244,8 +244,8 @@
         "state": "ok",
         "schedule": "30 1-23/3 * * *",
         "lastStatus": "ok",
-        "lastRun": "2026-12-16T13:30:43.853749+08:00",
-        "nextRun": "2026-12-16T16:30:00+08:00",
+        "lastRun": "2026-12-16T16:30:45.067580+08:00",
+        "nextRun": "2026-12-16T19:30:00+08:00",
         "message": "Collect OCC AI/news source material locally only. Do not email Garett directly. This job runs the local-only wrapper, which fetches Google News RSS + Hacker News signals and writes"
       },
       {
@@ -255,8 +255,8 @@
         "state": "ok",
         "schedule": "40 */3 * * *",
         "lastStatus": "ok",
-        "lastRun": "2026-12-16T12:47:36.511926+08:00",
-        "nextRun": "2026-12-16T15:40:00+08:00",
+        "lastRun": "2026-12-16T15:44:02.694318+08:00",
+        "nextRun": "2026-12-16T18:40:00+08:00",
         "message": "You are Garett's X AI Tools & Business Collector. Run autonomously; do not ask questions; do not create/update/remove cron jobs. Purpose: search X for AI/tools/workflows/business s"
       },
       {
@@ -315,7 +315,7 @@
         "message": "Search real X/Twitter posts using the x_search tool only. Do not use generic web search for this X job. Use at most 2 x_search calls total for this run. Return exactly 10 non-overl"
       }
     ],
-    "updatedAt": "2026-12-16T13:58:15.764109+08:00"
+    "updatedAt": "2026-12-16T16:37:20.052372+08:00"
   },
   "archive": {
     "sourceFile": "legacy-aicc-items.json",
