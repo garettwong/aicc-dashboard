@@ -1,7 +1,7 @@
 {
   "meta": {
     "schema": "aicc-dashboard-v1",
-    "generatedAt": "2026-12-17T19:58:17+08:00",
+    "generatedAt": "2026-12-17T21:02:44+08:00",
     "sourceCount": 4,
     "dailySource": "2026-12-17_09-01-53.md",
     "radarSource": "ai_opportunity_radar_20261217_193054.html",
@@ -161,17 +161,6 @@
   "health": {
     "jobs": [
       {
-        "id": "e00ffbee1272",
-        "name": "AI Command Brief — only useful Telegram push — every 6 hours",
-        "enabled": true,
-        "state": "error",
-        "schedule": "0 9-21/6 * * *",
-        "lastStatus": "error",
-        "lastRun": "2026-12-17T15:02:10.364295+08:00",
-        "nextRun": "2026-12-17T21:00:00+08:00",
-        "message": "RuntimeError: Connection error."
-      },
-      {
         "id": "a0a3b6174708",
         "name": "WhatsApp link Q&A digest — daily",
         "enabled": true,
@@ -181,6 +170,17 @@
         "lastRun": "2026-12-17T09:30:20.928135+08:00",
         "nextRun": "2026-12-18T09:30:00+08:00",
         "message": "RuntimeError: Skipped to prevent unintended spend: global inference config drifted since this job was created (model 'gpt-5.6-terra' -> 'gpt-6-astra'), and this job is unpinned. No inference call was made. To run on the new config, pin it e"
+      },
+      {
+        "id": "e00ffbee1272",
+        "name": "AI Command Brief — only useful Telegram push — every 6 hours",
+        "enabled": true,
+        "state": "ok",
+        "schedule": "0 9-21/6 * * *",
+        "lastStatus": "ok",
+        "lastRun": "2026-12-17T21:02:43.601724+08:00",
+        "nextRun": "2026-12-18T09:00:00+08:00",
+        "message": "You are Garett’s AI-tool filter and operator. Work from the local collectors/idea ledger, then send a Telegram push ONLY when there is a genuinely useful, verified tool or workflow"
       },
       {
         "id": "ac7e45cc6fc4",
@@ -211,8 +211,8 @@
         "state": "ok",
         "schedule": "every 30m",
         "lastStatus": "ok",
-        "lastRun": "2026-12-17T19:27:20.931363+08:00",
-        "nextRun": "2026-12-17T20:28:16.807232+08:00",
+        "lastRun": "2026-12-17T20:29:18.749021+08:00",
+        "nextRun": "2026-12-17T21:30:18.473013+08:00",
         "message": "No recent error."
       },
       {
@@ -233,8 +233,8 @@
         "state": "ok",
         "schedule": "every 2m",
         "lastStatus": "ok",
-        "lastRun": "2026-12-17T19:57:20.795755+08:00",
-        "nextRun": "2026-12-17T19:59:20.795755+08:00",
+        "lastRun": "2026-12-17T21:00:24.727741+08:00",
+        "nextRun": "2026-12-17T21:02:24.727741+08:00",
         "message": "unused"
       },
       {
@@ -315,7 +315,7 @@
         "message": "Search real X/Twitter posts using the x_search tool only. Do not use generic web search for this X job. Use at most 2 x_search calls total for this run. Return exactly 10 non-overl"
       }
     ],
-    "updatedAt": "2026-12-17T19:58:16.807803+08:00"
+    "updatedAt": "2026-12-17T21:02:43.602724+08:00"
   },
   "archive": {
     "sourceFile": "legacy-aicc-items.json",
