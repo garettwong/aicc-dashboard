@@ -1,7 +1,7 @@
 {
   "meta": {
     "schema": "aicc-dashboard-v1",
-    "generatedAt": "2026-12-17T18:56:16+08:00",
+    "generatedAt": "2026-12-17T19:27:17+08:00",
     "sourceCount": 4,
     "dailySource": "2026-12-17_09-01-53.md",
     "radarSource": "ai_opportunity_radar_20261217_133049.html",
@@ -172,17 +172,6 @@
         "message": "RuntimeError: Connection error."
       },
       {
-        "id": "cac8032fb676",
-        "name": "Idea Inbox Harvester — absorb Garett ideas — Every 3 Hours",
-        "enabled": true,
-        "state": "error",
-        "schedule": "10 1-23/3 * * *",
-        "lastStatus": "error",
-        "lastRun": "2026-12-17T16:12:07.535477+08:00",
-        "nextRun": "2026-12-17T19:10:00+08:00",
-        "message": "RuntimeError: Connection error."
-      },
-      {
         "id": "a0a3b6174708",
         "name": "WhatsApp link Q&A digest — daily",
         "enabled": true,
@@ -222,9 +211,20 @@
         "state": "ok",
         "schedule": "every 30m",
         "lastStatus": "ok",
-        "lastRun": "2026-12-17T18:25:15.301228+08:00",
-        "nextRun": "2026-12-17T19:26:15.159511+08:00",
+        "lastRun": "2026-12-17T18:56:20.698668+08:00",
+        "nextRun": "2026-12-17T19:57:15.972005+08:00",
         "message": "No recent error."
+      },
+      {
+        "id": "cac8032fb676",
+        "name": "Idea Inbox Harvester — absorb Garett ideas — Every 3 Hours",
+        "enabled": true,
+        "state": "ok",
+        "schedule": "10 1-23/3 * * *",
+        "lastStatus": "ok",
+        "lastRun": "2026-12-17T19:12:08.650312+08:00",
+        "nextRun": "2026-12-17T22:10:00+08:00",
+        "message": "You are Garett's Idea Inbox Harvester. Run autonomously every 2 hours; do not ask questions; do not create/update/remove cron jobs; do not email unless there is an error. Goal: pre"
       },
       {
         "id": "94b67a9712b2",
@@ -233,8 +233,8 @@
         "state": "ok",
         "schedule": "every 2m",
         "lastStatus": "ok",
-        "lastRun": "2026-12-17T18:54:18.666068+08:00",
-        "nextRun": "2026-12-17T18:56:18.666068+08:00",
+        "lastRun": "2026-12-17T19:24:19.083497+08:00",
+        "nextRun": "2026-12-17T19:29:15.959200+08:00",
         "message": "unused"
       },
       {
@@ -315,7 +315,7 @@
         "message": "Search real X/Twitter posts using the x_search tool only. Do not use generic web search for this X job. Use at most 2 x_search calls total for this run. Return exactly 10 non-overl"
       }
     ],
-    "updatedAt": "2026-12-17T18:56:15.159511+08:00"
+    "updatedAt": "2026-12-17T19:27:15.973004+08:00"
   },
   "archive": {
     "sourceFile": "legacy-aicc-items.json",
