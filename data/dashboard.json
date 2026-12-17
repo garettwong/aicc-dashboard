@@ -1,7 +1,7 @@
 {
   "meta": {
     "schema": "aicc-dashboard-v1",
-    "generatedAt": "2026-12-17T15:50:29+08:00",
+    "generatedAt": "2026-12-17T16:21:30+08:00",
     "sourceCount": 4,
     "dailySource": "2026-12-17_09-01-53.md",
     "radarSource": "ai_opportunity_radar_20261217_133049.html",
@@ -178,9 +178,20 @@
         "state": "error",
         "schedule": "every 30m",
         "lastStatus": "error",
-        "lastRun": "2026-12-17T15:19:41.636279+08:00",
-        "nextRun": "2026-12-17T16:20:28.324571+08:00",
+        "lastRun": "2026-12-17T15:50:42.207246+08:00",
+        "nextRun": "2026-12-17T16:51:29.226211+08:00",
         "message": "Script exited with code 1 stderr: Traceback (most recent call last): File \"D:\\AI_COMMAND_CENTER_PERSONAL\\AICC_V2\\scripts\\publish_if_changed.py\", line 45, in <module> raise SystemExit(main()) ^^^^^^ File \"D:\\AI_COMMAND_CENTER_PERSONAL\\AICC_V"
+      },
+      {
+        "id": "cac8032fb676",
+        "name": "Idea Inbox Harvester — absorb Garett ideas — Every 3 Hours",
+        "enabled": true,
+        "state": "error",
+        "schedule": "10 1-23/3 * * *",
+        "lastStatus": "error",
+        "lastRun": "2026-12-17T16:12:07.535477+08:00",
+        "nextRun": "2026-12-17T19:10:00+08:00",
+        "message": "RuntimeError: Connection error."
       },
       {
         "id": "a0a3b6174708",
@@ -227,25 +238,14 @@
         "message": "Unused: this no-agent job runs the SMTP delivery script only. It sends the latest unsent AI Everyday works tools briefing directly to garettwong@gmail.com using a fresh authenticat"
       },
       {
-        "id": "cac8032fb676",
-        "name": "Idea Inbox Harvester — absorb Garett ideas — Every 3 Hours",
-        "enabled": true,
-        "state": "ok",
-        "schedule": "10 1-23/3 * * *",
-        "lastStatus": "ok",
-        "lastRun": "2026-12-17T13:12:12.399279+08:00",
-        "nextRun": "2026-12-17T16:10:00+08:00",
-        "message": "You are Garett's Idea Inbox Harvester. Run autonomously every 2 hours; do not ask questions; do not create/update/remove cron jobs; do not email unless there is an error. Goal: pre"
-      },
-      {
         "id": "94b67a9712b2",
         "name": "Live AI usage API collector",
         "enabled": true,
         "state": "ok",
         "schedule": "every 2m",
         "lastStatus": "ok",
-        "lastRun": "2026-12-17T15:49:44.105806+08:00",
-        "nextRun": "2026-12-17T15:51:44.105806+08:00",
+        "lastRun": "2026-12-17T16:19:44.958314+08:00",
+        "nextRun": "2026-12-17T16:21:44.958314+08:00",
         "message": "unused"
       },
       {
@@ -315,7 +315,7 @@
         "message": "Search real X/Twitter posts using the x_search tool only. Do not use generic web search for this X job. Use at most 2 x_search calls total for this run. Return exactly 10 non-overl"
       }
     ],
-    "updatedAt": "2026-12-17T15:50:28.325571+08:00"
+    "updatedAt": "2026-12-17T16:21:29.226211+08:00"
   },
   "archive": {
     "sourceFile": "legacy-aicc-items.json",
