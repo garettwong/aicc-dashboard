@@ -1,7 +1,7 @@
 {
   "meta": {
     "schema": "aicc-dashboard-v1",
-    "generatedAt": "2026-12-19T13:48:40+08:00",
+    "generatedAt": "2026-12-19T15:20:50+08:00",
     "sourceCount": 4,
     "dailySource": "2026-12-19_09-00-58.md",
     "radarSource": "ai_opportunity_radar_20261219_133056.html",
@@ -147,17 +147,6 @@
   "health": {
     "jobs": [
       {
-        "id": "e00ffbee1272",
-        "name": "AI Command Brief — only useful Telegram push — every 6 hours",
-        "enabled": true,
-        "state": "error",
-        "schedule": "0 9-21/6 * * *",
-        "lastStatus": "error",
-        "lastRun": "2026-12-19T09:00:49.297273+08:00",
-        "nextRun": "2026-12-19T15:00:00+08:00",
-        "message": "RuntimeError: HTTP 429: The usage limit has been reached"
-      },
-      {
         "id": "ac7e45cc6fc4",
         "name": "ai-everyday-work-tools",
         "enabled": true,
@@ -202,6 +191,17 @@
         "message": "RuntimeError: HTTP 429: The usage limit has been reached"
       },
       {
+        "id": "e00ffbee1272",
+        "name": "AI Command Brief — only useful Telegram push — every 6 hours",
+        "enabled": true,
+        "state": "ok",
+        "schedule": "0 9-21/6 * * *",
+        "lastStatus": "ok",
+        "lastRun": "2026-12-19T15:02:05.458634+08:00",
+        "nextRun": "2026-12-19T21:00:00+08:00",
+        "message": "You are Garett’s AI-tool filter and operator. Work from the local collectors/idea ledger, then send a Telegram push ONLY when there is a genuinely useful, verified tool or workflow"
+      },
+      {
         "id": "a21bade0ba2a",
         "name": "ai-everyday-work-tools-smtp-delivery",
         "enabled": true,
@@ -219,8 +219,8 @@
         "state": "ok",
         "schedule": "every 30m",
         "lastStatus": "ok",
-        "lastRun": "2026-12-19T13:17:39.541404+08:00",
-        "nextRun": "2026-12-19T14:18:39.387392+08:00",
+        "lastRun": "2026-12-19T14:49:49.847620+08:00",
+        "nextRun": "2026-12-19T15:50:49.762425+08:00",
         "message": "No recent error."
       },
       {
@@ -230,8 +230,8 @@
         "state": "ok",
         "schedule": "every 2m",
         "lastStatus": "ok",
-        "lastRun": "2026-12-19T13:47:47.035618+08:00",
-        "nextRun": "2026-12-19T13:49:47.035618+08:00",
+        "lastRun": "2026-12-19T15:18:54.434039+08:00",
+        "nextRun": "2026-12-19T15:20:54.434039+08:00",
         "message": "unused"
       },
       {
@@ -301,7 +301,7 @@
         "message": "Search real X/Twitter posts using the x_search tool only. Do not use generic web search for this X job. Use at most 2 x_search calls total for this run. Return exactly 10 non-overl"
       }
     ],
-    "updatedAt": "2026-12-19T13:48:39.388606+08:00"
+    "updatedAt": "2026-12-19T15:20:49.764027+08:00"
   },
   "archive": {
     "sourceFile": "legacy-aicc-items.json",
