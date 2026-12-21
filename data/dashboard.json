@@ -1,10 +1,10 @@
 {
   "meta": {
     "schema": "aicc-dashboard-v1",
-    "generatedAt": "2026-12-21T16:51:11+08:00",
+    "generatedAt": "2026-12-21T19:57:16+08:00",
     "sourceCount": 4,
     "dailySource": "2026-12-21_09-02-27.md",
-    "radarSource": "ai_opportunity_radar_20261221_163035.html",
+    "radarSource": "ai_opportunity_radar_20261221_193036.html",
     "legacyPolicy": "All preserved legacy records are included; archive cards load incrementally."
   },
   "today": {
@@ -14,35 +14,35 @@
     "items": []
   },
   "radar": {
-    "sourceFile": "ai_opportunity_radar_20261221_163035.html",
+    "sourceFile": "ai_opportunity_radar_20261221_193036.html",
     "items": [
       {
-        "id": "radar-50afdaf856bc",
+        "id": "radar-d22af075d71a",
         "kind": "radar",
-        "title": "Show HN: Agent-compress – open-source tool to shrink AI agent chats on macOS",
-        "summary": "Hacker News reports: Hacker News discussion signal; points=1, comments=0.",
+        "title": "Lefos – An AI agent from Earendil, the team behind Pi",
+        "summary": "Hacker News reports: Hacker News discussion signal; points=2, comments=1.",
         "why": "This maps directly to Garett's AIOS / command-center direction: assistants with memory, tools, scheduled work, and human approval. It can become a personal productivity system or a client setup package.",
         "action": "Add one small AIOS workflow: inbox capture, task triage, daily board update, or scheduled report. Keep human approval before sending anything public.",
         "category": "Agents / Personal AIOS",
         "score": 43,
-        "date": "2026-12-21 07:43",
-        "displayDate": "2026-12-21 07:43",
-        "url": "https://github.com/CryogenicPlanet/agent-compress",
-        "source": "Trusted news / community signal · Source: Hacker News · Time: 2026-12-21 07:43"
+        "date": "2026-12-21 09:28",
+        "displayDate": "2026-12-21 09:28",
+        "url": "https://lefos.com/about",
+        "source": "Trusted news / community signal · Source: Hacker News · Time: 2026-12-21 09:28"
       },
       {
-        "id": "radar-46ae65a1f183",
+        "id": "radar-ee7e8497d7f8",
         "kind": "radar",
-        "title": "Claude is writing 100% of the code in Claude Code, says creator",
-        "summary": "India Today reports: Claude is writing 100% of the code in Claude Code, says creator India Today",
+        "title": "“Handling games and work on their own”: AI agents enter everyday life, reshaping what makes talent competitive in the job market",
+        "summary": "Economy.ac reports: “Handling games and work on their own”: AI agents enter everyday life, reshaping what makes talent competitive in the job market Economy.ac",
         "why": "This matters because AI-built apps and dashboards still need safety, review, testing, and cost control. Garett can turn this into a practical “safe vibe coding” lesson or service.",
         "action": "Create a safety checklist: dependency lock, secret scan, test run, screenshot proof, and rollback plan before accepting AI-generated code.",
         "category": "Coding / Vibe Coding Operations",
-        "score": 100,
-        "date": "2026-12-21 08:00",
-        "displayDate": "2026-12-21 08:00",
-        "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQVDlTV29hTm1RZmpxekpGOGZMcXY5TWo2NHFXN2JnZ0dYMXFHU0xyQy1jUUROZnkxdWNjYXpwMTlSOS1xX2UzeUZXT1Y3SVlfSlExRVF5RkIyaFM2a1pBR1hYQlFxWGNKWjRJTmFROHRFWVpocDQ3SmhEX3l5UExBZGhSUEVaRXBMMEwydmZGUEYtRTJCRkxPYUpXNEFOUUtQSkQxUmxUSkNMNGxIR0VnZ1pBQk82c2hwV19tU3lnUS3SAcYBQVVfeXFMT2dEdDRNSERTTXRpREN0Z05MVU5vbjMyblV3Tmx0ZUdRalQ1YlpCLTY0dzhkbGdkVTBxVk41OHFQeHlLbnZqdEl2SjgzTGVuQmJwRzlFREpxaGs0RFphV3ZOT0d6c2FlV3lRSF9vc3l6WExJU3R4ZWIwUUt3OGwtbVN6cEpieE12UktsblBFdmZST1lITEZFX2ktR1E5Y2tzUGVvZkdtV0h5T1c2WmlKTmxxMC1oR1JlWm9SSXRudHlMaHJLSGV3",
-        "source": "News signal — verify before acting · Source: India Today · Time: 2026-12-21 08:00"
+        "score": 96,
+        "date": "2026-12-18 05:27",
+        "displayDate": "2026-12-18 05:27",
+        "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9lRWRNaHdmYURzcnE2X0VydmtkeVBqeEJ2OHF0THBsVDRsaVNSbjNFYkV0T2RfV0h2TUlMUzZ6ck41WXJDbjdBWHlBZXZ3NFdPbWhUZW5uRQ",
+        "source": "News signal — verify before acting · Source: Economy.ac · Time: 2026-12-18 05:27"
       },
       {
         "id": "radar-9f57c3ab4c7c",
@@ -87,32 +87,18 @@
         "source": "Trusted news / community signal · Source: Tom's Hardware · Time: 2026-12-14 15:37"
       },
       {
-        "id": "radar-bc42e7eeb1cc",
+        "id": "radar-1c4d2ea6cac3",
         "kind": "radar",
-        "title": "Best AI Coding Tools for Non-Developers: Build Apps Without Writing Code",
-        "summary": "Memeburn reports: Best AI Coding Tools for Non-Developers: Build Apps Without Writing Code Memeburn",
-        "why": "This matters because AI-built apps and dashboards still need safety, review, testing, and cost control. Garett can turn this into a practical “safe vibe coding” lesson or service.",
-        "action": "Create a safety checklist: dependency lock, secret scan, test run, screenshot proof, and rollback plan before accepting AI-generated code.",
-        "category": "Coding / Vibe Coding Operations",
-        "score": 100,
-        "date": "2026-12-21 07:15",
-        "displayDate": "2026-12-21 07:15",
-        "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9uTG12OUstRDZaZ0VxbHJ2eHdxSTF0TGFCTWhuTmVZanlGNjViN3ZVNGVpRV9kSHBpLVhiQVFpNUZiRnRaUG5ncVhKOWlwU01ad2ZRT1ZlemUxZE9QS0Z2MVNfVWhTTzQ",
-        "source": "News signal — verify before acting · Source: Memeburn · Time: 2026-12-21 07:15"
-      },
-      {
-        "id": "radar-6023926030b6",
-        "kind": "radar",
-        "title": "AI 3D Assets Roblox Acquires Customuse",
-        "summary": "App Developer Magazine reports: AI 3D Assets Roblox Acquires Customuse App Developer Magazine",
+        "title": "From a single image to a 3D Model: How AI is changing digital content creation",
+        "summary": "Advanced Television reports: From a single image to a 3D Model: How AI is changing digital content creation Advanced Television",
         "why": "This connects directly to Garett's 3D/design teaching and client production work. The opportunity is not just showing a demo; it is teaching the pipeline judgment: cleanup, export, client handoff, and what is production-ready.",
         "action": "Pick one AI-generated asset and run a production test: geometry cleanup, materials, export, render, and client explanation. Screenshot each step for a class handout.",
         "category": "AI 3D / Creative Production",
         "score": 92,
-        "date": "2026-12-20 21:30",
-        "displayDate": "2026-12-20 21:30",
-        "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1OOXRNNGdqS011QUplOVVyYnVkUTR1SDFMdkFNcEZCUDNucjkzTWFrSmlibFRENEl3NjVVMEg1T3hJcXYxTkxWOEFxbVZ4TFYwVTJaQTNkM1hXMll1ZzFhLUE4cExFYUNUaTBCa0ItUU5lb2tyZVBOczNOeGc",
-        "source": "News signal — verify before acting · Source: App Developer Magazine · Time: 2026-12-20 21:30"
+        "date": "2026-12-21 10:27",
+        "displayDate": "2026-12-21 10:27",
+        "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNOXFjX0RjN1NyQUo0V2ZQM2tyeURsVlhadGZSRGJsYUxjRW04QXRVMHJSMnVxVENMdjZnZG1CREtiVTFYSnllWjdlRmNJd3BFblFadWgxR1hZTWlqaWRIS1lQRllpYVg2Q1dIWmZUcExqN0IzYklZc0I2enBWbGxMTS1xdDlpRk1iYnV5SXNrTl9yQXFFVndOa3NFTzR6ZTdGbFdaQ2R1X2JQXzlxd2t1YjlkbkJaTUVoVFItMTdSTGxucHM",
+        "source": "News signal — verify before acting · Source: Advanced Television · Time: 2026-12-21 10:27"
       },
       {
         "id": "radar-2f750e7c2e75",
@@ -129,6 +115,20 @@
         "source": "Trusted news / community signal · Source: Fortune · Time: 2026-12-20 09:00"
       },
       {
+        "id": "radar-ef314034fa87",
+        "kind": "radar",
+        "title": "Anthropic to block Claude from being used to pretrain new AI models",
+        "summary": "Hacker News reports: Hacker News discussion signal; points=551, comments=122.",
+        "why": "This matters because AI-built apps and dashboards still need safety, review, testing, and cost control. Garett can turn this into a practical “safe vibe coding” lesson or service.",
+        "action": "Create a safety checklist: dependency lock, secret scan, test run, screenshot proof, and rollback plan before accepting AI-generated code.",
+        "category": "Coding / Vibe Coding Operations",
+        "score": 77,
+        "date": "2026-12-21 01:30",
+        "displayDate": "2026-12-21 01:30",
+        "url": "https://cnbc.com/2026/12/20/anthropic-ai-claude.html",
+        "source": "Trusted news / community signal · Source: Hacker News · Time: 2026-12-21 01:30"
+      },
+      {
         "id": "radar-62da3919c6bc",
         "kind": "radar",
         "title": "Lovart is building ‘AI design agent’ that augments creative teams with single platform",
@@ -143,18 +143,18 @@
         "source": "Trusted news / community signal · Source: TechCrunch · Time: 2026-12-18 01:32"
       },
       {
-        "id": "radar-be0248b6ea02",
+        "id": "radar-3691ebaec6f4",
         "kind": "radar",
-        "title": "AgentEval Lite – Zero-dependency AI Agent eval workbench (no Docker/pip)",
-        "summary": "Hacker News reports: Hacker News discussion signal; points=1, comments=0.",
+        "title": "OpenCode lets AI agents bypass file permissions and calls it a feature request",
+        "summary": "Hacker News reports: Hacker News discussion signal; points=2, comments=1.",
         "why": "This maps directly to Garett's AIOS / command-center direction: assistants with memory, tools, scheduled work, and human approval. It can become a personal productivity system or a client setup package.",
         "action": "Add one small AIOS workflow: inbox capture, task triage, daily board update, or scheduled report. Keep human approval before sending anything public.",
         "category": "Agents / Personal AIOS",
         "score": 43,
-        "date": "2026-12-21 07:42",
-        "displayDate": "2026-12-21 07:42",
-        "url": "https://github.com/echo-kevin04/AgentEval-Lite",
-        "source": "Trusted news / community signal · Source: Hacker News · Time: 2026-12-21 07:42"
+        "date": "2026-12-21 08:55",
+        "displayDate": "2026-12-21 08:55",
+        "url": "https://github.com/anomalyco/opencode/issues/64059",
+        "source": "Trusted news / community signal · Source: Hacker News · Time: 2026-12-21 08:55"
       }
     ]
   },
@@ -211,8 +211,8 @@
         "state": "ok",
         "schedule": "every 30m",
         "lastStatus": "ok",
-        "lastRun": "2026-12-21T16:20:11.157613+08:00",
-        "nextRun": "2026-12-21T17:21:10.873870+08:00",
+        "lastRun": "2026-12-21T19:26:16.081568+08:00",
+        "nextRun": "2026-12-21T20:27:15.868946+08:00",
         "message": "No recent error."
       },
       {
@@ -222,8 +222,8 @@
         "state": "ok",
         "schedule": "10 1-23/3 * * *",
         "lastStatus": "ok",
-        "lastRun": "2026-12-21T16:11:57.556890+08:00",
-        "nextRun": "2026-12-21T19:10:00+08:00",
+        "lastRun": "2026-12-21T19:11:43.019546+08:00",
+        "nextRun": "2026-12-21T22:10:00+08:00",
         "message": "You are Garett's Idea Inbox Harvester. Run autonomously every 2 hours; do not ask questions; do not create/update/remove cron jobs; do not email unless there is an error. Goal: pre"
       },
       {
@@ -233,8 +233,8 @@
         "state": "ok",
         "schedule": "every 2m",
         "lastStatus": "ok",
-        "lastRun": "2026-12-21T16:49:16.055709+08:00",
-        "nextRun": "2026-12-21T16:51:16.055709+08:00",
+        "lastRun": "2026-12-21T19:55:20.730591+08:00",
+        "nextRun": "2026-12-21T19:57:20.730591+08:00",
         "message": "unused"
       },
       {
@@ -244,8 +244,8 @@
         "state": "ok",
         "schedule": "30 1-23/3 * * *",
         "lastStatus": "ok",
-        "lastRun": "2026-12-21T16:30:35.712393+08:00",
-        "nextRun": "2026-12-21T19:30:00+08:00",
+        "lastRun": "2026-12-21T19:30:36.991578+08:00",
+        "nextRun": "2026-12-21T22:30:00+08:00",
         "message": "Collect OCC AI/news source material locally only. Do not email Garett directly. This job runs the local-only wrapper, which fetches Google News RSS + Hacker News signals and writes"
       },
       {
@@ -255,8 +255,8 @@
         "state": "ok",
         "schedule": "40 */3 * * *",
         "lastStatus": "ok",
-        "lastRun": "2026-12-21T15:43:45.200514+08:00",
-        "nextRun": "2026-12-21T18:40:00+08:00",
+        "lastRun": "2026-12-21T18:45:43.068144+08:00",
+        "nextRun": "2026-12-21T21:40:00+08:00",
         "message": "You are Garett's X AI Tools & Business Collector. Run autonomously; do not ask questions; do not create/update/remove cron jobs. Purpose: search X for AI/tools/workflows/business s"
       },
       {
@@ -315,7 +315,7 @@
         "message": "Search real X/Twitter posts using the x_search tool only. Do not use generic web search for this X job. Use at most 2 x_search calls total for this run. Return exactly 10 non-overl"
       }
     ],
-    "updatedAt": "2026-12-21T16:51:10.874869+08:00"
+    "updatedAt": "2026-12-21T19:57:15.869946+08:00"
   },
   "archive": {
     "sourceFile": "legacy-aicc-items.json",
