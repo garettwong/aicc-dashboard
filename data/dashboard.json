@@ -1,10 +1,10 @@
 {
   "meta": {
     "schema": "aicc-dashboard-v1",
-    "generatedAt": "2026-12-22T04:46:30+08:00",
+    "generatedAt": "2026-12-22T07:52:35+08:00",
     "sourceCount": 4,
     "dailySource": "2026-12-21_09-02-27.md",
-    "radarSource": "ai_opportunity_radar_20261222_043052.html",
+    "radarSource": "ai_opportunity_radar_20261222_073059.html",
     "legacyPolicy": "All preserved legacy records are included; archive cards load incrementally."
   },
   "today": {
@@ -14,35 +14,35 @@
     "items": []
   },
   "radar": {
-    "sourceFile": "ai_opportunity_radar_20261222_043052.html",
+    "sourceFile": "ai_opportunity_radar_20261222_073059.html",
     "items": [
       {
-        "id": "radar-845bce411d78",
+        "id": "radar-5d521c36d619",
         "kind": "radar",
-        "title": "Live daily tracker of MCP server, AI gateway, and agent CVEs",
-        "summary": "Hacker News reports: Hacker News discussion signal; points=1, comments=0.",
+        "title": "CyberWarBench: AI Agents on Offense and Defense",
+        "summary": "Hacker News reports: Hacker News discussion signal; points=3, comments=0.",
         "why": "This maps directly to Garett's AIOS / command-center direction: assistants with memory, tools, scheduled work, and human approval. It can become a personal productivity system or a client setup package.",
         "action": "Add one small AIOS workflow: inbox capture, task triage, daily board update, or scheduled report. Keep human approval before sending anything public.",
         "category": "Agents / Personal AIOS",
-        "score": 59,
-        "date": "2026-12-21 18:44",
-        "displayDate": "2026-12-21 18:44",
-        "url": "https://ledger.coherentanalytics.io/tracker",
-        "source": "Trusted news / community signal · Source: Hacker News · Time: 2026-12-21 18:44"
+        "score": 43,
+        "date": "2026-12-21 22:40",
+        "displayDate": "2026-12-21 22:40",
+        "url": "https://cyberwarbench.com/",
+        "source": "Trusted news / community signal · Source: Hacker News · Time: 2026-12-21 22:40"
       },
       {
-        "id": "radar-bf97102b9681",
+        "id": "radar-eb2adf50ca6f",
         "kind": "radar",
-        "title": "Introducing Claude Opus 5.6 and Claude Sonnet 5.6",
-        "summary": "Anthropic reports: Introducing Claude Opus 5.6 and Claude Sonnet 5.6 Anthropic",
+        "title": "IBM Bob was an unsung AI coding agent until this month. Now search interest in the tool is up 5,000%",
+        "summary": "Fast Company reports: IBM Bob was an unsung AI coding agent until this month.",
         "why": "This matters because AI-built apps and dashboards still need safety, review, testing, and cost control. Garett can turn this into a practical “safe vibe coding” lesson or service.",
         "action": "Create a safety checklist: dependency lock, secret scan, test run, screenshot proof, and rollback plan before accepting AI-generated code.",
         "category": "Coding / Vibe Coding Operations",
         "score": 100,
-        "date": "2026-12-21 20:02",
-        "displayDate": "2026-12-21 20:02",
-        "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5WUl9Gc3RDdDlSWllGc0RwM3RVMFFNS3Frakg0T2lONGROTGRYZi1ZaVlEYnlfTlpuQlBoeUJ3NW8za2VwTzZ3NFRZQVVWNDZFUDJvR3hSU2RxOWNDUGEtUjZKaGFMY1U",
-        "source": "Official / vendor signal · Source: Anthropic · Time: 2026-12-21 20:02"
+        "date": "2026-12-21 22:55",
+        "displayDate": "2026-12-21 22:55",
+        "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPSTh6MnBSU1dCSkpQSERYdElTb3F3WHZzRGVIdHZBMWNFS0NJdXMtaWtCSzZfalJZY05jR0x0OGFsTUowb1o1TjE0OWJ1SE8zdTNaXzI1Mk1kNU1zYmxuRFBnNEhWVDN1ZjNoQWx5SEJLUU41LUl6VnhKb1F2Qm9JQnUxT3ByMlczZ0FxSlR1Q0Zib0RKQUE",
+        "source": "News signal — verify before acting · Source: Fast Company · Time: 2026-12-21 22:55"
       },
       {
         "id": "radar-8c2fea566d10",
@@ -87,32 +87,18 @@
         "source": "News signal — verify before acting · Source: Haaretz · Time: 2026-12-21 18:00"
       },
       {
-        "id": "radar-f4e9f4842c1f",
+        "id": "radar-bf97102b9681",
         "kind": "radar",
-        "title": "Show HN: Poros – Open-source job search engine for AI agents via MCP",
-        "summary": "Hacker News reports: Hacker News discussion signal; points=1, comments=0.",
-        "why": "This is a direct signal for workshops, course modules, client audits, or freelance service offers. The key is turning the news into one clear offer with proof and pricing.",
-        "action": "Turn it into a micro-offer: target audience, pain point, 20-minute demo, deliverable, price range, and proof needed before selling.",
-        "category": "Teaching / Consulting Opportunity",
-        "score": 59,
-        "date": "2026-12-21 18:19",
-        "displayDate": "2026-12-21 18:19",
-        "url": "https://poros-mcp.vercel.app/",
-        "source": "Trusted news / community signal · Source: Hacker News · Time: 2026-12-21 18:19"
-      },
-      {
-        "id": "radar-f6c37ba84691",
-        "kind": "radar",
-        "title": "Earendil",
-        "summary": "Union Square Ventures is a current AI signal: Earendil. Treat it as a lead to verify, not as final advice.",
+        "title": "Introducing Claude Opus 5.6 and Claude Sonnet 5.6",
+        "summary": "Anthropic reports: Introducing Claude Opus 5.6 and Claude Sonnet 5.6 Anthropic",
         "why": "This matters because AI-built apps and dashboards still need safety, review, testing, and cost control. Garett can turn this into a practical “safe vibe coding” lesson or service.",
         "action": "Create a safety checklist: dependency lock, secret scan, test run, screenshot proof, and rollback plan before accepting AI-generated code.",
         "category": "Coding / Vibe Coding Operations",
         "score": 100,
-        "date": "2026-12-21 17:00",
-        "displayDate": "2026-12-21 17:00",
-        "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1wcWY0cjQtVE1ldG5ybnJORVBBQnJraDhlRHBJbWhhTlBicnAtZUVnV0V1WXBsRmtpU0JVeTJad0pHRUNmQjhEZ2ZPaFU",
-        "source": "News signal — verify before acting · Source: Union Square Ventures · Time: 2026-12-21 17:00"
+        "date": "2026-12-21 20:02",
+        "displayDate": "2026-12-21 20:02",
+        "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5WUl9Gc3RDdDlSWllGc0RwM3RVMFFNS3Frakg0T2lONGROTGRYZi1ZaVlEYnlfTlpuQlBoeUJ3NW8za2VwTzZ3NFRZQVVWNDZFUDJvR3hSU2RxOWNDUGEtUjZKaGFMY1U",
+        "source": "Official / vendor signal · Source: Anthropic · Time: 2026-12-21 20:02"
       },
       {
         "id": "radar-497232388a47",
@@ -155,6 +141,20 @@
         "displayDate": "2026-12-15 17:54",
         "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQRm9RdVR4eDB6TGZhcHFmc1EzMjRpLWM0YjlyWS14UFFqSkNYMzRzUkhCZk9hVEZaY3FXd3ZuclQ3TE5UN0k1NmZtakN3MUd4cEotX0o3UGh6VnRhaGxRc05nd1JpRFRmcUVFQzYySGpEY1F2UmNGNTdETHZ1UlhBZWtRbnc5X3Z0RjZ1aElMRkF0T0ZTa2tHcHd3YnFUUGxIc08wcW1aOHNiMjd0MWZKR254YlFGdTkwMGt6UmRB",
         "source": "News signal — verify before acting · Source: The Business Journals · Time: 2026-12-15 17:54"
+      },
+      {
+        "id": "radar-de61bdca0399",
+        "kind": "radar",
+        "title": "Show HN: Agent-Minecraft, CLI to control Minecraft",
+        "summary": "Hacker News reports: Hacker News discussion signal; points=2, comments=0.",
+        "why": "This maps directly to Garett's AIOS / command-center direction: assistants with memory, tools, scheduled work, and human approval. It can become a personal productivity system or a client setup package.",
+        "action": "Add one small AIOS workflow: inbox capture, task triage, daily board update, or scheduled report. Keep human approval before sending anything public.",
+        "category": "Agents / Personal AIOS",
+        "score": 43,
+        "date": "2026-12-21 22:10",
+        "displayDate": "2026-12-21 22:10",
+        "url": "https://github.com/n1ckoates/agent-minecraft",
+        "source": "Trusted news / community signal · Source: Hacker News · Time: 2026-12-21 22:10"
       }
     ]
   },
@@ -211,8 +211,8 @@
         "state": "ok",
         "schedule": "every 30m",
         "lastStatus": "ok",
-        "lastRun": "2026-12-22T04:15:30.091759+08:00",
-        "nextRun": "2026-12-22T05:16:29.560910+08:00",
+        "lastRun": "2026-12-22T07:21:34.475974+08:00",
+        "nextRun": "2026-12-22T08:22:34.201499+08:00",
         "message": "No recent error."
       },
       {
@@ -222,8 +222,8 @@
         "state": "ok",
         "schedule": "10 1-23/3 * * *",
         "lastStatus": "ok",
-        "lastRun": "2026-12-22T04:12:05.977845+08:00",
-        "nextRun": "2026-12-22T07:10:00+08:00",
+        "lastRun": "2026-12-22T07:13:15.773084+08:00",
+        "nextRun": "2026-12-22T10:10:00+08:00",
         "message": "You are Garett's Idea Inbox Harvester. Run autonomously every 2 hours; do not ask questions; do not create/update/remove cron jobs; do not email unless there is an error. Goal: pre"
       },
       {
@@ -233,8 +233,8 @@
         "state": "ok",
         "schedule": "every 2m",
         "lastStatus": "ok",
-        "lastRun": "2026-12-22T04:43:33.726674+08:00",
-        "nextRun": "2026-12-22T04:48:29.553657+08:00",
+        "lastRun": "2026-12-22T07:49:38.626194+08:00",
+        "nextRun": "2026-12-22T07:54:34.196499+08:00",
         "message": "unused"
       },
       {
@@ -244,8 +244,8 @@
         "state": "ok",
         "schedule": "30 1-23/3 * * *",
         "lastStatus": "ok",
-        "lastRun": "2026-12-22T04:30:53.002636+08:00",
-        "nextRun": "2026-12-22T07:30:00+08:00",
+        "lastRun": "2026-12-22T07:30:59.583876+08:00",
+        "nextRun": "2026-12-22T10:30:00+08:00",
         "message": "Collect OCC AI/news source material locally only. Do not email Garett directly. This job runs the local-only wrapper, which fetches Google News RSS + Hacker News signals and writes"
       },
       {
@@ -255,8 +255,8 @@
         "state": "ok",
         "schedule": "40 */3 * * *",
         "lastStatus": "ok",
-        "lastRun": "2026-12-22T03:45:27.495951+08:00",
-        "nextRun": "2026-12-22T06:40:00+08:00",
+        "lastRun": "2026-12-22T06:44:45.135657+08:00",
+        "nextRun": "2026-12-22T09:40:00+08:00",
         "message": "You are Garett's X AI Tools & Business Collector. Run autonomously; do not ask questions; do not create/update/remove cron jobs. Purpose: search X for AI/tools/workflows/business s"
       },
       {
@@ -315,7 +315,7 @@
         "message": "Search real X/Twitter posts using the x_search tool only. Do not use generic web search for this X job. Use at most 2 x_search calls total for this run. Return exactly 10 non-overl"
       }
     ],
-    "updatedAt": "2026-12-22T04:46:29.560910+08:00"
+    "updatedAt": "2026-12-22T07:52:34.201499+08:00"
   },
   "archive": {
     "sourceFile": "legacy-aicc-items.json",
