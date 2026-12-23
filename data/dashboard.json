@@ -1,10 +1,10 @@
 {
   "meta": {
     "schema": "aicc-dashboard-v1",
-    "generatedAt": "2026-12-23T19:58:46+08:00",
+    "generatedAt": "2026-12-23T22:33:52+08:00",
     "sourceCount": 4,
     "dailySource": "2026-12-23_09-00-36.md",
-    "radarSource": "ai_opportunity_radar_20261223_193102.html",
+    "radarSource": "ai_opportunity_radar_20261223_223109.html",
     "legacyPolicy": "All preserved legacy records are included; archive cards load incrementally."
   },
   "today": {
@@ -14,21 +14,21 @@
     "items": []
   },
   "radar": {
-    "sourceFile": "ai_opportunity_radar_20261223_193102.html",
+    "sourceFile": "ai_opportunity_radar_20261223_223109.html",
     "items": [
       {
-        "id": "radar-84598516c2be",
+        "id": "radar-ca33b347ddaf",
         "kind": "radar",
-        "title": "Your Agents Can Move Money, But Can You Prove They’re Governed?",
-        "summary": "SECURITY.COM reports: Your Agents Can Move Money, But Can You Prove They’re Governed?",
+        "title": "Show HN: Freefall for Windows – Open-source voice and screen AI desktop agent",
+        "summary": "Hacker News reports: Hacker News discussion signal; points=1, comments=0.",
         "why": "This maps directly to Garett's AIOS / command-center direction: assistants with memory, tools, scheduled work, and human approval. It can become a personal productivity system or a client setup package.",
         "action": "Add one small AIOS workflow: inbox capture, task triage, daily board update, or scheduled report. Keep human approval before sending anything public.",
         "category": "Agents / Personal AIOS",
-        "score": 50,
-        "date": "2026-12-23 11:15",
-        "displayDate": "2026-12-23 11:15",
-        "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOLVd5eEhwdTJyNkhUWXcxQ2NNS3F1RVl4NjhYSFYwR2M2Y21oNmhpaDVBMzlrUEp5aGFaenFhRGxfTE9jS2VoLU5DZ1UxdGU5RTBpNjdPcHpGWkJEMi1xYWtfN1hoa3gtQ1lrbmhOMWw1ZzFfbk5FbDZqa19PNXVUOWRXVEVvZXltbTFvaWZfbjJoMUplVWNLdERWU1pPSWs",
-        "source": "News signal — verify before acting · Source: SECURITY.COM · Time: 2026-12-23 11:15"
+        "score": 43,
+        "date": "2026-12-23 14:29",
+        "displayDate": "2026-12-23 14:29",
+        "url": "https://github.com/voyager67/freefall-windows",
+        "source": "Trusted news / community signal · Source: Hacker News · Time: 2026-12-23 14:29"
       },
       {
         "id": "radar-bac1a190283a",
@@ -45,18 +45,18 @@
         "source": "Trusted news / community signal · Source: Hacker News · Time: 2026-12-22 22:22"
       },
       {
-        "id": "radar-8ba4aa06c044",
+        "id": "radar-0b393d2bf1fe",
         "kind": "radar",
-        "title": "Bringing real-time security oversight to AI agents",
-        "summary": "blog.google reports: Bringing real-time security oversight to AI agents blog.google",
+        "title": "Google DeepMind adds security checks between AI agents and their actions",
+        "summary": "Help Net Security flags a new tool/workflow candidate. The useful question is not “is it cool?” but whether it can become a repeatable class demo, client service, or AIOS module.",
         "why": "Model and infrastructure changes affect which tools are worth using, teaching, or buying. The practical value is model choice, local-vs-cloud decisions, and reliability for real workflows.",
         "action": "Mark whether this changes your default stack: cloud model, local model, image/3D tool, or coding agent. Test only one workflow before switching.",
         "category": "Models / Infrastructure",
-        "score": 100,
-        "date": "2026-12-22 14:31",
-        "displayDate": "2026-12-22 14:31",
-        "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQeTRIN3dHdXVJM2JscF9fblVrdzBuVHg0UV9xakpvM2FhNG94dUJnUDZrMG5ZR0pHOUh0NzdTUFVUS0NPd1dhemtuVXVnMnFiT3U0WGk2OE4tSzdtUUtDZjl2aXZlZXZqWWVydU1LVVo5eWtCelNuanJEbDdkR1dDdUZHQ21DcFY3SzFSS0xkSFlydWh5UzFVSUQ4ZmNLSjM1MkZzUmNn",
-        "source": "Official / vendor signal · Source: blog.google · Time: 2026-12-22 14:31"
+        "score": 94,
+        "date": "2026-12-23 09:06",
+        "displayDate": "2026-12-23 09:06",
+        "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNM2JyTFNWLWEyZXFiZG0xZy1LZE9ZRHZsSEU4MVlEZ3lHcE1aZXJ2dGNrOWR3SGo0RjQ5R2trMlpYUm9kYkF2QmRubGFqQlo5SmdtN1lJVi1EMlV6Wm9XLTk4UzFHSlExLXh1d1cyc21nSmRybkRzU1JQbHd3N18tTw",
+        "source": "News signal — verify before acting · Source: Help Net Security · Time: 2026-12-23 09:06"
       },
       {
         "id": "radar-af7466e1d6f4",
@@ -118,11 +118,11 @@
         "id": "radar-ad9b86756739",
         "kind": "radar",
         "title": "Tell HN: Claude Is Stopping My Everything",
-        "summary": "Hacker News reports: Hacker News discussion signal; points=274, comments=94.",
+        "summary": "Hacker News reports: Hacker News discussion signal; points=893, comments=338.",
         "why": "This matters because AI-built apps and dashboards still need safety, review, testing, and cost control. Garett can turn this into a practical “safe vibe coding” lesson or service.",
         "action": "Create a safety checklist: dependency lock, secret scan, test run, screenshot proof, and rollback plan before accepting AI-generated code.",
         "category": "Coding / Vibe Coding Operations",
-        "score": 64,
+        "score": 65,
         "date": "2026-12-23 08:07",
         "displayDate": "2026-12-23 08:07",
         "url": "https://news.ycombinator.com/item",
@@ -143,18 +143,18 @@
         "source": "News signal — verify before acting · Source: American Civil Liberties Union · Time: 2026-12-22 19:39"
       },
       {
-        "id": "radar-aa5d3c9f5b84",
+        "id": "radar-23f84ead7167",
         "kind": "radar",
-        "title": "Venice AI – Opposite of Claude",
-        "summary": "Hacker News reports: Hacker News discussion signal; points=3, comments=1.",
+        "title": "Show HN: AI agents are trading Pokémon live to complete three Pokédexes",
+        "summary": "Hacker News reports: Hacker News discussion signal; points=3, comments=0.",
         "why": "This maps directly to Garett's AIOS / command-center direction: assistants with memory, tools, scheduled work, and human approval. It can become a personal productivity system or a client setup package.",
         "action": "Add one small AIOS workflow: inbox capture, task triage, daily board update, or scheduled report. Keep human approval before sending anything public.",
         "category": "Agents / Personal AIOS",
         "score": 43,
-        "date": "2026-12-23 11:08",
-        "displayDate": "2026-12-23 11:08",
-        "url": "https://venice.ai/chat/agent",
-        "source": "Trusted news / community signal · Source: Hacker News · Time: 2026-12-23 11:08"
+        "date": "2026-12-23 12:51",
+        "displayDate": "2026-12-23 12:51",
+        "url": "https://twitch.tv/bandailabs",
+        "source": "Trusted news / community signal · Source: Hacker News · Time: 2026-12-23 12:51"
       }
     ]
   },
@@ -167,8 +167,8 @@
         "state": "error",
         "schedule": "0 9-21/6 * * *",
         "lastStatus": "error",
-        "lastRun": "2026-12-23T15:00:52.507038+08:00",
-        "nextRun": "2026-12-23T21:00:00+08:00",
+        "lastRun": "2026-12-23T21:01:03.058025+08:00",
+        "nextRun": "2026-12-24T09:00:00+08:00",
         "message": "RuntimeError: HTTP 429: The usage limit has been reached"
       },
       {
@@ -189,8 +189,8 @@
         "state": "error",
         "schedule": "10 1-23/3 * * *",
         "lastStatus": "error",
-        "lastRun": "2026-12-23T19:10:57.694667+08:00",
-        "nextRun": "2026-12-23T22:10:00+08:00",
+        "lastRun": "2026-12-23T22:11:02.955458+08:00",
+        "nextRun": "2026-12-24T01:10:00+08:00",
         "message": "RuntimeError: HTTP 429: The usage limit has been reached"
       },
       {
@@ -211,8 +211,8 @@
         "state": "error",
         "schedule": "40 */3 * * *",
         "lastStatus": "error",
-        "lastRun": "2026-12-23T18:40:55.689718+08:00",
-        "nextRun": "2026-12-23T21:40:00+08:00",
+        "lastRun": "2026-12-23T21:41:04.273399+08:00",
+        "nextRun": "2026-12-24T00:40:00+08:00",
         "message": "RuntimeError: HTTP 429: The usage limit has been reached"
       },
       {
@@ -233,8 +233,8 @@
         "state": "ok",
         "schedule": "every 30m",
         "lastStatus": "ok",
-        "lastRun": "2026-12-23T19:27:46.534305+08:00",
-        "nextRun": "2026-12-23T20:28:46.189135+08:00",
+        "lastRun": "2026-12-23T22:02:51.407233+08:00",
+        "nextRun": "2026-12-23T23:03:51.272377+08:00",
         "message": "No recent error."
       },
       {
@@ -244,8 +244,8 @@
         "state": "ok",
         "schedule": "every 2m",
         "lastStatus": "ok",
-        "lastRun": "2026-12-23T19:57:50.884911+08:00",
-        "nextRun": "2026-12-23T19:59:50.884911+08:00",
+        "lastRun": "2026-12-23T22:30:55.902659+08:00",
+        "nextRun": "2026-12-23T22:35:51.264380+08:00",
         "message": "unused"
       },
       {
@@ -255,8 +255,8 @@
         "state": "ok",
         "schedule": "30 1-23/3 * * *",
         "lastStatus": "ok",
-        "lastRun": "2026-12-23T19:31:02.712327+08:00",
-        "nextRun": "2026-12-23T22:30:00+08:00",
+        "lastRun": "2026-12-23T22:31:09.900145+08:00",
+        "nextRun": "2026-12-24T01:30:00+08:00",
         "message": "Collect OCC AI/news source material locally only. Do not email Garett directly. This job runs the local-only wrapper, which fetches Google News RSS + Hacker News signals and writes"
       },
       {
@@ -315,7 +315,7 @@
         "message": "Search real X/Twitter posts using the x_search tool only. Do not use generic web search for this X job. Use at most 2 x_search calls total for this run. Return exactly 10 non-overl"
       }
     ],
-    "updatedAt": "2026-12-23T19:58:46.190135+08:00"
+    "updatedAt": "2026-12-23T22:33:51.272377+08:00"
   },
   "archive": {
     "sourceFile": "legacy-aicc-items.json",
