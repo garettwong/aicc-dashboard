@@ -1,7 +1,7 @@
 {
   "meta": {
     "schema": "aicc-dashboard-v1",
-    "generatedAt": "2026-12-23T09:08:25+08:00",
+    "generatedAt": "2026-12-23T10:10:40+08:00",
     "sourceCount": 4,
     "dailySource": "2026-12-23_09-00-36.md",
     "radarSource": "ai_opportunity_radar_20261223_073114.html",
@@ -155,15 +155,37 @@
         "message": "RuntimeError: HTTP 429: The usage limit has been reached"
       },
       {
+        "id": "cac8032fb676",
+        "name": "Idea Inbox Harvester — absorb Garett ideas — Every 3 Hours",
+        "enabled": true,
+        "state": "error",
+        "schedule": "10 1-23/3 * * *",
+        "lastStatus": "error",
+        "lastRun": "2026-12-23T10:10:39.996974+08:00",
+        "nextRun": "2026-12-23T13:10:00+08:00",
+        "message": "RuntimeError: HTTP 429: The usage limit has been reached"
+      },
+      {
         "id": "a0a3b6174708",
         "name": "WhatsApp link Q&A digest — daily",
         "enabled": true,
         "state": "error",
         "schedule": "30 9 * * *",
         "lastStatus": "error",
-        "lastRun": "2026-12-22T09:30:39.503228+08:00",
-        "nextRun": "2026-12-23T09:30:00+08:00",
+        "lastRun": "2026-12-23T09:30:27.742669+08:00",
+        "nextRun": "2026-12-24T09:30:00+08:00",
         "message": "RuntimeError: Skipped to prevent unintended spend: global inference config drifted since this job was created (model 'gpt-5.6-terra' -> 'gpt-6-astra'), and this job is unpinned. No inference call was made. To run on the new config, pin it e"
+      },
+      {
+        "id": "198f213f6827",
+        "name": "X AI Tools & Business Collector — local only — every 3 hours",
+        "enabled": true,
+        "state": "error",
+        "schedule": "40 */3 * * *",
+        "lastStatus": "error",
+        "lastRun": "2026-12-23T09:40:37.901005+08:00",
+        "nextRun": "2026-12-23T12:40:00+08:00",
+        "message": "RuntimeError: HTTP 429: The usage limit has been reached"
       },
       {
         "id": "a21bade0ba2a",
@@ -172,8 +194,8 @@
         "state": "ok",
         "schedule": "15 9 * * *",
         "lastStatus": "ok",
-        "lastRun": "2026-12-22T09:15:41.198892+08:00",
-        "nextRun": "2026-12-23T09:15:00+08:00",
+        "lastRun": "2026-12-23T09:15:24.980623+08:00",
+        "nextRun": "2026-12-24T09:15:00+08:00",
         "message": "Unused: this no-agent job runs the SMTP delivery script only. It sends the latest unsent AI Everyday works tools briefing directly to garettwong@gmail.com using a fresh authenticat"
       },
       {
@@ -183,20 +205,9 @@
         "state": "ok",
         "schedule": "every 30m",
         "lastStatus": "ok",
-        "lastRun": "2026-12-23T08:37:24.591002+08:00",
-        "nextRun": "2026-12-23T09:38:24.424203+08:00",
+        "lastRun": "2026-12-23T09:39:26.674288+08:00",
+        "nextRun": "2026-12-23T10:40:26.371686+08:00",
         "message": "No recent error."
-      },
-      {
-        "id": "cac8032fb676",
-        "name": "Idea Inbox Harvester — absorb Garett ideas — Every 3 Hours",
-        "enabled": true,
-        "state": "ok",
-        "schedule": "10 1-23/3 * * *",
-        "lastStatus": "ok",
-        "lastRun": "2026-12-23T07:12:07.011552+08:00",
-        "nextRun": "2026-12-23T10:10:00+08:00",
-        "message": "You are Garett's Idea Inbox Harvester. Run autonomously every 2 hours; do not ask questions; do not create/update/remove cron jobs; do not email unless there is an error. Goal: pre"
       },
       {
         "id": "94b67a9712b2",
@@ -205,8 +216,8 @@
         "state": "ok",
         "schedule": "every 2m",
         "lastStatus": "ok",
-        "lastRun": "2026-12-23T09:06:29.065608+08:00",
-        "nextRun": "2026-12-23T09:08:29.065608+08:00",
+        "lastRun": "2026-12-23T10:09:31.414739+08:00",
+        "nextRun": "2026-12-23T10:11:31.414739+08:00",
         "message": "unused"
       },
       {
@@ -219,17 +230,6 @@
         "lastRun": "2026-12-23T07:31:14.148451+08:00",
         "nextRun": "2026-12-23T10:30:00+08:00",
         "message": "Collect OCC AI/news source material locally only. Do not email Garett directly. This job runs the local-only wrapper, which fetches Google News RSS + Hacker News signals and writes"
-      },
-      {
-        "id": "198f213f6827",
-        "name": "X AI Tools & Business Collector — local only — every 3 hours",
-        "enabled": true,
-        "state": "ok",
-        "schedule": "40 */3 * * *",
-        "lastStatus": "ok",
-        "lastRun": "2026-12-23T06:45:17.158849+08:00",
-        "nextRun": "2026-12-23T09:40:00+08:00",
-        "message": "You are Garett's X AI Tools & Business Collector. Run autonomously; do not ask questions; do not create/update/remove cron jobs. Purpose: search X for AI/tools/workflows/business s"
       },
       {
         "id": "4ff5b057b118",
@@ -287,7 +287,7 @@
         "message": "Search real X/Twitter posts using the x_search tool only. Do not use generic web search for this X job. Use at most 2 x_search calls total for this run. Return exactly 10 non-overl"
       }
     ],
-    "updatedAt": "2026-12-23T09:08:24.424721+08:00"
+    "updatedAt": "2026-12-23T10:10:39.996974+08:00"
   },
   "archive": {
     "sourceFile": "legacy-aicc-items.json",
