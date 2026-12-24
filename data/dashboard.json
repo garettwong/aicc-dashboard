@@ -1,10 +1,10 @@
 {
   "meta": {
     "schema": "aicc-dashboard-v1",
-    "generatedAt": "2026-12-24T07:50:12+08:00",
+    "generatedAt": "2026-12-24T10:54:20+08:00",
     "sourceCount": 4,
-    "dailySource": "2026-12-23_09-00-36.md",
-    "radarSource": "ai_opportunity_radar_20261224_073039.html",
+    "dailySource": "2026-12-24_09-00-35.md",
+    "radarSource": "ai_opportunity_radar_20261224_103036.html",
     "legacyPolicy": "All preserved legacy records are included; archive cards load incrementally."
   },
   "today": {
@@ -14,13 +14,13 @@
     "items": []
   },
   "radar": {
-    "sourceFile": "ai_opportunity_radar_20261224_073039.html",
+    "sourceFile": "ai_opportunity_radar_20261224_103036.html",
     "items": [
       {
         "id": "radar-953422b456df",
         "kind": "radar",
         "title": "What MCP servers tell your agent, December 2026",
-        "summary": "Hacker News reports: Hacker News discussion signal; points=2, comments=0.",
+        "summary": "Hacker News reports: Hacker News discussion signal; points=3, comments=0.",
         "why": "This maps directly to Garett's AIOS / command-center direction: assistants with memory, tools, scheduled work, and human approval. It can become a personal productivity system or a client setup package.",
         "action": "Add one small AIOS workflow: inbox capture, task triage, daily board update, or scheduled report. Keep human approval before sending anything public.",
         "category": "Agents / Personal AIOS",
@@ -45,9 +45,9 @@
         "source": "News signal — verify before acting · Source: The Economic Times · Time: 2026-12-23 20:28"
       },
       {
-        "id": "radar-75d6e5924ad6",
+        "id": "radar-a9391846def4",
         "kind": "radar",
-        "title": "Google DeepMind Adds Security Checks for AI Agents",
+        "title": "Google DeepMind Adds a Security Check Before AI Agents Act",
         "summary": "WeRSM flags a new tool/workflow candidate. The useful question is not “is it cool?” but whether it can become a repeatable class demo, client service, or AIOS module.",
         "why": "Model and infrastructure changes affect which tools are worth using, teaching, or buying. The practical value is model choice, local-vs-cloud decisions, and reliability for real workflows.",
         "action": "Mark whether this changes your default stack: cloud model, local model, image/3D tool, or coding agent. Test only one workflow before switching.",
@@ -59,18 +59,18 @@
         "source": "News signal — verify before acting · Source: WeRSM · Time: 2026-12-23 19:39"
       },
       {
-        "id": "radar-3a63ef5a49d7",
+        "id": "radar-2fcf5ea25933",
         "kind": "radar",
-        "title": "Inside Track - Deployment by default, governance by design: Using AI to speed up feature releases at Microsoft",
-        "summary": "Microsoft flags a new tool/workflow candidate. The useful question is not “is it cool?” but whether it can become a repeatable class demo, client service, or AIOS module.",
+        "title": "Prompt driven Cedar authorization model design",
+        "summary": "Hacker News reports: Hacker News discussion signal; points=1, comments=0.",
         "why": "This is a client-facing opportunity. Garett can package senior visual taste into repeatable critique, mockup, quotation, and presentation workflows for students or clients.",
         "action": "Create a before/after client visual audit: rough brief → improved hierarchy → final client-ready one-pager. Save it as a reusable template.",
         "category": "Design / Client Visual Workflow",
-        "score": 56,
-        "date": "2026-12-17 17:00",
-        "displayDate": "2026-12-17 17:00",
-        "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPRFJWd0dSZGlPM1pxSERqWkFLeHVIRmJqZkowenI2Uk5WVzdSWlViQXlDcEZubm9oZUwzQ050emNkaXFnbWhuanNqcWsydzdCbG1ZN0FMUU14VU9DbXJBZFF3YjNtb0V3WEQzRXRqVVhaZ0I3RFpXaldsb2NWazByRm5fM1RhWGdSM3p2bUtMSVlYLVJzRWFpd0l2bHE2MkQ3dFFCcmMwa2ZURGI3WUUxOWZvb0pGaTNCTnFYYk0zQXNFTnFqTUQwaE02dWJMVEowSUNZ",
-        "source": "Official / vendor signal · Source: Microsoft · Time: 2026-12-17 17:00"
+        "score": 55,
+        "date": "2026-12-24 00:33",
+        "displayDate": "2026-12-24 00:33",
+        "url": "https://news.ycombinator.com/item",
+        "source": "Trusted news / community signal · Source: Hacker News · Time: 2026-12-24 00:33"
       },
       {
         "id": "radar-3a87bc1f4123",
@@ -141,20 +141,6 @@
         "displayDate": "2026-12-23 21:15",
         "url": "https://vernolabs.ai/verno-index",
         "source": "Trusted news / community signal · Source: Hacker News · Time: 2026-12-23 21:15"
-      },
-      {
-        "id": "radar-af7466e1d6f4",
-        "kind": "radar",
-        "title": "MiniMax partners with 4 Chinese EDA firms to push AI-driven chip design",
-        "summary": "South China Morning Post reports: MiniMax partners with 4 Chinese EDA firms to push AI-driven chip design South China Morning Post",
-        "why": "This is a client-facing opportunity. Garett can package senior visual taste into repeatable critique, mockup, quotation, and presentation workflows for students or clients.",
-        "action": "Create a before/after client visual audit: rough brief → improved hierarchy → final client-ready one-pager. Save it as a reusable template.",
-        "category": "Design / Client Visual Workflow",
-        "score": 48,
-        "date": "2026-12-23 09:31",
-        "displayDate": "2026-12-23 09:31",
-        "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPU3cxaTIyMWZha0g4Zmt0RE1qV1R4QmljN1dkRzRRTjVIVEJNbkF3Ykh3ZzJIbnhuWnEtVjlnZVpudGUyNXJmTTBaSnZZZEhKaEI3aVZUNVU0NHdQNU51Sk1lcVVJXzlBN0IwWGxiM2hrbENQUVoyc2g3OGZEOGF3eDY3MEFkR0czRnF3cU1ETkxUdVdYbDdhUzhEekYxWDNrUGRnVmxJN0RuWVNfVHlRV3VtVEhWUW1XZTgyU205allEQ1RhTlHSAcYBQVVfeXFMUGpibEhNQkg4YVZTU0hyOTB1ZGZLQUJuU2V1RF9IN3hLdWU1azZVTnpBSXFwVlR2SlBiNG9obF92OXEyMnhaY1BRNVpGSUIyZFhIM1FNczR4RDJ1VktFbWRZeTFPRXNxUkV3NUtFM3ZUU0xZSER3T0IwWEhPaXJlWkhmaFVQZE9zUE9nWnZzemZneHh1Y2pMaEZ5Y0xVMU9ONjFCR2FVTE1pMDgwQmVlZUVPcnJ4Tk02MnBVc2RpcmthZWNMb013",
-        "source": "News signal — verify before acting · Source: South China Morning Post · Time: 2026-12-23 09:31"
       }
     ]
   },
@@ -167,8 +153,8 @@
         "state": "error",
         "schedule": "0 9-21/6 * * *",
         "lastStatus": "error",
-        "lastRun": "2026-12-23T21:01:03.058025+08:00",
-        "nextRun": "2026-12-24T09:00:00+08:00",
+        "lastRun": "2026-12-24T09:00:27.764304+08:00",
+        "nextRun": "2026-12-24T15:00:00+08:00",
         "message": "RuntimeError: HTTP 429: The usage limit has been reached"
       },
       {
@@ -178,8 +164,8 @@
         "state": "error",
         "schedule": "0 9 * * *",
         "lastStatus": "error",
-        "lastRun": "2026-12-23T09:00:36.575395+08:00",
-        "nextRun": "2026-12-24T09:00:00+08:00",
+        "lastRun": "2026-12-24T09:00:35.423650+08:00",
+        "nextRun": "2026-12-25T09:00:00+08:00",
         "message": "RuntimeError: HTTP 429: The usage limit has been reached"
       },
       {
@@ -189,8 +175,8 @@
         "state": "error",
         "schedule": "10 1-23/3 * * *",
         "lastStatus": "error",
-        "lastRun": "2026-12-24T07:10:20.922583+08:00",
-        "nextRun": "2026-12-24T10:10:00+08:00",
+        "lastRun": "2026-12-24T10:10:28.086376+08:00",
+        "nextRun": "2026-12-24T13:10:00+08:00",
         "message": "RuntimeError: HTTP 429: The usage limit has been reached"
       },
       {
@@ -200,8 +186,8 @@
         "state": "error",
         "schedule": "30 9 * * *",
         "lastStatus": "error",
-        "lastRun": "2026-12-23T09:30:27.742669+08:00",
-        "nextRun": "2026-12-24T09:30:00+08:00",
+        "lastRun": "2026-12-24T09:30:19.991650+08:00",
+        "nextRun": "2026-12-25T09:30:00+08:00",
         "message": "RuntimeError: Skipped to prevent unintended spend: global inference config drifted since this job was created (model 'gpt-5.6-terra' -> 'gpt-6-astra'), and this job is unpinned. No inference call was made. To run on the new config, pin it e"
       },
       {
@@ -211,8 +197,8 @@
         "state": "error",
         "schedule": "40 */3 * * *",
         "lastStatus": "error",
-        "lastRun": "2026-12-24T06:40:21.717814+08:00",
-        "nextRun": "2026-12-24T09:40:00+08:00",
+        "lastRun": "2026-12-24T09:40:27.391791+08:00",
+        "nextRun": "2026-12-24T12:40:00+08:00",
         "message": "RuntimeError: HTTP 429: The usage limit has been reached"
       },
       {
@@ -222,8 +208,8 @@
         "state": "ok",
         "schedule": "15 9 * * *",
         "lastStatus": "ok",
-        "lastRun": "2026-12-23T09:15:24.980623+08:00",
-        "nextRun": "2026-12-24T09:15:00+08:00",
+        "lastRun": "2026-12-24T09:15:15.294531+08:00",
+        "nextRun": "2026-12-25T09:15:00+08:00",
         "message": "Unused: this no-agent job runs the SMTP delivery script only. It sends the latest unsent AI Everyday works tools briefing directly to garettwong@gmail.com using a fresh authenticat"
       },
       {
@@ -233,8 +219,8 @@
         "state": "ok",
         "schedule": "every 30m",
         "lastStatus": "ok",
-        "lastRun": "2026-12-24T07:19:11.813794+08:00",
-        "nextRun": "2026-12-24T08:20:11.623179+08:00",
+        "lastRun": "2026-12-24T10:23:19.340898+08:00",
+        "nextRun": "2026-12-24T11:24:19.222792+08:00",
         "message": "No recent error."
       },
       {
@@ -244,8 +230,8 @@
         "state": "ok",
         "schedule": "every 2m",
         "lastStatus": "ok",
-        "lastRun": "2026-12-24T07:49:15.632255+08:00",
-        "nextRun": "2026-12-24T07:51:15.632255+08:00",
+        "lastRun": "2026-12-24T10:52:23.452302+08:00",
+        "nextRun": "2026-12-24T10:54:23.452302+08:00",
         "message": "unused"
       },
       {
@@ -255,8 +241,8 @@
         "state": "ok",
         "schedule": "30 1-23/3 * * *",
         "lastStatus": "ok",
-        "lastRun": "2026-12-24T07:30:39.359304+08:00",
-        "nextRun": "2026-12-24T10:30:00+08:00",
+        "lastRun": "2026-12-24T10:30:36.195387+08:00",
+        "nextRun": "2026-12-24T13:30:00+08:00",
         "message": "Collect OCC AI/news source material locally only. Do not email Garett directly. This job runs the local-only wrapper, which fetches Google News RSS + Hacker News signals and writes"
       },
       {
@@ -315,7 +301,7 @@
         "message": "Search real X/Twitter posts using the x_search tool only. Do not use generic web search for this X job. Use at most 2 x_search calls total for this run. Return exactly 10 non-overl"
       }
     ],
-    "updatedAt": "2026-12-24T07:50:11.623179+08:00"
+    "updatedAt": "2026-12-24T10:54:19.222792+08:00"
   },
   "archive": {
     "sourceFile": "legacy-aicc-items.json",
