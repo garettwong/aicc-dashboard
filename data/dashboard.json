@@ -1,10 +1,10 @@
 {
   "meta": {
     "schema": "aicc-dashboard-v1",
-    "generatedAt": "2026-12-25T10:37:18+08:00",
+    "generatedAt": "2026-12-25T13:42:25+08:00",
     "sourceCount": 4,
     "dailySource": "2026-12-25_09-00-35.md",
-    "radarSource": "ai_opportunity_radar_20261225_103042.html",
+    "radarSource": "ai_opportunity_radar_20261225_133039.html",
     "legacyPolicy": "All preserved legacy records are included; archive cards load incrementally."
   },
   "today": {
@@ -14,35 +14,35 @@
     "items": []
   },
   "radar": {
-    "sourceFile": "ai_opportunity_radar_20261225_103042.html",
+    "sourceFile": "ai_opportunity_radar_20261225_133039.html",
     "items": [
       {
-        "id": "radar-8b5ebd551970",
+        "id": "radar-45ad8a7dc9eb",
         "kind": "radar",
-        "title": "Real-time security oversight for autonomous AI agents",
-        "summary": "Hacker News reports: Hacker News discussion signal; points=2, comments=0.",
+        "title": "Ask HN: Tips to distribute AI agent product",
+        "summary": "Hacker News reports: Hacker News discussion signal; points=3, comments=4.",
         "why": "This maps directly to Garett's AIOS / command-center direction: assistants with memory, tools, scheduled work, and human approval. It can become a personal productivity system or a client setup package.",
         "action": "Add one small AIOS workflow: inbox capture, task triage, daily board update, or scheduled report. Keep human approval before sending anything public.",
         "category": "Agents / Personal AIOS",
-        "score": 55,
-        "date": "2026-12-24 22:29",
-        "displayDate": "2026-12-24 22:29",
-        "url": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents",
-        "source": "Trusted news / community signal · Source: Hacker News · Time: 2026-12-24 22:29"
+        "score": 43,
+        "date": "2026-12-25 01:25",
+        "displayDate": "2026-12-25 01:25",
+        "url": "https://news.ycombinator.com/item",
+        "source": "Trusted news / community signal · Source: Hacker News · Time: 2026-12-25 01:25"
       },
       {
-        "id": "radar-2652fcd33d73",
+        "id": "radar-94c135dd3751",
         "kind": "radar",
-        "title": "Cursor vs Copilot Agent Use: 12 Steps, 65 Min",
-        "summary": "shattered.io reports: Cursor vs Copilot Agent Use: 12 Steps, 65 Min shattered.io",
+        "title": "Steve Yegge builds Gas Town to orchestrate parallel AI coding agents",
+        "summary": "TechGig reports: Steve Yegge builds Gas Town to orchestrate parallel AI coding agents TechGig",
         "why": "This matters because AI-built apps and dashboards still need safety, review, testing, and cost control. Garett can turn this into a practical “safe vibe coding” lesson or service.",
         "action": "Create a safety checklist: dependency lock, secret scan, test run, screenshot proof, and rollback plan before accepting AI-generated code.",
         "category": "Coding / Vibe Coding Operations",
         "score": 100,
-        "date": "2026-12-25 01:43",
-        "displayDate": "2026-12-25 01:43",
-        "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQN0NPVXVqLVdqNW1QXzBnaktJSDliNk44SVctaGwzMHAyQlQ3Ri0tUWpaYi1aOXI4b3pzbXRtZkp2T1EyZkZnc3JxM3dsS1lmUE43emItUmMwaUdQM0JVLW0yQmNIZWRESHhkMVNDM01oN2E2dHB5OWtTbEx2eHd2cEM5VDJ3SVRxSEt4MXhXUl8",
-        "source": "News signal — verify before acting · Source: shattered.io · Time: 2026-12-25 01:43"
+        "date": "2026-12-25 02:44",
+        "displayDate": "2026-12-25 02:44",
+        "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPRjI1cm5lbFpKQ21YNldadXVxUVRIcnlkRHNfMTJaWDlUOV9mdFlYaUY5b3Q0SlFoTHdLWS1nV1VmYkdXYnpvRFhvSWUyeUkzeEp5cG1WQksyQnplaEpfTnY2cTcwbFhxOXR1LUR4VGhiSkliTnM4SnNYNXA4aFZnTVV0SnlBN0VNQXphNFVzS3lhRm10MzhVRG8xZUdfVUs1ZjE3dE4zbGZTQdIBrwFBVV95cUxOTnlqU2hMSzJTUmJlWmQtU2Z0RXY0QjU5VUxXeWdSTHNtQWxRVGViSWQwMGozZmZOOTR6cWFtNHQ1M3ZuV1BFMFZkZGRvVEhqSjNGV01Kbk11ZnpCTmFsVWxJNjhydFRkQnpUUlZQa2gzLXUtS2VTaDZjbllqQ0VpQkprSTJqeDV0UEF4cDdXZUpEckFmaHNXRlBFSDRLbEtlNkl1YXJ2VWozVldwVUlz",
+        "source": "News signal — verify before acting · Source: TechGig · Time: 2026-12-25 02:44"
       },
       {
         "id": "radar-0b393d2bf1fe",
@@ -87,32 +87,32 @@
         "source": "News signal — verify before acting · Source: ABC News - Breaking News, Latest News and Videos · Time: 2026-12-24 06:40"
       },
       {
-        "id": "radar-a2abd972da6a",
+        "id": "radar-2652fcd33d73",
         "kind": "radar",
-        "title": "GLM-5.4 vs Claude, GPT, Gemini, Grok & DeepSeek (2026)",
-        "summary": "Fello AI reports: GLM-5.4 vs Claude, GPT, Gemini, Grok & DeepSeek (2026) Fello AI",
+        "title": "Cursor vs Copilot Agent Use: 12 Steps, 65 Min",
+        "summary": "shattered.io reports: Cursor vs Copilot Agent Use: 12 Steps, 65 Min shattered.io",
         "why": "This matters because AI-built apps and dashboards still need safety, review, testing, and cost control. Garett can turn this into a practical “safe vibe coding” lesson or service.",
         "action": "Create a safety checklist: dependency lock, secret scan, test run, screenshot proof, and rollback plan before accepting AI-generated code.",
         "category": "Coding / Vibe Coding Operations",
         "score": 100,
-        "date": "2026-12-24 22:53",
-        "displayDate": "2026-12-24 22:53",
-        "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBiYXd1aUcxZzNvWkN5cTVRa1pUOVQ5SFUyRDdVQkNWSy01SWNFeHkwT1Z2Sl9iSnROZFRLMTE0aTBkWlg0MWxkTnFNbEk",
-        "source": "News signal — verify before acting · Source: Fello AI · Time: 2026-12-24 22:53"
+        "date": "2026-12-25 01:43",
+        "displayDate": "2026-12-25 01:43",
+        "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQN0NPVXVqLVdqNW1QXzBnaktJSDliNk44SVctaGwzMHAyQlQ3Ri0tUWpaYi1aOXI4b3pzbXRtZkp2T1EyZkZnc3JxM3dsS1lmUE43emItUmMwaUdQM0JVLW0yQmNIZWRESHhkMVNDM01oN2E2dHB5OWtTbEx2eHd2cEM5VDJ3SVRxSEt4MXhXUl8",
+        "source": "News signal — verify before acting · Source: shattered.io · Time: 2026-12-25 01:43"
       },
       {
-        "id": "radar-bf97102b9681",
+        "id": "radar-3a87bc1f4123",
         "kind": "radar",
-        "title": "Introducing Claude Opus 5.6 and Claude Sonnet 5.6",
-        "summary": "Anthropic reports: Introducing Claude Opus 5.6 and Claude Sonnet 5.6 Anthropic",
+        "title": "Anthropic releases new Sonnet and Opus models with enhanced 3D skills",
+        "summary": "TechCrunch flags a new tool/workflow candidate. The useful question is not “is it cool?” but whether it can become a repeatable class demo, client service, or AIOS module.",
         "why": "This connects directly to Garett's 3D/design teaching and client production work. The opportunity is not just showing a demo; it is teaching the pipeline judgment: cleanup, export, client handoff, and what is production-ready.",
         "action": "Pick one AI-generated asset and run a production test: geometry cleanup, materials, export, render, and client explanation. Screenshot each step for a class handout.",
         "category": "AI 3D / Creative Production",
         "score": 100,
-        "date": "2026-12-22 03:31",
-        "displayDate": "2026-12-22 03:31",
-        "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5WUl9Gc3RDdDlSWllGc0RwM3RVMFFNS3Frakg0T2lONGROTGRYZi1ZaVlEYnlfTlpuQlBoeUJ3NW8za2VwTzZ3NFRZQVVWNDZFUDJvR3hSU2RxOWNDUGEtUjZKaGFMY1U",
-        "source": "Official / vendor signal · Source: Anthropic · Time: 2026-12-22 03:31"
+        "date": "2026-12-21 19:30",
+        "displayDate": "2026-12-21 19:30",
+        "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPWTB0MzJiQjZhQ3hXSVJvdmItbXFzVU9WZWhjeVo1eUExNmR0aFF2b08tcEMxRHgxZEhTWGR4NFRHRS05Mm5BMlVORmh2VmVFMGNfZlVrRmQ3OC1zdFJGTjZVUEYxczJZMDdTNVRCX0oxM3hDcDFGekwzZ2cwOG9zM25XUkpIbFozcGotMlFENnJ3Sm5CYXJDdjhfUnhaRDY2VzlnaTBUMA",
+        "source": "Trusted news / community signal · Source: TechCrunch · Time: 2026-12-21 19:30"
       },
       {
         "id": "radar-88f74454d96d",
@@ -143,18 +143,18 @@
         "source": "News signal — verify before acting · Source: South China Morning Post · Time: 2026-12-23 09:31"
       },
       {
-        "id": "radar-45ad8a7dc9eb",
+        "id": "radar-1cfb34237e88",
         "kind": "radar",
-        "title": "Ask HN: Tips to distribute AI agent product",
+        "title": "Show HN: I asked the AI agents who built my heart of the lake to go live in it",
         "summary": "Hacker News reports: Hacker News discussion signal; points=2, comments=2.",
         "why": "This maps directly to Garett's AIOS / command-center direction: assistants with memory, tools, scheduled work, and human approval. It can become a personal productivity system or a client setup package.",
         "action": "Add one small AIOS workflow: inbox capture, task triage, daily board update, or scheduled report. Keep human approval before sending anything public.",
         "category": "Agents / Personal AIOS",
         "score": 43,
-        "date": "2026-12-25 01:25",
-        "displayDate": "2026-12-25 01:25",
-        "url": "https://news.ycombinator.com/item",
-        "source": "Trusted news / community signal · Source: Hacker News · Time: 2026-12-25 01:25"
+        "date": "2026-12-25 01:07",
+        "displayDate": "2026-12-25 01:07",
+        "url": "https://eim1verse.com/",
+        "source": "Trusted news / community signal · Source: Hacker News · Time: 2026-12-25 01:07"
       }
     ]
   },
@@ -189,8 +189,8 @@
         "state": "error",
         "schedule": "10 1-23/3 * * *",
         "lastStatus": "error",
-        "lastRun": "2026-12-25T10:10:28.076252+08:00",
-        "nextRun": "2026-12-25T13:10:00+08:00",
+        "lastRun": "2026-12-25T13:10:33.346025+08:00",
+        "nextRun": "2026-12-25T16:10:00+08:00",
         "message": "RuntimeError: HTTP 429: The usage limit has been reached"
       },
       {
@@ -211,8 +211,8 @@
         "state": "error",
         "schedule": "40 */3 * * *",
         "lastStatus": "error",
-        "lastRun": "2026-12-25T09:40:28.011319+08:00",
-        "nextRun": "2026-12-25T12:40:00+08:00",
+        "lastRun": "2026-12-25T12:40:34.007882+08:00",
+        "nextRun": "2026-12-25T15:40:00+08:00",
         "message": "RuntimeError: HTTP 429: The usage limit has been reached"
       },
       {
@@ -233,8 +233,8 @@
         "state": "ok",
         "schedule": "every 30m",
         "lastStatus": "ok",
-        "lastRun": "2026-12-25T10:06:17.944717+08:00",
-        "nextRun": "2026-12-25T11:07:17.738492+08:00",
+        "lastRun": "2026-12-25T13:12:24.139799+08:00",
+        "nextRun": "2026-12-25T14:12:24.988611+08:00",
         "message": "No recent error."
       },
       {
@@ -244,8 +244,8 @@
         "state": "ok",
         "schedule": "every 2m",
         "lastStatus": "ok",
-        "lastRun": "2026-12-25T10:36:22.654718+08:00",
-        "nextRun": "2026-12-25T10:38:22.654718+08:00",
+        "lastRun": "2026-12-25T13:39:28.912268+08:00",
+        "nextRun": "2026-12-25T13:44:24.981519+08:00",
         "message": "unused"
       },
       {
@@ -255,8 +255,8 @@
         "state": "ok",
         "schedule": "30 1-23/3 * * *",
         "lastStatus": "ok",
-        "lastRun": "2026-12-25T10:30:42.711945+08:00",
-        "nextRun": "2026-12-25T13:30:00+08:00",
+        "lastRun": "2026-12-25T13:30:39.146412+08:00",
+        "nextRun": "2026-12-25T16:30:00+08:00",
         "message": "Collect OCC AI/news source material locally only. Do not email Garett directly. This job runs the local-only wrapper, which fetches Google News RSS + Hacker News signals and writes"
       },
       {
@@ -315,7 +315,7 @@
         "message": "Search real X/Twitter posts using the x_search tool only. Do not use generic web search for this X job. Use at most 2 x_search calls total for this run. Return exactly 10 non-overl"
       }
     ],
-    "updatedAt": "2026-12-25T10:37:17.738995+08:00"
+    "updatedAt": "2026-12-25T13:42:24.988611+08:00"
   },
   "archive": {
     "sourceFile": "legacy-aicc-items.json",
