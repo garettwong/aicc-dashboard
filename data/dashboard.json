@@ -1,10 +1,10 @@
 {
   "meta": {
     "schema": "aicc-dashboard-v1",
-    "generatedAt": "2026-12-26T01:32:36+08:00",
+    "generatedAt": "2026-12-26T04:38:41+08:00",
     "sourceCount": 4,
     "dailySource": "2026-12-25_09-00-35.md",
-    "radarSource": "ai_opportunity_radar_20261226_013057.html",
+    "radarSource": "ai_opportunity_radar_20261226_043057.html",
     "legacyPolicy": "All preserved legacy records are included; archive cards load incrementally."
   },
   "today": {
@@ -14,35 +14,35 @@
     "items": []
   },
   "radar": {
-    "sourceFile": "ai_opportunity_radar_20261226_013057.html",
+    "sourceFile": "ai_opportunity_radar_20261226_043057.html",
     "items": [
       {
-        "id": "radar-98969536ef56",
+        "id": "radar-8e4ec3b11216",
         "kind": "radar",
-        "title": "Show HN: Lightkeeper – a server monitoring and management tool, with MCP support",
-        "summary": "Hacker News reports: Hacker News discussion signal; points=5, comments=2.",
+        "title": "Struct, Open-source, BYOK desktop agent workstation",
+        "summary": "Hacker News reports: Hacker News discussion signal; points=1, comments=0.",
         "why": "This maps directly to Garett's AIOS / command-center direction: assistants with memory, tools, scheduled work, and human approval. It can become a personal productivity system or a client setup package.",
         "action": "Add one small AIOS workflow: inbox capture, task triage, daily board update, or scheduled report. Keep human approval before sending anything public.",
         "category": "Agents / Personal AIOS",
-        "score": 59,
-        "date": "2026-12-25 12:50",
-        "displayDate": "2026-12-25 12:50",
-        "url": "https://github.com/kalaksi/lightkeeper",
-        "source": "Trusted news / community signal · Source: Hacker News · Time: 2026-12-25 12:50"
+        "score": 43,
+        "date": "2026-12-25 19:36",
+        "displayDate": "2026-12-25 19:36",
+        "url": "https://f-ai-labs.github.io/F-AI_HQ",
+        "source": "Trusted news / community signal · Source: Hacker News · Time: 2026-12-25 19:36"
       },
       {
-        "id": "radar-584b2b7dad04",
+        "id": "radar-c465bdadfad4",
         "kind": "radar",
-        "title": "Codex vs Claude Code: 2 Default Models Swapped in 10 Days",
-        "summary": "shattered.io reports: Codex vs Claude Code: 2 Default Models Swapped in 10 Days shattered.io",
+        "title": "Why Sridhar Vembu Put Gemini, Claude In Charge Of Coding; And Kept Taste' For Himself",
+        "summary": "NDTV Profit reports: Why Sridhar Vembu Put Gemini, Claude In Charge Of Coding; And Kept Taste' For Himself NDTV Profit",
         "why": "This matters because AI-built apps and dashboards still need safety, review, testing, and cost control. Garett can turn this into a practical “safe vibe coding” lesson or service.",
         "action": "Create a safety checklist: dependency lock, secret scan, test run, screenshot proof, and rollback plan before accepting AI-generated code.",
         "category": "Coding / Vibe Coding Operations",
         "score": 100,
-        "date": "2026-12-25 15:18",
-        "displayDate": "2026-12-25 15:18",
-        "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNQkdVZHpXbF9UMzI0M21hLXFXa1JXeF9ZR0s5bmNIVU5MZC1CMU1VLXpHZFg2MVNqU09HMklDNjgtX21ITkJYU2twM2tfdmEwY21leG01S2tHa0J5TWFYcTVYVTBDd1Vpd1k2ejZpTTlXRlk5ZDZJc01oVEtaM3BYWnllVUFrS1VzUENvZnZJOVpxNWJoaTBR",
-        "source": "News signal — verify before acting · Source: shattered.io · Time: 2026-12-25 15:18"
+        "date": "2026-12-25 15:25",
+        "displayDate": "2026-12-25 15:25",
+        "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPZmQwa1NGWTFWSjNySVVLTnpuRUZtZXRVbmJFQVNudGpadF9yRkMzcnhVRWxMM0hRdzRGbGlWMm9CV2Q1T2lTQXllWWtFQTVJNmx0QkstbGstVUE4N1ZDNzhIODJ1anhWMnM3eUR0dFMzd0lrNk1xWDBraWU1bVRZblVjRTZWdXM2QVBGNmg5Y3V0c3g4YUs3WTJRN2kzY3ZaTkpTZzFycGloYVNNUkZYZzVTQTBuWGJEQ2Rmc0VzcEhxbU9FNGJpVQ",
+        "source": "News signal — verify before acting · Source: NDTV Profit · Time: 2026-12-25 15:25"
       },
       {
         "id": "radar-2f750e7c2e75",
@@ -87,18 +87,18 @@
         "source": "News signal — verify before acting · Source: ABC News - Breaking News, Latest News and Videos · Time: 2026-12-24 06:40"
       },
       {
-        "id": "radar-46983b0e14e0",
+        "id": "radar-584b2b7dad04",
         "kind": "radar",
-        "title": "Claude Code 2.1.358 Routes Git Bash Deletions to Auto Review; Native Windows Lacks Sandboxing",
-        "summary": "Windows Forum reports: Claude Code 2.1.358 Routes Git Bash Deletions to Auto Review; Native Windows Lacks Sandboxing Windows Forum",
+        "title": "Codex vs Claude Code: 2 Default Models Swapped in 10 Days",
+        "summary": "shattered.io reports: Codex vs Claude Code: 2 Default Models Swapped in 10 Days shattered.io",
         "why": "This matters because AI-built apps and dashboards still need safety, review, testing, and cost control. Garett can turn this into a practical “safe vibe coding” lesson or service.",
         "action": "Create a safety checklist: dependency lock, secret scan, test run, screenshot proof, and rollback plan before accepting AI-generated code.",
         "category": "Coding / Vibe Coding Operations",
         "score": 100,
-        "date": "2026-12-25 13:24",
-        "displayDate": "2026-12-25 13:24",
-        "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQc0FHUW44Y1d1OENta1B6TW5BY2VNak5NZFJDU1V0VXhTd1pyQU5tTnRzdXRvc29ncWN5UEI3MUotd1NZS1RLcnpRRkotdW5qd3M5bXpDMEtJVk5IaktNblp0SDB6X2x2Z0ZuZ3NQbFZ0cFA4X0EzNmZoa0tZZnprNnpLRC1KMkZYbnFxcUJoeEtUVzhjXzc5S3BYQ2F3aVNCNzV5OTVXTVpWa0JMUFdZNHlEaFZQOTNnNEg1d2NwSk9vYjNfV1p2QzdTSmdMdl9PM3c",
-        "source": "News signal — verify before acting · Source: Windows Forum · Time: 2026-12-25 13:24"
+        "date": "2026-12-25 15:18",
+        "displayDate": "2026-12-25 15:18",
+        "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNQkdVZHpXbF9UMzI0M21hLXFXa1JXeF9ZR0s5bmNIVU5MZC1CMU1VLXpHZFg2MVNqU09HMklDNjgtX21ITkJYU2twM2tfdmEwY21leG01S2tHa0J5TWFYcTVYVTBDd1Vpd1k2ejZpTTlXRlk5ZDZJc01oVEtaM3BYWnllVUFrS1VzUENvZnZJOVpxNWJoaTBR",
+        "source": "News signal — verify before acting · Source: shattered.io · Time: 2026-12-25 15:18"
       },
       {
         "id": "radar-3a87bc1f4123",
@@ -132,7 +132,7 @@
         "id": "radar-43abfb90329f",
         "kind": "radar",
         "title": "Show HN: Coding with local model on 16GB MacBook (Qwen4 in VisualJJ)",
-        "summary": "Hacker News reports: Hacker News discussion signal; points=1, comments=0.",
+        "summary": "Hacker News reports: Hacker News discussion signal; points=2, comments=0.",
         "why": "This is a client-facing opportunity. Garett can package senior visual taste into repeatable critique, mockup, quotation, and presentation workflows for students or clients.",
         "action": "Create a before/after client visual audit: rough brief → improved hierarchy → final client-ready one-pager. Save it as a reusable template.",
         "category": "Design / Client Visual Workflow",
@@ -143,18 +143,18 @@
         "source": "Trusted news / community signal · Source: Hacker News · Time: 2026-12-25 16:37"
       },
       {
-        "id": "radar-cf98338b180f",
+        "id": "radar-e412847bc87e",
         "kind": "radar",
-        "title": "Show HN: Swift Native – iOS and Android apps in Swift with hot reload",
-        "summary": "Hacker News reports: Hacker News discussion signal; points=32, comments=8.",
+        "title": "FlowReplay – Record and replay AI agent tool calls",
+        "summary": "Hacker News reports: Hacker News discussion signal; points=1, comments=0.",
         "why": "This maps directly to Garett's AIOS / command-center direction: assistants with memory, tools, scheduled work, and human approval. It can become a personal productivity system or a client setup package.",
         "action": "Add one small AIOS workflow: inbox capture, task triage, daily board update, or scheduled report. Keep human approval before sending anything public.",
         "category": "Agents / Personal AIOS",
-        "score": 44,
-        "date": "2026-12-25 14:02",
-        "displayDate": "2026-12-25 14:02",
-        "url": "https://github.com/cl3m/swift-native",
-        "source": "Trusted news / community signal · Source: Hacker News · Time: 2026-12-25 14:02"
+        "score": 43,
+        "date": "2026-12-25 19:25",
+        "displayDate": "2026-12-25 19:25",
+        "url": "https://github.com/Gonzaa21/flowreplay",
+        "source": "Trusted news / community signal · Source: Hacker News · Time: 2026-12-25 19:25"
       }
     ]
   },
@@ -189,8 +189,8 @@
         "state": "error",
         "schedule": "10 1-23/3 * * *",
         "lastStatus": "error",
-        "lastRun": "2026-12-26T01:10:45.429714+08:00",
-        "nextRun": "2026-12-26T04:10:00+08:00",
+        "lastRun": "2026-12-26T04:10:51.236225+08:00",
+        "nextRun": "2026-12-26T07:10:00+08:00",
         "message": "RuntimeError: HTTP 429: The usage limit has been reached"
       },
       {
@@ -211,8 +211,8 @@
         "state": "error",
         "schedule": "40 */3 * * *",
         "lastStatus": "error",
-        "lastRun": "2026-12-26T00:40:46.228822+08:00",
-        "nextRun": "2026-12-26T03:40:00+08:00",
+        "lastRun": "2026-12-26T03:40:50.587527+08:00",
+        "nextRun": "2026-12-26T06:40:00+08:00",
         "message": "RuntimeError: HTTP 429: The usage limit has been reached"
       },
       {
@@ -233,8 +233,8 @@
         "state": "ok",
         "schedule": "every 30m",
         "lastStatus": "ok",
-        "lastRun": "2026-12-26T01:02:35.502250+08:00",
-        "nextRun": "2026-12-26T02:02:35.619292+08:00",
+        "lastRun": "2026-12-26T04:07:41.437629+08:00",
+        "nextRun": "2026-12-26T05:08:40.984652+08:00",
         "message": "No recent error."
       },
       {
@@ -244,8 +244,8 @@
         "state": "ok",
         "schedule": "every 2m",
         "lastStatus": "ok",
-        "lastRun": "2026-12-26T01:31:40.132378+08:00",
-        "nextRun": "2026-12-26T01:33:40.132378+08:00",
+        "lastRun": "2026-12-26T04:37:45.359243+08:00",
+        "nextRun": "2026-12-26T04:39:45.359243+08:00",
         "message": "unused"
       },
       {
@@ -255,8 +255,8 @@
         "state": "ok",
         "schedule": "30 1-23/3 * * *",
         "lastStatus": "ok",
-        "lastRun": "2026-12-26T01:30:57.509462+08:00",
-        "nextRun": "2026-12-26T04:30:00+08:00",
+        "lastRun": "2026-12-26T04:30:57.986364+08:00",
+        "nextRun": "2026-12-26T07:30:00+08:00",
         "message": "Collect OCC AI/news source material locally only. Do not email Garett directly. This job runs the local-only wrapper, which fetches Google News RSS + Hacker News signals and writes"
       },
       {
@@ -315,7 +315,7 @@
         "message": "Search real X/Twitter posts using the x_search tool only. Do not use generic web search for this X job. Use at most 2 x_search calls total for this run. Return exactly 10 non-overl"
       }
     ],
-    "updatedAt": "2026-12-26T01:32:35.619292+08:00"
+    "updatedAt": "2026-12-26T04:38:40.985652+08:00"
   },
   "archive": {
     "sourceFile": "legacy-aicc-items.json",
