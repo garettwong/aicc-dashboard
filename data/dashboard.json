@@ -1,15 +1,15 @@
 {
   "meta": {
     "schema": "aicc-dashboard-v1",
-    "generatedAt": "2026-12-26T07:44:46+08:00",
+    "generatedAt": "2026-12-26T09:17:48+08:00",
     "sourceCount": 4,
-    "dailySource": "2026-12-25_09-00-35.md",
+    "dailySource": "2026-12-26_09-01-53.md",
     "radarSource": "ai_opportunity_radar_20261226_073108.html",
     "legacyPolicy": "All preserved legacy records are included; archive cards load incrementally."
   },
   "today": {
     "headline": "Nothing worth interrupting you for",
-    "subject": "Cron Job: ai-everyday-work-tools (FAILED)",
+    "subject": "AI Everyday works tools - 2026-12-26",
     "message": "The quiet screen is intentional. Hermes filtered the noise.",
     "items": []
   },
@@ -161,28 +161,6 @@
   "health": {
     "jobs": [
       {
-        "id": "e00ffbee1272",
-        "name": "AI Command Brief — only useful Telegram push — every 6 hours",
-        "enabled": true,
-        "state": "error",
-        "schedule": "0 9-21/6 * * *",
-        "lastStatus": "error",
-        "lastRun": "2026-12-25T21:00:53.137809+08:00",
-        "nextRun": "2026-12-26T09:00:00+08:00",
-        "message": "RuntimeError: HTTP 429: The usage limit has been reached"
-      },
-      {
-        "id": "ac7e45cc6fc4",
-        "name": "ai-everyday-work-tools",
-        "enabled": true,
-        "state": "error",
-        "schedule": "0 9 * * *",
-        "lastStatus": "error",
-        "lastRun": "2026-12-25T09:00:35.465286+08:00",
-        "nextRun": "2026-12-26T09:00:00+08:00",
-        "message": "RuntimeError: HTTP 429: The usage limit has been reached"
-      },
-      {
         "id": "a0a3b6174708",
         "name": "WhatsApp link Q&A digest — daily",
         "enabled": true,
@@ -205,14 +183,36 @@
         "message": "RuntimeError: HTTP 429: The usage limit has been reached"
       },
       {
+        "id": "e00ffbee1272",
+        "name": "AI Command Brief — only useful Telegram push — every 6 hours",
+        "enabled": true,
+        "state": "ok",
+        "schedule": "0 9-21/6 * * *",
+        "lastStatus": "ok",
+        "lastRun": "2026-12-26T09:03:53.844112+08:00",
+        "nextRun": "2026-12-26T15:00:00+08:00",
+        "message": "You are Garett’s AI-tool filter and operator. Work from the local collectors/idea ledger, then send a Telegram push ONLY when there is a genuinely useful, verified tool or workflow"
+      },
+      {
+        "id": "ac7e45cc6fc4",
+        "name": "ai-everyday-work-tools",
+        "enabled": true,
+        "state": "ok",
+        "schedule": "0 9 * * *",
+        "lastStatus": "ok",
+        "lastRun": "2026-12-26T09:01:53.895416+08:00",
+        "nextRun": "2026-12-27T09:00:00+08:00",
+        "message": "You are Garett’s daily AI scout. Do not begin with a generic web-news search. First mine an expert-curator network: Matthew Berman / Forward Future (https://forwardfuture.com/newsl"
+      },
+      {
         "id": "a21bade0ba2a",
         "name": "ai-everyday-work-tools-smtp-delivery",
         "enabled": true,
         "state": "ok",
         "schedule": "15 9 * * *",
         "lastStatus": "ok",
-        "lastRun": "2026-12-25T09:15:15.064498+08:00",
-        "nextRun": "2026-12-26T09:15:00+08:00",
+        "lastRun": "2026-12-26T09:15:52.258024+08:00",
+        "nextRun": "2026-12-27T09:15:00+08:00",
         "message": "Unused: this no-agent job runs the SMTP delivery script only. It sends the latest unsent AI Everyday works tools briefing directly to garettwong@gmail.com using a fresh authenticat"
       },
       {
@@ -222,8 +222,8 @@
         "state": "ok",
         "schedule": "every 30m",
         "lastStatus": "ok",
-        "lastRun": "2026-12-26T07:13:48.896199+08:00",
-        "nextRun": "2026-12-26T08:14:45.735591+08:00",
+        "lastRun": "2026-12-26T08:46:48.459329+08:00",
+        "nextRun": "2026-12-26T09:47:48.074146+08:00",
         "message": "No recent error."
       },
       {
@@ -244,8 +244,8 @@
         "state": "ok",
         "schedule": "every 2m",
         "lastStatus": "ok",
-        "lastRun": "2026-12-26T07:43:50.081839+08:00",
-        "nextRun": "2026-12-26T07:45:50.081839+08:00",
+        "lastRun": "2026-12-26T09:16:52.447075+08:00",
+        "nextRun": "2026-12-26T09:18:52.447075+08:00",
         "message": "unused"
       },
       {
@@ -315,7 +315,7 @@
         "message": "Search real X/Twitter posts using the x_search tool only. Do not use generic web search for this X job. Use at most 2 x_search calls total for this run. Return exactly 10 non-overl"
       }
     ],
-    "updatedAt": "2026-12-26T07:44:45.736592+08:00"
+    "updatedAt": "2026-12-26T09:17:48.074146+08:00"
   },
   "archive": {
     "sourceFile": "legacy-aicc-items.json",
