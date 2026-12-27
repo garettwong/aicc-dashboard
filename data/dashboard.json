@@ -1,10 +1,10 @@
 {
   "meta": {
     "schema": "aicc-dashboard-v1",
-    "generatedAt": "2026-12-27T09:08:30+08:00",
+    "generatedAt": "2026-12-27T10:42:33+08:00",
     "sourceCount": 4,
     "dailySource": "2026-12-27_09-03-04.md",
-    "radarSource": "ai_opportunity_radar_20261227_073050.html",
+    "radarSource": "ai_opportunity_radar_20261227_103132.html",
     "legacyPolicy": "All preserved legacy records are included; archive cards load incrementally."
   },
   "today": {
@@ -14,35 +14,35 @@
     "items": []
   },
   "radar": {
-    "sourceFile": "ai_opportunity_radar_20261227_073050.html",
+    "sourceFile": "ai_opportunity_radar_20261227_103132.html",
     "items": [
       {
-        "id": "radar-45dc32587497",
+        "id": "radar-84e1faa8c55a",
         "kind": "radar",
-        "title": "Does your AI agent need a memory product? I checked 124 agents",
-        "summary": "Hacker News reports: Hacker News discussion signal; points=1, comments=1.",
+        "title": "Ask HN: What skills do you want to develop or improve in 2027?",
+        "summary": "Hacker News reports: Hacker News discussion signal; points=31, comments=47.",
         "why": "This maps directly to Garett's AIOS / command-center direction: assistants with memory, tools, scheduled work, and human approval. It can become a personal productivity system or a client setup package.",
         "action": "Add one small AIOS workflow: inbox capture, task triage, daily board update, or scheduled report. Keep human approval before sending anything public.",
         "category": "Agents / Personal AIOS",
-        "score": 57,
-        "date": "2026-12-26 20:31",
-        "displayDate": "2026-12-26 20:31",
-        "url": "https://medium.com/@sankeerthan.kasilingam/does-your-ai-agent-need-a-memory-product-i-checked-124-agents-e225ed5e649f",
-        "source": "Trusted news / community signal · Source: Hacker News · Time: 2026-12-26 20:31"
+        "score": 48,
+        "date": "2026-12-26 22:31",
+        "displayDate": "2026-12-26 22:31",
+        "url": "https://news.ycombinator.com/item",
+        "source": "Trusted news / community signal · Source: Hacker News · Time: 2026-12-26 22:31"
       },
       {
-        "id": "radar-4aaa2992f83e",
+        "id": "radar-829b0c98dc85",
         "kind": "radar",
-        "title": "OpenAI Codex Is a Coding Agent That Inspects, Builds and Automates Projects",
-        "summary": "Briefs Finance reports: OpenAI Codex Is a Coding Agent That Inspects, Builds and Automates Projects Briefs Finance",
+        "title": "I used Claude Code to add the one feature my favorite open-source app was missing",
+        "summary": "XDA reports: I used Claude Code to add the one feature my favorite open-source app was missing XDA",
         "why": "This matters because AI-built apps and dashboards still need safety, review, testing, and cost control. Garett can turn this into a practical “safe vibe coding” lesson or service.",
         "action": "Create a safety checklist: dependency lock, secret scan, test run, screenshot proof, and rollback plan before accepting AI-generated code.",
         "category": "Coding / Vibe Coding Operations",
         "score": 100,
-        "date": "2026-12-26 22:38",
-        "displayDate": "2026-12-26 22:38",
-        "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPcnlMTzNTbjRGODZHSnpTd3FwYnFWRzJZMkFCY1BLWUg3ZW1SU0ZyU2xLTF9xZXFCajdFeXhRSEs0cnBvZmhWZmk5VnZ4Q3NORXozejVJcEtsaGZmUzliX2ZIZTc5bTdBRGp1TEF5Z3hUMEJBRElXMU03TkJ2dFloMFhtNnpNRFJIUUNvTnMyM1lEdw",
-        "source": "News signal — verify before acting · Source: Briefs Finance · Time: 2026-12-26 22:38"
+        "date": "2026-12-27 00:00",
+        "displayDate": "2026-12-27 00:00",
+        "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQRHNIcF9lNlMwOGlJUmZGQk14X2tTYU4wNjh2c3FrRWdFUzNxbExYaTdiTjctYjVsaE9zQWdsRUhlNUdndG5wQURrR2N5a2U4N3RUUVNXNnB4cFdHcFRHdDZTX2IwSlowTThadDhwOWVFalNyVFJzWnd4Rzg0N1FyOWNMa2JaMVRSV1lmdG02SDMtT2JWVWhBQ00zaXNSZjExNGM1WENqcF9SZDU4clZHSA",
+        "source": "News signal — verify before acting · Source: XDA · Time: 2026-12-27 00:00"
       },
       {
         "id": "radar-2f750e7c2e75",
@@ -87,18 +87,18 @@
         "source": "Trusted news / community signal · Source: TechCrunch · Time: 2026-12-21 19:30"
       },
       {
-        "id": "radar-41e6b8626d51",
+        "id": "radar-4aaa2992f83e",
         "kind": "radar",
-        "title": "One Developer’s Primary MacBook Got Overwhelmed With 40 Coding Sessions, So He Pulled Out Four Retired Macs To Make A Closed-Lid Server Rack For Claude Code",
-        "summary": "Wccftech reports: One Developer’s Primary MacBook Got Overwhelmed With 40 Coding Sessions, So He Pulled Out Four Retired Macs To Make A Closed-Lid Server Rack For Claude Code Wccftech",
+        "title": "OpenAI Codex Is a Coding Agent That Inspects, Builds and Automates Projects",
+        "summary": "Briefs Finance reports: OpenAI Codex Is a Coding Agent That Inspects, Builds and Automates Projects Briefs Finance",
         "why": "This matters because AI-built apps and dashboards still need safety, review, testing, and cost control. Garett can turn this into a practical “safe vibe coding” lesson or service.",
         "action": "Create a safety checklist: dependency lock, secret scan, test run, screenshot proof, and rollback plan before accepting AI-generated code.",
         "category": "Coding / Vibe Coding Operations",
         "score": 100,
-        "date": "2026-12-26 16:18",
-        "displayDate": "2026-12-26 16:18",
-        "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBZeWFrd2R4WFBDSElSME1VampENDhfR2Z3TnNQNUVzaGkyTUozRWc1bHBiUUNRZlZBbURKMUFSdVJxRVBXMXpiOHpsTk9OQTViRUtCVjFCMWhhaHhubjM1V2xVeVRKd3U5RWZxV2w2ZznSAXZBVV95cUxPTzZublZUbVREQ3NVTGNrSGdVZUJxR0g2SG1Mc2pubzFuVFBYcVJwTmFtWWR1S05FR1VnSmdhcXFRMjlTdnRSNkluZUEwTGhzUEZPZjlCVk81VkI2a1MyMFNsWlRScXVQbXNnU0s4V3VKM1RTcWhn",
-        "source": "News signal — verify before acting · Source: Wccftech · Time: 2026-12-26 16:18"
+        "date": "2026-12-26 22:38",
+        "displayDate": "2026-12-26 22:38",
+        "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPcnlMTzNTbjRGODZHSnpTd3FwYnFWRzJZMkFCY1BLWUg3ZW1SU0ZyU2xLTF9xZXFCajdFeXhRSEs0cnBvZmhWZmk5VnZ4Q3NORXozejVJcEtsaGZmUzliX2ZIZTc5bTdBRGp1TEF5Z3hUMEJBRElXMU03TkJ2dFloMFhtNnpNRFJIUUNvTnMyM1lEdw",
+        "source": "News signal — verify before acting · Source: Briefs Finance · Time: 2026-12-26 22:38"
       },
       {
         "id": "radar-89ade1f51d64",
@@ -115,18 +115,18 @@
         "source": "News signal — verify before acting · Source: Haaretz · Time: 2026-12-21 18:00"
       },
       {
-        "id": "radar-db20bdb3c11e",
+        "id": "radar-8b3dcff4e485",
         "kind": "radar",
-        "title": "Amazon weighs opening its store to OpenAI and Meta AI agents",
-        "summary": "Dealroom reports: Amazon weighs opening its store to OpenAI and Meta AI agents Dealroom",
+        "title": "Amazon Opens Shopping Platform to External AI Agents, in Talks with OpenAI and Meta",
+        "summary": "BigGo Finance reports: Amazon Opens Shopping Platform to External AI Agents, in Talks with OpenAI and Meta BigGo Finance",
         "why": "Model and infrastructure changes affect which tools are worth using, teaching, or buying. The practical value is model choice, local-vs-cloud decisions, and reliability for real workflows.",
         "action": "Mark whether this changes your default stack: cloud model, local model, image/3D tool, or coding agent. Test only one workflow before switching.",
         "category": "Models / Infrastructure",
         "score": 82,
-        "date": "2026-12-26 05:26",
-        "displayDate": "2026-12-26 05:26",
-        "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQQ0VuYUc0UW5SenBZRXUxQnhCeEJGR3A1TVFVeG9aYWF5cVo3Nm1PcFY1cEt4QW05V0NmSHY3c2U2RGo5VGp5VVBKdF9wN0M1TTJONTFNdEdvbTVFeERvSVJxMkdxTXFUb19icHhRNXEydWU5SUw0SDJBMUpZQ1Y5QS14VnJFOXNhWXo2bmtGYlduSmhBMFBLUVVR",
-        "source": "News signal — verify before acting · Source: Dealroom · Time: 2026-12-26 05:26"
+        "date": "2026-12-26 23:25",
+        "displayDate": "2026-12-26 23:25",
+        "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBIYmhUVTYtdjJHVG9INFZ1TW9JVTRoWkk4RnZwN0lQbFdUekp4UnVJVzN3QUxpampLZ0xPdzNqYVI4clVrR1NUZkYxT0RUbnFhd09PWmJlLTUzWG9rYS1nUjg0NXhQY0M5V3kxVThsMGVzZVZDWkE",
+        "source": "News signal — verify before acting · Source: BigGo Finance · Time: 2026-12-26 23:25"
       },
       {
         "id": "radar-aec31851a3d0",
@@ -143,18 +143,18 @@
         "source": "Trusted news / community signal · Source: Hacker News · Time: 2026-12-26 15:10"
       },
       {
-        "id": "radar-84e1faa8c55a",
+        "id": "radar-5301dfc7b1e8",
         "kind": "radar",
-        "title": "Ask HN: What skills do you want to develop or improve in 2027?",
-        "summary": "Hacker News reports: Hacker News discussion signal; points=10, comments=11.",
+        "title": "Keep your AI agent working until it's done",
+        "summary": "Hacker News reports: Hacker News discussion signal; points=1, comments=0.",
         "why": "This maps directly to Garett's AIOS / command-center direction: assistants with memory, tools, scheduled work, and human approval. It can become a personal productivity system or a client setup package.",
         "action": "Add one small AIOS workflow: inbox capture, task triage, daily board update, or scheduled report. Keep human approval before sending anything public.",
         "category": "Agents / Personal AIOS",
-        "score": 44,
-        "date": "2026-12-26 22:31",
-        "displayDate": "2026-12-26 22:31",
-        "url": "https://news.ycombinator.com/item",
-        "source": "Trusted news / community signal · Source: Hacker News · Time: 2026-12-26 22:31"
+        "score": 43,
+        "date": "2026-12-27 02:29",
+        "displayDate": "2026-12-27 02:29",
+        "url": "https://noteai.com/ai-agent-loop-prompt",
+        "source": "Trusted news / community signal · Source: Hacker News · Time: 2026-12-27 02:29"
       }
     ]
   },
@@ -167,8 +167,8 @@
         "state": "error",
         "schedule": "30 9 * * *",
         "lastStatus": "error",
-        "lastRun": "2026-12-26T09:30:51.538350+08:00",
-        "nextRun": "2026-12-27T09:30:00+08:00",
+        "lastRun": "2026-12-27T09:30:33.284637+08:00",
+        "nextRun": "2026-12-28T09:30:00+08:00",
         "message": "RuntimeError: Skipped to prevent unintended spend: global inference config drifted since this job was created (model 'gpt-5.6-terra' -> 'gpt-6-astra'), and this job is unpinned. No inference call was made. To run on the new config, pin it e"
       },
       {
@@ -200,8 +200,8 @@
         "state": "ok",
         "schedule": "15 9 * * *",
         "lastStatus": "ok",
-        "lastRun": "2026-12-26T09:15:52.258024+08:00",
-        "nextRun": "2026-12-27T09:15:00+08:00",
+        "lastRun": "2026-12-27T09:15:34.588452+08:00",
+        "nextRun": "2026-12-28T09:15:00+08:00",
         "message": "Unused: this no-agent job runs the SMTP delivery script only. It sends the latest unsent AI Everyday works tools briefing directly to garettwong@gmail.com using a fresh authenticat"
       },
       {
@@ -211,8 +211,8 @@
         "state": "ok",
         "schedule": "every 30m",
         "lastStatus": "ok",
-        "lastRun": "2026-12-27T08:37:30.333061+08:00",
-        "nextRun": "2026-12-27T09:38:30.080005+08:00",
+        "lastRun": "2026-12-27T10:12:12.622909+08:00",
+        "nextRun": "2026-12-27T11:12:32.774140+08:00",
         "message": "No recent error."
       },
       {
@@ -222,8 +222,8 @@
         "state": "ok",
         "schedule": "10 1-23/3 * * *",
         "lastStatus": "ok",
-        "lastRun": "2026-12-27T07:13:18.087850+08:00",
-        "nextRun": "2026-12-27T10:10:00+08:00",
+        "lastRun": "2026-12-27T10:12:11.383955+08:00",
+        "nextRun": "2026-12-27T13:10:00+08:00",
         "message": "You are Garett's Idea Inbox Harvester. Run autonomously every 2 hours; do not ask questions; do not create/update/remove cron jobs; do not email unless there is an error. Goal: pre"
       },
       {
@@ -233,8 +233,8 @@
         "state": "ok",
         "schedule": "every 2m",
         "lastStatus": "ok",
-        "lastRun": "2026-12-27T09:05:34.781204+08:00",
-        "nextRun": "2026-12-27T09:10:30.075005+08:00",
+        "lastRun": "2026-12-27T10:41:37.686690+08:00",
+        "nextRun": "2026-12-27T10:43:37.686690+08:00",
         "message": "unused"
       },
       {
@@ -244,8 +244,8 @@
         "state": "ok",
         "schedule": "30 1-23/3 * * *",
         "lastStatus": "ok",
-        "lastRun": "2026-12-27T07:30:50.964917+08:00",
-        "nextRun": "2026-12-27T10:30:00+08:00",
+        "lastRun": "2026-12-27T10:31:32.981146+08:00",
+        "nextRun": "2026-12-27T13:30:00+08:00",
         "message": "Collect OCC AI/news source material locally only. Do not email Garett directly. This job runs the local-only wrapper, which fetches Google News RSS + Hacker News signals and writes"
       },
       {
@@ -255,8 +255,8 @@
         "state": "ok",
         "schedule": "40 */3 * * *",
         "lastStatus": "ok",
-        "lastRun": "2026-12-27T06:45:08.932294+08:00",
-        "nextRun": "2026-12-27T09:40:00+08:00",
+        "lastRun": "2026-12-27T09:45:30.057552+08:00",
+        "nextRun": "2026-12-27T12:40:00+08:00",
         "message": "You are Garett's X AI Tools & Business Collector. Run autonomously; do not ask questions; do not create/update/remove cron jobs. Purpose: search X for AI/tools/workflows/business s"
       },
       {
@@ -315,7 +315,7 @@
         "message": "Search real X/Twitter posts using the x_search tool only. Do not use generic web search for this X job. Use at most 2 x_search calls total for this run. Return exactly 10 non-overl"
       }
     ],
-    "updatedAt": "2026-12-27T09:08:30.081005+08:00"
+    "updatedAt": "2026-12-27T10:42:32.774140+08:00"
   },
   "archive": {
     "sourceFile": "legacy-aicc-items.json",
