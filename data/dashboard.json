@@ -1,7 +1,7 @@
 {
   "meta": {
     "schema": "aicc-dashboard-v1",
-    "generatedAt": "2026-12-29T03:51:55+08:00",
+    "generatedAt": "2026-12-29T04:22:47+08:00",
     "sourceCount": 4,
     "dailySource": "2026-12-28_09-04-49.md",
     "radarSource": "ai_opportunity_radar_20261229_013107.html",
@@ -161,6 +161,17 @@
   "health": {
     "jobs": [
       {
+        "id": "cac8032fb676",
+        "name": "Idea Inbox Harvester — absorb Garett ideas — Every 3 Hours",
+        "enabled": true,
+        "state": "error",
+        "schedule": "10 1-23/3 * * *",
+        "lastStatus": "error",
+        "lastRun": "2026-12-29T04:10:41.668838+08:00",
+        "nextRun": "2026-12-29T07:10:00+08:00",
+        "message": "RuntimeError: HTTP 400: The 'gpt-5.6-terra' model is not supported when using Codex with a ChatGPT account."
+      },
+      {
         "id": "a0a3b6174708",
         "name": "WhatsApp link Q&A digest — daily",
         "enabled": true,
@@ -222,20 +233,9 @@
         "state": "ok",
         "schedule": "every 30m",
         "lastStatus": "ok",
-        "lastRun": "2026-12-29T03:20:55.205209+08:00",
-        "nextRun": "2026-12-29T04:21:54.727960+08:00",
+        "lastRun": "2026-12-29T03:51:58.841672+08:00",
+        "nextRun": "2026-12-29T04:52:35.597612+08:00",
         "message": "No recent error."
-      },
-      {
-        "id": "cac8032fb676",
-        "name": "Idea Inbox Harvester — absorb Garett ideas — Every 3 Hours",
-        "enabled": true,
-        "state": "ok",
-        "schedule": "10 1-23/3 * * *",
-        "lastStatus": "ok",
-        "lastRun": "2026-12-29T01:12:35.629753+08:00",
-        "nextRun": "2026-12-29T04:10:00+08:00",
-        "message": "You are Garett's Idea Inbox Harvester. Run autonomously every 2 hours; do not ask questions; do not create/update/remove cron jobs; do not email unless there is an error. Goal: pre"
       },
       {
         "id": "94b67a9712b2",
@@ -244,8 +244,8 @@
         "state": "ok",
         "schedule": "every 2m",
         "lastStatus": "ok",
-        "lastRun": "2026-12-29T03:51:00.331790+08:00",
-        "nextRun": "2026-12-29T03:53:00.331790+08:00",
+        "lastRun": "2026-12-29T04:20:49.967666+08:00",
+        "nextRun": "2026-12-29T04:22:49.967666+08:00",
         "message": "unused"
       },
       {
@@ -315,7 +315,7 @@
         "message": "Search real X/Twitter posts using the x_search tool only. Do not use generic web search for this X job. Use at most 2 x_search calls total for this run. Return exactly 10 non-overl"
       }
     ],
-    "updatedAt": "2026-12-29T03:51:54.728960+08:00"
+    "updatedAt": "2026-12-29T04:22:35.598613+08:00"
   },
   "archive": {
     "sourceFile": "legacy-aicc-items.json",
