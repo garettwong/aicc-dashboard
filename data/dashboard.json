@@ -1,10 +1,10 @@
 {
   "meta": {
     "schema": "aicc-dashboard-v1",
-    "generatedAt": "2026-12-29T04:22:47+08:00",
+    "generatedAt": "2026-12-29T04:54:02+08:00",
     "sourceCount": 4,
     "dailySource": "2026-12-28_09-04-49.md",
-    "radarSource": "ai_opportunity_radar_20261229_013107.html",
+    "radarSource": "ai_opportunity_radar_20261229_043121.html",
     "legacyPolicy": "All preserved legacy records are included; archive cards load incrementally."
   },
   "today": {
@@ -14,35 +14,91 @@
     "items": []
   },
   "radar": {
-    "sourceFile": "ai_opportunity_radar_20261229_013107.html",
+    "sourceFile": "ai_opportunity_radar_20261229_043121.html",
     "items": [
       {
-        "id": "radar-22bf19693c83",
+        "id": "radar-94e602d2431f",
         "kind": "radar",
-        "title": "Asking nicely stops more agents than a CAPTCHA",
-        "summary": "Hacker News reports: Hacker News discussion signal; points=1, comments=0.",
+        "title": "AI Agents and Non-Human Identities: How to Regulate Their Autonomy and Cybersecurity",
+        "summary": "Telefónica reports: AI Agents and Non-Human Identities: How to Regulate Their Autonomy and Cybersecurity Telefónica",
         "why": "This maps directly to Garett's AIOS / command-center direction: assistants with memory, tools, scheduled work, and human approval. It can become a personal productivity system or a client setup package.",
         "action": "Add one small AIOS workflow: inbox capture, task triage, daily board update, or scheduled report. Keep human approval before sending anything public.",
         "category": "Agents / Personal AIOS",
-        "score": 43,
-        "date": "2026-12-28 17:29",
-        "displayDate": "2026-12-28 17:29",
-        "url": "https://telltale.bot/blog/ai-agents-captchas.html",
-        "source": "Trusted news / community signal · Source: Hacker News · Time: 2026-12-28 17:29"
+        "score": 50,
+        "date": "2026-12-28 08:30",
+        "displayDate": "2026-12-28 08:30",
+        "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxORkpoOUNhdEczcXpBVnp5UFpfc1BDS0JoUjl1VHJ6aUtmR19mWEZ3WGE1VXpDYnRTbG9ubFhabGpHSFhfUzRiUGRCc2J0YUVQTFhIYWpsWHhzUndteUItWEpLY1lqdXhmblhIeTBEZ3MtYldQR3pIMnhOejExemJ5ckRhRGNyUnpOOGhVQS0yeXpyLVNtWnZZQUNJV0xpN25ab0RySVNadw",
+        "source": "News signal — verify before acting · Source: Telefónica · Time: 2026-12-28 08:30"
       },
       {
-        "id": "radar-6ac46dd19dc4",
+        "id": "radar-66c335c25bf0",
         "kind": "radar",
-        "title": "Dify v1.21.1 Released",
-        "summary": "App Developer Magazine reports: Dify v1.21.1 Released App Developer Magazine",
+        "title": "AI-OFFICE, a test gate and subagent limit for Claude Code",
+        "summary": "Hacker News reports: Hacker News discussion signal; points=1, comments=0.",
         "why": "This matters because AI-built apps and dashboards still need safety, review, testing, and cost control. Garett can turn this into a practical “safe vibe coding” lesson or service.",
         "action": "Create a safety checklist: dependency lock, secret scan, test run, screenshot proof, and rollback plan before accepting AI-generated code.",
         "category": "Coding / Vibe Coding Operations",
+        "score": 61,
+        "date": "2026-12-28 20:02",
+        "displayDate": "2026-12-28 20:02",
+        "url": "https://github.com/SOCRAMbt/AI-OFFICE",
+        "source": "Trusted news / community signal · Source: Hacker News · Time: 2026-12-28 20:02"
+      },
+      {
+        "id": "radar-cf6a77a2ac08",
+        "kind": "radar",
+        "title": "What’s new in AI infrastructure and orchestration in December",
+        "summary": "Google Cloud reports: What’s new in AI infrastructure and orchestration in December Google Cloud",
+        "why": "Model and infrastructure changes affect which tools are worth using, teaching, or buying. The practical value is model choice, local-vs-cloud decisions, and reliability for real workflows.",
+        "action": "Mark whether this changes your default stack: cloud model, local model, image/3D tool, or coding agent. Test only one workflow before switching.",
+        "category": "Models / Infrastructure",
+        "score": 86,
+        "date": "2026-12-22 08:00",
+        "displayDate": "2026-12-22 08:00",
+        "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQeEJLWXRCYmZVWWdnRnoyMUh4dWktaWJEV1NJenBuRTNfMWQyd1RXTkx0V0wycnJFbmxxNHFnZFBsWFZKdl9SN1dXUjFTbVJ4Q1VYbjZCM0ZPMWNDcmRoM3R3ZmZNTUt4TE9vdHpEQTZFSF9oUXg5aXVZWEZhTGVJeURWOXBJaHF4MzE0N21TMW0tZmNTTUtXT19MUl8",
+        "source": "Official / vendor signal · Source: Google Cloud · Time: 2026-12-22 08:00"
+      },
+      {
+        "id": "radar-dae32a7390f8",
+        "kind": "radar",
+        "title": "Are HR tech vendors training AI on client data? 89% don't say",
+        "summary": "HR Executive is an education signal: AI use is becoming normal in learning environments, which creates room for practical, workflow-based teaching rather than abstract AI theory.",
+        "why": "This is a client-facing opportunity. Garett can package senior visual taste into repeatable critique, mockup, quotation, and presentation workflows for students or clients.",
+        "action": "Create a before/after client visual audit: rough brief → improved hierarchy → final client-ready one-pager. Save it as a reusable template.",
+        "category": "Design / Client Visual Workflow",
+        "score": 88,
+        "date": "2026-12-23 12:33",
+        "displayDate": "2026-12-23 12:33",
+        "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNVkExSHpCWmxWUEdMWGRMdUxOR1NmcTRFVEJscGgwcFBFdjl2V01NWnNuLWFENTYtWVhtSjVHTGlGZFo2WEsyZUJ4c0pqUEIycVpyaGs5RU9namlYMEpYSUQ1cHV1TV9xY3dwaG9ZNG0yUzFTZDFaU1oteXJfNnd0V0xyOUVmYjc5bmR3",
+        "source": "News signal — verify before acting · Source: HR Executive · Time: 2026-12-23 12:33"
+      },
+      {
+        "id": "radar-ee996efdc49c",
+        "kind": "radar",
+        "title": "Vibe Printing Is Here: Inside AI’s Push to Help You Design Anything Without CAD",
+        "summary": "All3DP reports: Vibe Printing Is Here: Inside AI’s Push to Help You Design Anything Without CAD All3DP",
+        "why": "This connects directly to Garett's 3D/design teaching and client production work. The opportunity is not just showing a demo; it is teaching the pipeline judgment: cleanup, export, client handoff, and what is production-ready.",
+        "action": "Pick one AI-generated asset and run a production test: geometry cleanup, materials, export, render, and client explanation. Screenshot each step for a class handout.",
+        "category": "AI 3D / Creative Production",
         "score": 100,
-        "date": "2026-12-28 16:30",
-        "displayDate": "2026-12-28 16:30",
-        "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5zdDVfdnJKcm4zYlNrZnlwd2VFOHBJRHFROFgzS0xlbzYzN21NVlFSWlJDRW1aSGVRZkdOVEU4NVc4ZnViRFJDTkUzaE81cEtubzZ4N2hLZ2VhQXE4Rm5XeVprMjdxdw",
-        "source": "News signal — verify before acting · Source: App Developer Magazine · Time: 2026-12-28 16:30"
+        "date": "2026-12-28 12:02",
+        "displayDate": "2026-12-28 12:02",
+        "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNOFZXeGxxRjRJb1YtVjcxZHRjMXNvYXZEWjNCS2FEVkNmdHZLd1U3MHNSaUMwZVVsQU1UR3NLUzB5RlVuZXA4cjl5WXlCR0JLTG93bnp1X2wxdV9kLVJUcW1PUWowQ2Ztc3pwWWUxMUVSUFdFTWh2ZnoyUGw4aGttSU0tRzRSdWhKOHdLamZBSm5WbFltT3NsSTJpdXhobUdH",
+        "source": "News signal — verify before acting · Source: All3DP · Time: 2026-12-28 12:02"
+      },
+      {
+        "id": "radar-60d71dfcae58",
+        "kind": "radar",
+        "title": "Ask the Experts Panel: AI in AutoCAD and Civil 3D, From Today's Tools to Tomorrow's Workflows",
+        "summary": "Autodesk reports: Ask the Experts Panel: AI in AutoCAD and Civil 3D, From Today's Tools to Tomorrow's Workflows Autodesk",
+        "why": "This connects directly to Garett's 3D/design teaching and client production work. The opportunity is not just showing a demo; it is teaching the pipeline judgment: cleanup, export, client handoff, and what is production-ready.",
+        "action": "Pick one AI-generated asset and run a production test: geometry cleanup, materials, export, render, and client explanation. Screenshot each step for a class handout.",
+        "category": "AI 3D / Creative Production",
+        "score": 100,
+        "date": "2026-12-27 22:32",
+        "displayDate": "2026-12-27 22:32",
+        "url": "https://news.google.com/rss/articles/CBMiogNBVV95cUxOQzg2Q29VS1VqUkNZeG5rUTYtSWQ1YlhVRU5xLXVzWmJRY2pDRVk1Zk1pT0l4aGNJS1FXQ3dnZkQzaWpYYUJGWGRuVl9XRmNoYTJDdUVZSmVjRTk0TTVTaHBrNkd6NG51WU9ReldBZXdkSVptSXNvYzhsWXNwTUZqSzVieG93UlRiRFY2anlqMEdaZlc3LXZkNjdfVlZWUzFwajAyWVJzZ0JudXRlT1JoSkFkWnpVdjJoVmZvYmpiVWZSX3hfb0Z1ZGJKVmxyaDNQd09PNUlYb29Ha2ROWHhkQjQxR2NxTzFOSFVjdUpJUnhEM1FuNmpkZ3gwZF9NLThRSVRXdzE3VG1MT0tXVmU2ZzkzQUFYZFFhWVk4akdnbEJsdWcxLWVxUFZqa0ZrUFBxb0lUODlWZDhyQmpLWlRiMUFLWTN0dlZ2RWVmRmhIS1l5UTJwanhTNXZoZWtiSkNSQjVxV2dfeWlua0NaaW9mTncwTWwzSzgzZ1JBY2dfMG9YdWtGaVVaMnp1NmdiZnhibGU4UllGWnNHLWZ5aUVzQmxR",
+        "source": "News signal — verify before acting · Source: Autodesk · Time: 2026-12-27 22:32"
       },
       {
         "id": "radar-7dcf5525a1c4",
@@ -59,102 +115,46 @@
         "source": "News signal — verify before acting · Source: PYMNTS.com · Time: 2026-12-28 00:39"
       },
       {
-        "id": "radar-cf99411ec6f0",
+        "id": "radar-775bdc913582",
         "kind": "radar",
-        "title": "A New Way to Picture It: How AI Is Giving Homeowners Design Confidence",
-        "summary": "WV News reports: A New Way to Picture It: How AI Is Giving Homeowners Design Confidence WV News",
-        "why": "This is a client-facing opportunity. Garett can package senior visual taste into repeatable critique, mockup, quotation, and presentation workflows for students or clients.",
-        "action": "Create a before/after client visual audit: rough brief → improved hierarchy → final client-ready one-pager. Save it as a reusable template.",
-        "category": "Design / Client Visual Workflow",
-        "score": 48,
-        "date": "2026-12-28 16:16",
-        "displayDate": "2026-12-28 16:16",
-        "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPVU5yYTRiNmZGNFVNLUI4UzdYY1VuTU11TTZHaTdzaWhOckdHUDhWeGxXbE1UZFhycFBOVkM5NFZBSDIwdlRtN3lWeEtrN0x4MjZkVEJSNnpadVNmRURveU00UWZONDhFeElsMVpkQm9KQWRfOTAwdTBzeU05alE3MGxkbldwaGJkYU5jdnpoaEttYzduZjZaYmI2VGxTU1Zramc",
-        "source": "News signal — verify before acting · Source: WV News · Time: 2026-12-28 16:16"
-      },
-      {
-        "id": "radar-5f2c2c564f11",
-        "kind": "radar",
-        "title": "Garage: Open-Source 3D Miata Repair Guide Built With Claude Code and Three.js",
-        "summary": "Windows Forum reports: Garage: Open-Source 3D Miata Repair Guide Built With Claude Code and Three.js Windows Forum",
-        "why": "This connects directly to Garett's 3D/design teaching and client production work. The opportunity is not just showing a demo; it is teaching the pipeline judgment: cleanup, export, client handoff, and what is production-ready.",
-        "action": "Pick one AI-generated asset and run a production test: geometry cleanup, materials, export, render, and client explanation. Screenshot each step for a class handout.",
-        "category": "AI 3D / Creative Production",
-        "score": 100,
-        "date": "2026-12-28 08:22",
-        "displayDate": "2026-12-28 08:22",
-        "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPc0Z0ajVCX19NdVFsZFlockk0SmY2MlBqNWRXMFBaM2pjeTFfaXE3SE1FUUFpbE52RExMRjJoWm1UZDJZYzR6c04wUExpU3BieGItYnFFV3UzOXp6TTRLcDhQNTRITzdPRlJDbW80elRJNVQ1OTdPMmlpWEs5am5jd1VUSUdKdWpHQUFaWmx1RmlSYi16VXFwMzc4UFI3UTlFOWFqU1hFODJ6cjRWSUNudkJYUFY",
-        "source": "News signal — verify before acting · Source: Windows Forum · Time: 2026-12-28 08:22"
-      },
-      {
-        "id": "radar-35fcc5a1725b",
-        "kind": "radar",
-        "title": "OpenAI made an official plugin for Claude Code, it's very weirdly useful",
-        "summary": "MakeUseOf reports: OpenAI made an official plugin for Claude Code, it's very weirdly useful MakeUseOf",
+        "title": "Show HN: WebHealth – audit a URL, get fixes to paste into Claude or Codex",
+        "summary": "Hacker News reports: Hacker News discussion signal; points=1, comments=1.",
         "why": "This matters because AI-built apps and dashboards still need safety, review, testing, and cost control. Garett can turn this into a practical “safe vibe coding” lesson or service.",
         "action": "Create a safety checklist: dependency lock, secret scan, test run, screenshot proof, and rollback plan before accepting AI-generated code.",
         "category": "Coding / Vibe Coding Operations",
-        "score": 100,
-        "date": "2026-12-28 15:00",
-        "displayDate": "2026-12-28 15:00",
-        "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQM0JFMHFLV2hFd1A1S3pQZWtCTm9kb3hob29vT2lWOHpMRFBLQ281ZkJZbWt0SjFHRXhGWXlvZ1JUT2dNRmYzNFpmNEtaZ25UTktreklXYnFNMGFueGZSNTA4LUZpMF92aXVyVkctUFI1YU5xR0lEeXNpQ3ZGT0ltYnJiWXBVMWczV25nV2lWSlFkXzlhekN4RE1QWHc",
-        "source": "News signal — verify before acting · Source: MakeUseOf · Time: 2026-12-28 15:00"
+        "score": 61,
+        "date": "2026-12-28 17:06",
+        "displayDate": "2026-12-28 17:06",
+        "url": "https://webhealth.co/",
+        "source": "Trusted news / community signal · Source: Hacker News · Time: 2026-12-28 17:06"
       },
       {
-        "id": "radar-bf97102b9681",
+        "id": "radar-f1887e7ae443",
         "kind": "radar",
-        "title": "Introducing Claude Opus 5.6 and Claude Sonnet 5.6",
-        "summary": "Anthropic reports: Introducing Claude Opus 5.6 and Claude Sonnet 5.6 Anthropic",
-        "why": "This connects directly to Garett's 3D/design teaching and client production work. The opportunity is not just showing a demo; it is teaching the pipeline judgment: cleanup, export, client handoff, and what is production-ready.",
-        "action": "Pick one AI-generated asset and run a production test: geometry cleanup, materials, export, render, and client explanation. Screenshot each step for a class handout.",
-        "category": "AI 3D / Creative Production",
-        "score": 100,
-        "date": "2026-12-22 03:31",
-        "displayDate": "2026-12-22 03:31",
-        "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5WUl9Gc3RDdDlSWllGc0RwM3RVMFFNS3Frakg0T2lONGROTGRYZi1ZaVlEYnlfTlpuQlBoeUJ3NW8za2VwTzZ3NFRZQVVWNDZFUDJvR3hSU2RxOWNDUGEtUjZKaGFMY1U",
-        "source": "Official / vendor signal · Source: Anthropic · Time: 2026-12-22 03:31"
-      },
-      {
-        "id": "radar-2308d50b99ee",
-        "kind": "radar",
-        "title": "Dedicated cryptanalysis safeguards for Gemini",
-        "summary": "Google DeepMind reports: Dedicated cryptanalysis safeguards for Gemini Google DeepMind",
-        "why": "Model and infrastructure changes affect which tools are worth using, teaching, or buying. The practical value is model choice, local-vs-cloud decisions, and reliability for real workflows.",
-        "action": "Mark whether this changes your default stack: cloud model, local model, image/3D tool, or coding agent. Test only one workflow before switching.",
-        "category": "Models / Infrastructure",
-        "score": 72,
-        "date": "2026-12-27 14:53",
-        "displayDate": "2026-12-27 14:53",
-        "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPVG9qZUYtQzluUU43cndfNThqZ3pmQml1ZWpmRWVmMkFRS3FfeGwxb2RtLVV5QmI4bWthLTJIOGVtWTE2UlRhRDRHcFMzMlAzeWZ6eVBlNWxnS1gwMFVsdnpLUkJ1Z1dWVzFhRFF4TnpoZUJ0cEZXbUNLZ0RhamRwUg",
-        "source": "Official / vendor signal · Source: Google DeepMind · Time: 2026-12-27 14:53"
-      },
-      {
-        "id": "radar-a6ea5496ccd1",
-        "kind": "radar",
-        "title": "Strategic Projects Lead, Engineering / Design / Architecture Superintelligence",
-        "summary": "Scale AI reports: Strategic Projects Lead, Engineering / Design / Architecture Superintelligence Scale AI",
-        "why": "This is a client-facing opportunity. Garett can package senior visual taste into repeatable critique, mockup, quotation, and presentation workflows for students or clients.",
-        "action": "Create a before/after client visual audit: rough brief → improved hierarchy → final client-ready one-pager. Save it as a reusable template.",
-        "category": "Design / Client Visual Workflow",
-        "score": 48,
-        "date": "2026-12-27 04:08",
-        "displayDate": "2026-12-27 04:08",
-        "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE56ZHdlSTk0WDNrQTJsUzRuc2V1dl9FbE9WbkNlTk9reGoxekJYeUgyb25TN0dzb1VaY2hGblUwbmpRSHhtbS14SDVlQ2M",
-        "source": "News signal — verify before acting · Source: Scale AI · Time: 2026-12-27 04:08"
-      },
-      {
-        "id": "radar-607d690e4bf6",
-        "kind": "radar",
-        "title": "Turning a 2019 Intel MacBook Pro into a 6.7 W Linux AI agent worker",
-        "summary": "Hacker News reports: Hacker News discussion signal; points=1, comments=0.",
+        "title": "Companies give AI agents human-level access, often without a key security control",
+        "summary": "Help Net Security reports: Companies give AI agents human-level access, often without a key security control Help Net Security",
         "why": "This maps directly to Garett's AIOS / command-center direction: assistants with memory, tools, scheduled work, and human approval. It can become a personal productivity system or a client setup package.",
         "action": "Add one small AIOS workflow: inbox capture, task triage, daily board update, or scheduled report. Keep human approval before sending anything public.",
         "category": "Agents / Personal AIOS",
-        "score": 43,
-        "date": "2026-12-28 16:49",
-        "displayDate": "2026-12-28 16:49",
-        "url": "https://twitter.com/feriniqation/status/2137591689241845938",
-        "source": "Trusted news / community signal · Source: Hacker News · Time: 2026-12-28 16:49"
+        "score": 50,
+        "date": "2026-12-28 06:00",
+        "displayDate": "2026-12-28 06:00",
+        "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOenZOSEc4VFZRV2hQZ3FBcktIaFI5b1o0VUthODNyUHFuWnpkbU9yZnZndHQ4RTJ0OEFVV0FVZjk4VW41THo4ZXAwaU9JemVOSmdDZDlMOGs4TVo2aUZnQVAxUU5iUTVsUHZNcFpVN084WnFjNVh0NUNNM2YzQkVzVU5yRE5fX1Zh",
+        "source": "News signal — verify before acting · Source: Help Net Security · Time: 2026-12-28 06:00"
+      },
+      {
+        "id": "radar-e024b6dd0ed0",
+        "kind": "radar",
+        "title": "In 2027, AI agents will speak for both consumers and brands",
+        "summary": "news8000.com reports: In 2027, AI agents will speak for both consumers and brands news8000.com",
+        "why": "This is a client-facing opportunity. Garett can package senior visual taste into repeatable critique, mockup, quotation, and presentation workflows for students or clients.",
+        "action": "Create a before/after client visual audit: rough brief → improved hierarchy → final client-ready one-pager. Save it as a reusable template.",
+        "category": "Design / Client Visual Workflow",
+        "score": 38,
+        "date": "2026-12-28 18:30",
+        "displayDate": "2026-12-28 18:30",
+        "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOS2gyX3o4Yl9PN01VWm9PcHhuaHZsMXhndDVVLUFDWDVxUGZKV08tSkNCYlRvb0ZiZlZJS3JtTGFCejlMM2J0eEJmRVN5cWZyNW1Gbk53NkZfS3FjWHRWMXFxRkFaWTlwekNISDZ6ZmNWT3JxSWk2Qm9uZzdqU2RPcVlJUWtNMHg4RHdLX3UzUE9QNVhZdGQ4M2dWajF3RURIdVJKd0NsZlVuS3VoMW9XVkhUc2EyZkRNSVdldWNqV3d5dnFZaTN5bG5hSVhDRmhEaHdLM216bWEwSzdJMnozQWJEMA",
+        "source": "News signal — verify before acting · Source: news8000.com · Time: 2026-12-28 18:30"
       }
     ]
   },
@@ -233,8 +233,8 @@
         "state": "ok",
         "schedule": "every 30m",
         "lastStatus": "ok",
-        "lastRun": "2026-12-29T03:51:58.841672+08:00",
-        "nextRun": "2026-12-29T04:52:35.597612+08:00",
+        "lastRun": "2026-12-29T04:23:04.086182+08:00",
+        "nextRun": "2026-12-29T05:24:01.198652+08:00",
         "message": "No recent error."
       },
       {
@@ -244,8 +244,8 @@
         "state": "ok",
         "schedule": "every 2m",
         "lastStatus": "ok",
-        "lastRun": "2026-12-29T04:20:49.967666+08:00",
-        "nextRun": "2026-12-29T04:22:49.967666+08:00",
+        "lastRun": "2026-12-29T04:53:09.140222+08:00",
+        "nextRun": "2026-12-29T04:55:09.140222+08:00",
         "message": "unused"
       },
       {
@@ -255,8 +255,8 @@
         "state": "ok",
         "schedule": "30 1-23/3 * * *",
         "lastStatus": "ok",
-        "lastRun": "2026-12-29T01:31:07.638799+08:00",
-        "nextRun": "2026-12-29T04:30:00+08:00",
+        "lastRun": "2026-12-29T04:31:26.955586+08:00",
+        "nextRun": "2026-12-29T07:30:00+08:00",
         "message": "Collect OCC AI/news source material locally only. Do not email Garett directly. This job runs the local-only wrapper, which fetches Google News RSS + Hacker News signals and writes"
       },
       {
@@ -315,7 +315,7 @@
         "message": "Search real X/Twitter posts using the x_search tool only. Do not use generic web search for this X job. Use at most 2 x_search calls total for this run. Return exactly 10 non-overl"
       }
     ],
-    "updatedAt": "2026-12-29T04:22:35.598613+08:00"
+    "updatedAt": "2026-12-29T04:54:01.199653+08:00"
   },
   "archive": {
     "sourceFile": "legacy-aicc-items.json",
