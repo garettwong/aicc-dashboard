@@ -1,15 +1,15 @@
 {
   "meta": {
     "schema": "aicc-dashboard-v1",
-    "generatedAt": "2026-12-29T07:59:09+08:00",
+    "generatedAt": "2026-12-29T09:01:12+08:00",
     "sourceCount": 4,
-    "dailySource": "2026-12-28_09-04-49.md",
+    "dailySource": "2026-12-29_09-00-14.md",
     "radarSource": "ai_opportunity_radar_20261229_073035.html",
     "legacyPolicy": "All preserved legacy records are included; archive cards load incrementally."
   },
   "today": {
     "headline": "Nothing worth interrupting you for",
-    "subject": "AI Everyday works tools - 2026-12-28",
+    "subject": "Cron Job: ai-everyday-work-tools (FAILED)",
     "message": "The quiet screen is intentional. Hermes filtered the noise.",
     "items": []
   },
@@ -161,6 +161,28 @@
   "health": {
     "jobs": [
       {
+        "id": "e00ffbee1272",
+        "name": "AI Command Brief — only useful Telegram push — every 6 hours",
+        "enabled": true,
+        "state": "error",
+        "schedule": "0 9-21/6 * * *",
+        "lastStatus": "error",
+        "lastRun": "2026-12-29T09:00:15.473905+08:00",
+        "nextRun": "2026-12-29T15:00:00+08:00",
+        "message": "RuntimeError: HTTP 400: The 'gpt-5.6-terra' model is not supported when using Codex with a ChatGPT account."
+      },
+      {
+        "id": "ac7e45cc6fc4",
+        "name": "ai-everyday-work-tools",
+        "enabled": true,
+        "state": "error",
+        "schedule": "0 9 * * *",
+        "lastStatus": "error",
+        "lastRun": "2026-12-29T09:00:14.919272+08:00",
+        "nextRun": "2026-12-30T09:00:00+08:00",
+        "message": "RuntimeError: HTTP 400: The 'gpt-5.6-terra' model is not supported when using Codex with a ChatGPT account."
+      },
+      {
         "id": "cac8032fb676",
         "name": "Idea Inbox Harvester — absorb Garett ideas — Every 3 Hours",
         "enabled": true,
@@ -194,28 +216,6 @@
         "message": "RuntimeError: HTTP 400: The 'gpt-5.6-terra' model is not supported when using Codex with a ChatGPT account."
       },
       {
-        "id": "e00ffbee1272",
-        "name": "AI Command Brief — only useful Telegram push — every 6 hours",
-        "enabled": true,
-        "state": "ok",
-        "schedule": "0 9-21/6 * * *",
-        "lastStatus": "ok",
-        "lastRun": "2026-12-28T21:01:31.839083+08:00",
-        "nextRun": "2026-12-29T09:00:00+08:00",
-        "message": "You are Garett’s AI-tool filter and operator. Work from the local collectors/idea ledger, then send a Telegram push ONLY when there is a genuinely useful, verified tool or workflow"
-      },
-      {
-        "id": "ac7e45cc6fc4",
-        "name": "ai-everyday-work-tools",
-        "enabled": true,
-        "state": "ok",
-        "schedule": "0 9 * * *",
-        "lastStatus": "ok",
-        "lastRun": "2026-12-28T09:04:49.781155+08:00",
-        "nextRun": "2026-12-29T09:00:00+08:00",
-        "message": "You are Garett’s daily AI scout. Do not begin with a generic web-news search. First mine an expert-curator network: Matthew Berman / Forward Future (https://forwardfuture.com/newsl"
-      },
-      {
         "id": "a21bade0ba2a",
         "name": "ai-everyday-work-tools-smtp-delivery",
         "enabled": true,
@@ -233,8 +233,8 @@
         "state": "ok",
         "schedule": "every 30m",
         "lastStatus": "ok",
-        "lastRun": "2026-12-29T07:28:09.024958+08:00",
-        "nextRun": "2026-12-29T08:29:08.944279+08:00",
+        "lastRun": "2026-12-29T08:30:11.476794+08:00",
+        "nextRun": "2026-12-29T09:31:11.197075+08:00",
         "message": "No recent error."
       },
       {
@@ -244,8 +244,8 @@
         "state": "ok",
         "schedule": "every 2m",
         "lastStatus": "ok",
-        "lastRun": "2026-12-29T07:56:13.712718+08:00",
-        "nextRun": "2026-12-29T08:01:08.932770+08:00",
+        "lastRun": "2026-12-29T08:59:16.464269+08:00",
+        "nextRun": "2026-12-29T09:01:16.464269+08:00",
         "message": "unused"
       },
       {
@@ -315,7 +315,7 @@
         "message": "Search real X/Twitter posts using the x_search tool only. Do not use generic web search for this X job. Use at most 2 x_search calls total for this run. Return exactly 10 non-overl"
       }
     ],
-    "updatedAt": "2026-12-29T07:59:08.945280+08:00"
+    "updatedAt": "2026-12-29T09:01:11.198076+08:00"
   },
   "archive": {
     "sourceFile": "legacy-aicc-items.json",
