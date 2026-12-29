@@ -1,10 +1,10 @@
 {
   "meta": {
     "schema": "aicc-dashboard-v1",
-    "generatedAt": "2026-12-30T04:31:33+08:00",
+    "generatedAt": "2026-12-30T07:36:48+08:00",
     "sourceCount": 4,
     "dailySource": "2026-12-29_09-00-14.md",
-    "radarSource": "ai_opportunity_radar_20261230_043104.html",
+    "radarSource": "ai_opportunity_radar_20261230_073111.html",
     "legacyPolicy": "All preserved legacy records are included; archive cards load incrementally."
   },
   "today": {
@@ -14,35 +14,35 @@
     "items": []
   },
   "radar": {
-    "sourceFile": "ai_opportunity_radar_20261230_043104.html",
+    "sourceFile": "ai_opportunity_radar_20261230_073111.html",
     "items": [
       {
-        "id": "radar-62c696a15859",
+        "id": "radar-f60cddba1958",
         "kind": "radar",
-        "title": "2026 Cybersecurity: AI Agents and Hard Deadlines Ahead",
-        "summary": "BankInfoSecurity is pointing to a governance signal: AI coding/agent tools are becoming security, privacy, and jurisdiction issues, not just productivity tools.",
+        "title": "Amazon's AI health assistant can be tricked into exposing own security flaws",
+        "summary": "Hacker News reports: Hacker News discussion signal; points=3, comments=0.",
         "why": "This maps directly to Garett's AIOS / command-center direction: assistants with memory, tools, scheduled work, and human approval. It can become a personal productivity system or a client setup package.",
         "action": "Add one small AIOS workflow: inbox capture, task triage, daily board update, or scheduled report. Keep human approval before sending anything public.",
         "category": "Agents / Personal AIOS",
-        "score": 50,
-        "date": "2026-12-29 19:12",
-        "displayDate": "2026-12-29 19:12",
-        "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQSmxQMHVod1ZVWGVNZThWSHA3dXZvMHgzZE9OZXo2OVc1WmFzSVFENjNZR2N0cU92SzgzNDZLcloyVUJ5OW5UT3huQUl0b04tQXJtNEJSUnd5WW9kWWJmWlZNTVkwRk9BLVc0LWlITWdiWFVUSy05UEZFSkVpSnNHTUhScDhNRVlVbXlhVjN3Si04X3JTTW56dGdzQQ",
-        "source": "News signal — verify before acting · Source: BankInfoSecurity · Time: 2026-12-29 19:12"
+        "score": 67,
+        "date": "2026-12-29 21:13",
+        "displayDate": "2026-12-29 21:13",
+        "url": "https://indianexpress.com/article/technology/tech-news-technology/amazon-ai-health-agent-security-flaws-report-11025699",
+        "source": "Trusted news / community signal · Source: Hacker News · Time: 2026-12-29 21:13"
       },
       {
-        "id": "radar-0bd4cea2aa0f",
+        "id": "radar-2543e68b238b",
         "kind": "radar",
-        "title": "Building an App Unattended with Claude Code: Plan First, Then Let One Script Define Done",
-        "summary": "HackerNoon reports: Building an App Unattended with Claude Code: Plan First, Then Let One Script Define Done HackerNoon",
+        "title": "Claude Code Outperforms Codex and Antigravity in One Android App Test on Windows 11",
+        "summary": "Windows Forum reports: Claude Code Outperforms Codex and Antigravity in One Android App Test on Windows 11 Windows Forum",
         "why": "This matters because AI-built apps and dashboards still need safety, review, testing, and cost control. Garett can turn this into a practical “safe vibe coding” lesson or service.",
         "action": "Create a safety checklist: dependency lock, secret scan, test run, screenshot proof, and rollback plan before accepting AI-generated code.",
         "category": "Coding / Vibe Coding Operations",
         "score": 100,
-        "date": "2026-12-29 16:21",
-        "displayDate": "2026-12-29 16:21",
-        "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNX0pNcVp4Q1dvVWRYQ0N4Q25rbmFZYlhzOHlOQ2dTMXY3NDFpV0tSNllkVVphMFcwdXhoYWlVS1FwQW84X2syeVBHZzZ6OUVqaDlsQzdneERNZ2xuQlJCeFRZLVRoZ3pYbFVBM19lakN4Z1NpOEZvVnFxeERrbXJsZDZBVHE5LXExXzNBSzBvQVpvZEE5dHRyaENENVdtekl3NktlUDQ0Z1NtOE5BUFE",
-        "source": "News signal — verify before acting · Source: HackerNoon · Time: 2026-12-29 16:21"
+        "date": "2026-12-29 20:31",
+        "displayDate": "2026-12-29 20:31",
+        "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPcHRtLVllaTNBeFJneGMzRWZmT0JFb005N3VEZm1rcE4ybktZcGFKSndIX01tLTlqdVJyckxJVV92UHd3XzJVSThOQkd5cEFYbUFia1E3X1lvOUFDU1BFSTA4TWhGcVpMTExmU0FYTU9mQ3ctbElGdXFweVd6S25NRXFWZ1JrT2w2d25sN25LRnZndEt6c2htb3YwWkEwMmc5eGE3ckx4VTlzUnV1cURuREhXRTFVT2Y3SU1jdFVn",
+        "source": "News signal — verify before acting · Source: Windows Forum · Time: 2026-12-29 20:31"
       },
       {
         "id": "radar-ca74b81afa78",
@@ -87,18 +87,18 @@
         "source": "News signal — verify before acting · Source: Autodesk · Time: 2026-12-27 22:32"
       },
       {
-        "id": "radar-08b05b04b3b7",
+        "id": "radar-0bd4cea2aa0f",
         "kind": "radar",
-        "title": "AWS Credential Daemon: What It Means for AI Agent Secrets",
-        "summary": "GitGuardian Blog reports: AWS Credential Daemon: What It Means for AI Agent Secrets GitGuardian Blog",
+        "title": "Building an App Unattended with Claude Code: Plan First, Then Let One Script Define Done",
+        "summary": "HackerNoon reports: Building an App Unattended with Claude Code: Plan First, Then Let One Script Define Done HackerNoon",
         "why": "This matters because AI-built apps and dashboards still need safety, review, testing, and cost control. Garett can turn this into a practical “safe vibe coding” lesson or service.",
         "action": "Create a safety checklist: dependency lock, secret scan, test run, screenshot proof, and rollback plan before accepting AI-generated code.",
         "category": "Coding / Vibe Coding Operations",
         "score": 100,
-        "date": "2026-12-29 16:09",
-        "displayDate": "2026-12-29 16:09",
-        "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxObEZEckhDVlQzNzBDOGMyUS1sSlpRSDE3VnZwSURvek1kN3VaRGI5SE00N3ZzV1FyR3VHVHZaRE94S2xFUjA5QWhzc3hzY09FTVVZVGVrUG93ODB5WUtZMEZlNFVSaVh6UDlvN05pc2RrREZOWWJ0dEdyMmdYRzktRGk1eVJMUU84U0hwbHZVaU4",
-        "source": "News signal — verify before acting · Source: GitGuardian Blog · Time: 2026-12-29 16:09"
+        "date": "2026-12-29 16:21",
+        "displayDate": "2026-12-29 16:21",
+        "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNX0pNcVp4Q1dvVWRYQ0N4Q25rbmFZYlhzOHlOQ2dTMXY3NDFpV0tSNllkVVphMFcwdXhoYWlVS1FwQW84X2syeVBHZzZ6OUVqaDlsQzdneERNZ2xuQlJCeFRZLVRoZ3pYbFVBM19lakN4Z1NpOEZvVnFxeERrbXJsZDZBVHE5LXExXzNBSzBvQVpvZEE5dHRyaENENVdtekl3NktlUDQ0Z1NtOE5BUFE",
+        "source": "News signal — verify before acting · Source: HackerNoon · Time: 2026-12-29 16:21"
       },
       {
         "id": "radar-fd4909716794",
@@ -115,32 +115,32 @@
         "source": "News signal — verify before acting · Source: Coinpedia · Time: 2026-12-26 10:17"
       },
       {
-        "id": "radar-2b27076bec02",
+        "id": "radar-4d3508625da5",
         "kind": "radar",
-        "title": "AI promises to make writing easier. What might journalists lose?",
-        "summary": "Poynter reports: AI promises to make writing easier.",
+        "title": "Nvidia's grip on AI market loosens as Huang's troubles persist",
+        "summary": "Reuters reports: Nvidia's grip on AI market loosens as Huang's troubles persist Reuters",
         "why": "Model and infrastructure changes affect which tools are worth using, teaching, or buying. The practical value is model choice, local-vs-cloud decisions, and reliability for real workflows.",
         "action": "Mark whether this changes your default stack: cloud model, local model, image/3D tool, or coding agent. Test only one workflow before switching.",
         "category": "Models / Infrastructure",
-        "score": 78,
-        "date": "2026-12-29 11:32",
-        "displayDate": "2026-12-29 11:32",
-        "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOejRFcWx6U3FWRjYzRHdRaDdkWXdPV0tHOVMwTDM4X2JZT3V6WG5SQnBQMFJnb21VWmlBalJrRzBkODQ0N192VFk3OERKNXprVEZLb1A1Umdnems0YXFzcnRxbWdEc2xqT29pMlhIRmRnMjM2bF9RWW5feGhMZms4UDJzemNSOWpkS0l2OEFXZUtHdw",
-        "source": "News signal — verify before acting · Source: Poynter · Time: 2026-12-29 11:32"
+        "score": 79,
+        "date": "2026-12-29 19:41",
+        "displayDate": "2026-12-29 19:41",
+        "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPbUxBTk42UXJ6aEpXQVY2VEZwU1JreHNsaGZRUkt3MG8tSUNBTEZVOGZJOGFWSnllZTItYkhyLXdKZXpjSHVTdHUzQ2RNUVNOaGFKVUJKMHhna21WUU9QM0k3TVhCbDV1UU14SHR6RHZ6RVdJakpWSFBEZUxCMVg5X3dFU2syajRSZlE3QVFtZ2UyQm1fa3VzUFkwTXM",
+        "source": "Trusted news / community signal · Source: Reuters · Time: 2026-12-29 19:41"
       },
       {
-        "id": "radar-696aad25cda8",
+        "id": "radar-62c696a15859",
         "kind": "radar",
-        "title": "Why Governing AI Agents in Silos Fails at Machine Speed",
-        "summary": "SECURITY.COM reports: Why Governing AI Agents in Silos Fails at Machine Speed SECURITY.COM",
+        "title": "2026 Cybersecurity: AI Agents and Hard Deadlines Ahead",
+        "summary": "BankInfoSecurity is pointing to a governance signal: AI coding/agent tools are becoming security, privacy, and jurisdiction issues, not just productivity tools.",
         "why": "This maps directly to Garett's AIOS / command-center direction: assistants with memory, tools, scheduled work, and human approval. It can become a personal productivity system or a client setup package.",
         "action": "Add one small AIOS workflow: inbox capture, task triage, daily board update, or scheduled report. Keep human approval before sending anything public.",
         "category": "Agents / Personal AIOS",
         "score": 50,
-        "date": "2026-12-29 11:15",
-        "displayDate": "2026-12-29 11:15",
-        "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOUnEzRFB4UUFJaEhMdUtudmJRSWpJRmxOUHFZLW9VUDYxdHRFSkdjSGo1UGZlMS01NVE4ckY1cXloSHJrUElxWkNUVFcwalI4MGNnZGQyZmlKOWV2YU11dl96RGhiWDViRmgtU0REZ0VUQ1dZX2NpZUJzLU9mZzNtWEt3dG5wYzduMHNFRQ",
-        "source": "News signal — verify before acting · Source: SECURITY.COM · Time: 2026-12-29 11:15"
+        "date": "2026-12-29 19:12",
+        "displayDate": "2026-12-29 19:12",
+        "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQSmxQMHVod1ZVWGVNZThWSHA3dXZvMHgzZE9OZXo2OVc1WmFzSVFENjNZR2N0cU92SzgzNDZLcloyVUJ5OW5UT3huQUl0b04tQXJtNEJSUnd5WW9kWWJmWlZNTVkwRk9BLVc0LWlITWdiWFVUSy05UEZFSkVpSnNHTUhScDhNRVlVbXlhVjN3Si04X3JTTW56dGdzQQ",
+        "source": "News signal — verify before acting · Source: BankInfoSecurity · Time: 2026-12-29 19:12"
       },
       {
         "id": "radar-69aac636e932",
@@ -189,8 +189,8 @@
         "state": "error",
         "schedule": "10 1-23/3 * * *",
         "lastStatus": "error",
-        "lastRun": "2026-12-30T04:10:33.070361+08:00",
-        "nextRun": "2026-12-30T07:10:00+08:00",
+        "lastRun": "2026-12-30T07:10:48.803691+08:00",
+        "nextRun": "2026-12-30T10:10:00+08:00",
         "message": "RuntimeError: HTTP 400: The 'gpt-5.6-terra' model is not supported when using Codex with a ChatGPT account."
       },
       {
@@ -211,8 +211,8 @@
         "state": "error",
         "schedule": "40 */3 * * *",
         "lastStatus": "error",
-        "lastRun": "2026-12-30T03:40:34.882948+08:00",
-        "nextRun": "2026-12-30T06:40:00+08:00",
+        "lastRun": "2026-12-30T06:40:46.991745+08:00",
+        "nextRun": "2026-12-30T09:40:00+08:00",
         "message": "RuntimeError: HTTP 400: The 'gpt-5.6-terra' model is not supported when using Codex with a ChatGPT account."
       },
       {
@@ -233,8 +233,8 @@
         "state": "ok",
         "schedule": "every 30m",
         "lastStatus": "ok",
-        "lastRun": "2026-12-30T04:00:32.652356+08:00",
-        "nextRun": "2026-12-30T05:01:31.911508+08:00",
+        "lastRun": "2026-12-30T07:05:52.646745+08:00",
+        "nextRun": "2026-12-30T08:06:47.887763+08:00",
         "message": "No recent error."
       },
       {
@@ -244,8 +244,8 @@
         "state": "ok",
         "schedule": "every 2m",
         "lastStatus": "ok",
-        "lastRun": "2026-12-30T04:28:37.263471+08:00",
-        "nextRun": "2026-12-30T04:33:31.894457+08:00",
+        "lastRun": "2026-12-30T07:33:53.199285+08:00",
+        "nextRun": "2026-12-30T07:38:47.876257+08:00",
         "message": "unused"
       },
       {
@@ -255,8 +255,8 @@
         "state": "ok",
         "schedule": "30 1-23/3 * * *",
         "lastStatus": "ok",
-        "lastRun": "2026-12-30T04:31:04.523764+08:00",
-        "nextRun": "2026-12-30T07:30:00+08:00",
+        "lastRun": "2026-12-30T07:31:11.180123+08:00",
+        "nextRun": "2026-12-30T10:30:00+08:00",
         "message": "Collect OCC AI/news source material locally only. Do not email Garett directly. This job runs the local-only wrapper, which fetches Google News RSS + Hacker News signals and writes"
       },
       {
@@ -315,7 +315,7 @@
         "message": "Search real X/Twitter posts using the x_search tool only. Do not use generic web search for this X job. Use at most 2 x_search calls total for this run. Return exactly 10 non-overl"
       }
     ],
-    "updatedAt": "2026-12-30T04:31:31.913515+08:00"
+    "updatedAt": "2026-12-30T07:36:47.888764+08:00"
   },
   "archive": {
     "sourceFile": "legacy-aicc-items.json",
