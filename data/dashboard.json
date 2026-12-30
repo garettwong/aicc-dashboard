@@ -1,10 +1,10 @@
 {
   "meta": {
     "schema": "aicc-dashboard-v1",
-    "generatedAt": "2026-12-30T16:54:14+08:00",
+    "generatedAt": "2026-12-30T19:58:21+08:00",
     "sourceCount": 4,
     "dailySource": "2026-12-30_09-00-56.md",
-    "radarSource": "ai_opportunity_radar_20261230_163117.html",
+    "radarSource": "ai_opportunity_radar_20261230_193052.html",
     "legacyPolicy": "All preserved legacy records are included; archive cards load incrementally."
   },
   "today": {
@@ -14,21 +14,21 @@
     "items": []
   },
   "radar": {
-    "sourceFile": "ai_opportunity_radar_20261230_163117.html",
+    "sourceFile": "ai_opportunity_radar_20261230_193052.html",
     "items": [
       {
-        "id": "radar-17d41771e8ae",
+        "id": "radar-01755ea92554",
         "kind": "radar",
-        "title": "Companies gave AI agents power they’re struggling to take back",
-        "summary": "Help Net Security reports: Companies gave AI agents power they’re struggling to take back Help Net Security",
+        "title": "Ask HN: Do we need all the complex AGENTS.md and skills workflows?",
+        "summary": "Hacker News reports: Hacker News discussion signal; points=1, comments=0.",
         "why": "This maps directly to Garett's AIOS / command-center direction: assistants with memory, tools, scheduled work, and human approval. It can become a personal productivity system or a client setup package.",
         "action": "Add one small AIOS workflow: inbox capture, task triage, daily board update, or scheduled report. Keep human approval before sending anything public.",
         "category": "Agents / Personal AIOS",
-        "score": 50,
-        "date": "2026-12-30 06:30",
-        "displayDate": "2026-12-30 06:30",
-        "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPYzQyV0EtT1ZTbVZIa2Q1cS1VZklXNkpOV1dtTmExZHZLcG9DMUo2bkgtVXY1RldDRm4zZHN1ZEhEenVMdXZ1VnctZ3FzcEZfS0U1RWM0cHVuT3ZfOEtjVi0tWnhIUm4yaExzdVphNmtISDh5Q2FON2hQLXdOQU9sVDNkUWF0bzlHUC1BZTQzZ3A0dw",
-        "source": "News signal — verify before acting · Source: Help Net Security · Time: 2026-12-30 06:30"
+        "score": 56,
+        "date": "2026-12-30 10:03",
+        "displayDate": "2026-12-30 10:03",
+        "url": "https://news.ycombinator.com/item",
+        "source": "Trusted news / community signal · Source: Hacker News · Time: 2026-12-30 10:03"
       },
       {
         "id": "radar-375bdde1d7af",
@@ -45,88 +45,18 @@
         "source": "News signal — verify before acting · Source: eu.36kr.com · Time: 2026-12-30 08:03"
       },
       {
-        "id": "radar-66d614f34176",
+        "id": "radar-cac86c06cb77",
         "kind": "radar",
-        "title": "Chattanooga job seeker builds app to find work through Goodwill’s free AI training",
-        "summary": "Chattanooga Times Free Press is an education signal: AI use is becoming normal in learning environments, which creates room for practical, workflow-based teaching rather than abstract AI theory.",
+        "title": "Sony Changed PlayStation’s AI Data Policy Three Months Before Notifying Users",
+        "summary": "Law Commentary reports: Sony Changed PlayStation’s AI Data Policy Three Months Before Notifying Users Law Commentary",
         "why": "Model and infrastructure changes affect which tools are worth using, teaching, or buying. The practical value is model choice, local-vs-cloud decisions, and reliability for real workflows.",
         "action": "Mark whether this changes your default stack: cloud model, local model, image/3D tool, or coding agent. Test only one workflow before switching.",
         "category": "Models / Infrastructure",
         "score": 78,
-        "date": "2026-12-29 17:00",
-        "displayDate": "2026-12-29 17:00",
-        "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPNndIQ0REbmtmdXZFVlNFV1l1c0dVVFZlXzNPdFpleXlPV3FlUnZMNmh5bTVsSVhQSF9oaU5Fci1mNjU5dldVZkJ4QlpNWUZTZzU5bGhMNXczQnl6QWk5QTcyeXFkclFoVWVTekFmNFpoUGE2VTdQUXRPLWNLeWZIY09vb3dZX2oxZzZId3RlMjNlZE1MdnVyZlRyRVNpOTRKdFZtaEc4aVpBWkZxSjB0anRsWHVhODhWcERnNW1VMGNnZVMzTktfM1JR",
-        "source": "News signal — verify before acting · Source: Chattanooga Times Free Press · Time: 2026-12-29 17:00"
-      },
-      {
-        "id": "radar-bfdfc3ca0743",
-        "kind": "radar",
-        "title": "Show HN: OpenFigma MCP – Let any AI agent read and edit your Figma designs",
-        "summary": "Hacker News reinforces that AI design still needs human taste: hierarchy, typography, brand fit, visual rhythm, and final client communication remain the professional layer.",
-        "why": "This is a client-facing opportunity. Garett can package senior visual taste into repeatable critique, mockup, quotation, and presentation workflows for students or clients.",
-        "action": "Create a before/after client visual audit: rough brief → improved hierarchy → final client-ready one-pager. Save it as a reusable template.",
-        "category": "Design / Client Visual Workflow",
-        "score": 99,
-        "date": "2026-12-30 00:04",
-        "displayDate": "2026-12-30 00:04",
-        "url": "https://github.com/mishafyi/OpenFigma-MCP",
-        "source": "Trusted news / community signal · Source: Hacker News · Time: 2026-12-30 00:04"
-      },
-      {
-        "id": "radar-ee996efdc49c",
-        "kind": "radar",
-        "title": "Vibe Printing Is Here: Inside AI’s Push to Help You Design Anything Without CAD",
-        "summary": "All3DP reports: Vibe Printing Is Here: Inside AI’s Push to Help You Design Anything Without CAD All3DP",
-        "why": "This connects directly to Garett's 3D/design teaching and client production work. The opportunity is not just showing a demo; it is teaching the pipeline judgment: cleanup, export, client handoff, and what is production-ready.",
-        "action": "Pick one AI-generated asset and run a production test: geometry cleanup, materials, export, render, and client explanation. Screenshot each step for a class handout.",
-        "category": "AI 3D / Creative Production",
-        "score": 100,
-        "date": "2026-12-28 12:02",
-        "displayDate": "2026-12-28 12:02",
-        "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNOFZXeGxxRjRJb1YtVjcxZHRjMXNvYXZEWjNCS2FEVkNmdHZLd1U3MHNSaUMwZVVsQU1UR3NLUzB5RlVuZXA4cjl5WXlCR0JLTG93bnp1X2wxdV9kLVJUcW1PUWowQ2Ztc3pwWWUxMUVSUFdFTWh2ZnoyUGw4aGttSU0tRzRSdWhKOHdLamZBSm5WbFltT3NsSTJpdXhobUdH",
-        "source": "News signal — verify before acting · Source: All3DP · Time: 2026-12-28 12:02"
-      },
-      {
-        "id": "radar-7c515979dc99",
-        "kind": "radar",
-        "title": "Microsoft AI chief warns agents could earn their own money as automation threatens human jobs",
-        "summary": "CTech reports: Microsoft AI chief warns agents could earn their own money as automation threatens human jobs CTech",
-        "why": "This is a direct signal for workshops, course modules, client audits, or freelance service offers. The key is turning the news into one clear offer with proof and pricing.",
-        "action": "Turn it into a micro-offer: target audience, pain point, 20-minute demo, deliverable, price range, and proof needed before selling.",
-        "category": "Teaching / Consulting Opportunity",
-        "score": 38,
-        "date": "2026-12-30 07:19",
-        "displayDate": "2026-12-30 07:19",
-        "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5NeFd3NUxyUE1rc05hdjh1SHBJeG94QnAwVm5oRWtJeUk0alRmYkt4LVBvSTZYdEplMFdZVm1Zd0h0bkRqMTByRmJRVW93MzBhRjRXZTZITUZGbjNYUmN0LW1WMmFXNnM",
-        "source": "News signal — verify before acting · Source: CTech · Time: 2026-12-30 07:19"
-      },
-      {
-        "id": "radar-c79d4da480e7",
-        "kind": "radar",
-        "title": "Claude Code Spinner Verbs: Full List, Meanings, Off Switch",
-        "summary": "Fello AI reports: Claude Code Spinner Verbs: Full List, Meanings, Off Switch Fello AI",
-        "why": "This matters because AI-built apps and dashboards still need safety, review, testing, and cost control. Garett can turn this into a practical “safe vibe coding” lesson or service.",
-        "action": "Create a safety checklist: dependency lock, secret scan, test run, screenshot proof, and rollback plan before accepting AI-generated code.",
-        "category": "Coding / Vibe Coding Operations",
-        "score": 100,
-        "date": "2026-12-30 07:09",
-        "displayDate": "2026-12-30 07:09",
-        "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBkVnFHeTBEY3BKdms3RU1ETFpUcndRRU9Fa041YTk1TlRka0c5ZDhjYTJqR3FKMEZHQ0pCZklnSHBWRDAzVDhTQkFaNUtxeGRncEJsaU9BSjZidw",
-        "source": "News signal — verify before acting · Source: Fello AI · Time: 2026-12-30 07:09"
-      },
-      {
-        "id": "radar-60d71dfcae58",
-        "kind": "radar",
-        "title": "Ask the Experts Panel: AI in AutoCAD and Civil 3D, From Today's Tools to Tomorrow's Workflows",
-        "summary": "Autodesk reports: Ask the Experts Panel: AI in AutoCAD and Civil 3D, From Today's Tools to Tomorrow's Workflows Autodesk",
-        "why": "This connects directly to Garett's 3D/design teaching and client production work. The opportunity is not just showing a demo; it is teaching the pipeline judgment: cleanup, export, client handoff, and what is production-ready.",
-        "action": "Pick one AI-generated asset and run a production test: geometry cleanup, materials, export, render, and client explanation. Screenshot each step for a class handout.",
-        "category": "AI 3D / Creative Production",
-        "score": 100,
-        "date": "2026-12-27 22:32",
-        "displayDate": "2026-12-27 22:32",
-        "url": "https://news.google.com/rss/articles/CBMiogNBVV95cUxOQzg2Q29VS1VqUkNZeG5rUTYtSWQ1YlhVRU5xLXVzWmJRY2pDRVk1Zk1pT0l4aGNJS1FXQ3dnZkQzaWpYYUJGWGRuVl9XRmNoYTJDdUVZSmVjRTk0TTVTaHBrNkd6NG51WU9ReldBZXdkSVptSXNvYzhsWXNwTUZqSzVieG93UlRiRFY2anlqMEdaZlc3LXZkNjdfVlZWUzFwajAyWVJzZ0JudXRlT1JoSkFkWnpVdjJoVmZvYmpiVWZSX3hfb0Z1ZGJKVmxyaDNQd09PNUlYb29Ha2ROWHhkQjQxR2NxTzFOSFVjdUpJUnhEM1FuNmpkZ3gwZF9NLThRSVRXdzE3VG1MT0tXVmU2ZzkzQUFYZFFhWVk4akdnbEJsdWcxLWVxUFZqa0ZrUFBxb0lUODlWZDhyQmpLWlRiMUFLWTN0dlZ2RWVmRmhIS1l5UTJwanhTNXZoZWtiSkNSQjVxV2dfeWlua0NaaW9mTncwTWwzSzgzZ1JBY2dfMG9YdWtGaVVaMnp1NmdiZnhibGU4UllGWnNHLWZ5aUVzQmxR",
-        "source": "News signal — verify before acting · Source: Autodesk · Time: 2026-12-27 22:32"
+        "date": "2026-12-30 05:36",
+        "displayDate": "2026-12-30 05:36",
+        "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxObzhXT2ZPSDRRZmlCN25uNVZpbXM2MjBYM2NPRmlLR2xYNno3Sm9xQy16MzcxN29EdUZOY2N6MlhYdlZOa2ZKRkNLTG1ZVUV1OXByVkczSllRX2hjbVJpTDBHaTRoR2J3WE42RkEzS19LeURmaWdKdVlGWmlHSzNtSHdZbUVkZjBtNzQ2NlZuRE4",
+        "source": "News signal — verify before acting · Source: Law Commentary · Time: 2026-12-30 05:36"
       },
       {
         "id": "radar-dae32a7390f8",
@@ -143,18 +73,88 @@
         "source": "News signal — verify before acting · Source: HR Executive · Time: 2026-12-23 12:33"
       },
       {
-        "id": "radar-be7a20b319bd",
+        "id": "radar-60d71dfcae58",
         "kind": "radar",
-        "title": "15 Enterprise AI Companies in Paris to Know",
-        "summary": "Built In reports: 15 Enterprise AI Companies in Paris to Know Built In",
+        "title": "Ask the Experts Panel: AI in AutoCAD and Civil 3D, From Today's Tools to Tomorrow's Workflows",
+        "summary": "Autodesk reports: Ask the Experts Panel: AI in AutoCAD and Civil 3D, From Today's Tools to Tomorrow's Workflows Autodesk",
+        "why": "This connects directly to Garett's 3D/design teaching and client production work. The opportunity is not just showing a demo; it is teaching the pipeline judgment: cleanup, export, client handoff, and what is production-ready.",
+        "action": "Pick one AI-generated asset and run a production test: geometry cleanup, materials, export, render, and client explanation. Screenshot each step for a class handout.",
+        "category": "AI 3D / Creative Production",
+        "score": 100,
+        "date": "2026-12-27 22:32",
+        "displayDate": "2026-12-27 22:32",
+        "url": "https://news.google.com/rss/articles/CBMiogNBVV95cUxOQzg2Q29VS1VqUkNZeG5rUTYtSWQ1YlhVRU5xLXVzWmJRY2pDRVk1Zk1pT0l4aGNJS1FXQ3dnZkQzaWpYYUJGWGRuVl9XRmNoYTJDdUVZSmVjRTk0TTVTaHBrNkd6NG51WU9ReldBZXdkSVptSXNvYzhsWXNwTUZqSzVieG93UlRiRFY2anlqMEdaZlc3LXZkNjdfVlZWUzFwajAyWVJzZ0JudXRlT1JoSkFkWnpVdjJoVmZvYmpiVWZSX3hfb0Z1ZGJKVmxyaDNQd09PNUlYb29Ha2ROWHhkQjQxR2NxTzFOSFVjdUpJUnhEM1FuNmpkZ3gwZF9NLThRSVRXdzE3VG1MT0tXVmU2ZzkzQUFYZFFhWVk4akdnbEJsdWcxLWVxUFZqa0ZrUFBxb0lUODlWZDhyQmpLWlRiMUFLWTN0dlZ2RWVmRmhIS1l5UTJwanhTNXZoZWtiSkNSQjVxV2dfeWlua0NaaW9mTncwTWwzSzgzZ1JBY2dfMG9YdWtGaVVaMnp1NmdiZnhibGU4UllGWnNHLWZ5aUVzQmxR",
+        "source": "News signal — verify before acting · Source: Autodesk · Time: 2026-12-27 22:32"
+      },
+      {
+        "id": "radar-c79d4da480e7",
+        "kind": "radar",
+        "title": "Claude Code Spinner Verbs: Full List, Meanings, Off Switch",
+        "summary": "Fello AI reports: Claude Code Spinner Verbs: Full List, Meanings, Off Switch Fello AI",
+        "why": "This matters because AI-built apps and dashboards still need safety, review, testing, and cost control. Garett can turn this into a practical “safe vibe coding” lesson or service.",
+        "action": "Create a safety checklist: dependency lock, secret scan, test run, screenshot proof, and rollback plan before accepting AI-generated code.",
+        "category": "Coding / Vibe Coding Operations",
+        "score": 100,
+        "date": "2026-12-30 07:09",
+        "displayDate": "2026-12-30 07:09",
+        "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBkVnFHeTBEY3BKdms3RU1ETFpUcndRRU9Fa041YTk1TlRka0c5ZDhjYTJqR3FKMEZHQ0pCZklnSHBWRDAzVDhTQkFaNUtxeGRncEJsaU9BSjZidw",
+        "source": "News signal — verify before acting · Source: Fello AI · Time: 2026-12-30 07:09"
+      },
+      {
+        "id": "radar-cf2f8e004490",
+        "kind": "radar",
+        "title": "Nvidia's open-source nano-code2video agent turns code into editable 3D scenes",
+        "summary": "The Decoder reports: Nvidia's open-source nano-code2video agent turns code into editable 3D scenes The Decoder",
+        "why": "This connects directly to Garett's 3D/design teaching and client production work. The opportunity is not just showing a demo; it is teaching the pipeline judgment: cleanup, export, client handoff, and what is production-ready.",
+        "action": "Pick one AI-generated asset and run a production test: geometry cleanup, materials, export, render, and client explanation. Screenshot each step for a class handout.",
+        "category": "AI 3D / Creative Production",
+        "score": 100,
+        "date": "2026-12-25 18:45",
+        "displayDate": "2026-12-25 18:45",
+        "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQWGFaXzRMRzBGYVNQY2tMWTliZHlvZkdnVEdwWERaTmM2UlFuRFU1UzhtRnFFSGVCUXZiR0g4YURUXzZqcWdHbngxa0FuQmszSVBmYTV5M0JTTTIyR19jX3lmNkVhNmwzTEt6bi1RZXRFZEdDZTJTMDJYOWtkejdrWFJ5VUIycHRkaFdLRUloUmlhNUM5cUR3ZW9BdjZhdDdWZG5R",
+        "source": "News signal — verify before acting · Source: The Decoder · Time: 2026-12-25 18:45"
+      },
+      {
+        "id": "radar-66d614f34176",
+        "kind": "radar",
+        "title": "Chattanooga job seeker builds app to find work through Goodwill’s free AI training",
+        "summary": "Chattanooga Times Free Press is an education signal: AI use is becoming normal in learning environments, which creates room for practical, workflow-based teaching rather than abstract AI theory.",
         "why": "Model and infrastructure changes affect which tools are worth using, teaching, or buying. The practical value is model choice, local-vs-cloud decisions, and reliability for real workflows.",
         "action": "Mark whether this changes your default stack: cloud model, local model, image/3D tool, or coding agent. Test only one workflow before switching.",
         "category": "Models / Infrastructure",
         "score": 78,
-        "date": "2026-12-29 15:59",
-        "displayDate": "2026-12-29 15:59",
-        "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE50S2FEVHpPVGJTQ2hnUW9RODVFUnFEOEJmcU9jTE1EaGZBN0ZvUF9YdXZJeHVkN0tsS2xBWkJCejJEQlpnMmhObjIzdFp0X2NiZzNwRmw1aDdPUEY1Q3ZPb2JjWFNWNjlpckVtTklQWWZVQjI0ZW5UYw",
-        "source": "News signal — verify before acting · Source: Built In · Time: 2026-12-29 15:59"
+        "date": "2026-12-29 17:00",
+        "displayDate": "2026-12-29 17:00",
+        "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPNndIQ0REbmtmdXZFVlNFV1l1c0dVVFZlXzNPdFpleXlPV3FlUnZMNmh5bTVsSVhQSF9oaU5Fci1mNjU5dldVZkJ4QlpNWUZTZzU5bGhMNXczQnl6QWk5QTcyeXFkclFoVWVTekFmNFpoUGE2VTdQUXRPLWNLeWZIY09vb3dZX2oxZzZId3RlMjNlZE1MdnVyZlRyRVNpOTRKdFZtaEc4aVpBWkZxSjB0anRsWHVhODhWcERnNW1VMGNnZVMzTktfM1JR",
+        "source": "News signal — verify before acting · Source: Chattanooga Times Free Press · Time: 2026-12-29 17:00"
+      },
+      {
+        "id": "radar-148bc35e25cc",
+        "kind": "radar",
+        "title": "AI Agents Are Destroying Online Privacy in Entirely New Ways",
+        "summary": "WIRED is pointing to a governance signal: AI coding/agent tools are becoming security, privacy, and jurisdiction issues, not just productivity tools.",
+        "why": "This maps directly to Garett's AIOS / command-center direction: assistants with memory, tools, scheduled work, and human approval. It can become a personal productivity system or a client setup package.",
+        "action": "Add one small AIOS workflow: inbox capture, task triage, daily board update, or scheduled report. Keep human approval before sending anything public.",
+        "category": "Agents / Personal AIOS",
+        "score": 53,
+        "date": "2026-12-30 11:00",
+        "displayDate": "2026-12-30 11:00",
+        "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBXNW9rTXpOM0VEdVFqNHFJZDZKMThMRlNZUTNVR1dkdFRFUjM3MEV4NzU2ZHlnbHczVzk3dnF4TmotZTNYaXNfdjlHYkliS1BPQjJoQ3liR0taVnh0ZW1WU0FYdVltemRBd3dBQXJENHp6aGtZ",
+        "source": "Trusted news / community signal · Source: WIRED · Time: 2026-12-30 11:00"
+      },
+      {
+        "id": "radar-37bc122b7251",
+        "kind": "radar",
+        "title": "China’s AI chip-design push exposes stubborn reliance on more powerful US models",
+        "summary": "South China Morning Post reports: China’s AI chip-design push exposes stubborn reliance on more powerful US models South China Morning Post",
+        "why": "This is a client-facing opportunity. Garett can package senior visual taste into repeatable critique, mockup, quotation, and presentation workflows for students or clients.",
+        "action": "Create a before/after client visual audit: rough brief → improved hierarchy → final client-ready one-pager. Save it as a reusable template.",
+        "category": "Design / Client Visual Workflow",
+        "score": 48,
+        "date": "2026-12-30 09:00",
+        "displayDate": "2026-12-30 09:00",
+        "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOcllpRTFzWktFVVhJMm9hOE9admpHWGpkQTQ2Q29zYnZvTnJMSFNTcHFwdDE4R1B4T1FJTHVHQXVKYmZPLWMwYlp4eEdZUW1aLUkxSFBuZjdzM1F2THNITGNaY1F4YXhjNWxfZE96TkdhTTg5R3JYVFZtd2VreExocGxiMVkwX3hRYU4xTVVpUkNYeEFJb0o5emZZZTQ3LTZDWlRodGJjQnRQVUQ3dFZHTFNvLWJJa2JaLWRwc0xhUGfSAcABQVVfeXFMT1R2Q3BLdFZWSWRLeENpWmdDdmJIaGhOcnRCWHM2dm5salB5YmNJX1NxeWhyb1RkME16OWZxZ2Q2Y1lMN2V0MzZTMHIzcDFrSnQyZkFqZUxQNVdiNTA0Y3ZtVmQtSmxWaW1CanF4bVA1dWFCQ0gtRV96cF82MXVqR0trdnpRV3RxWm1SV2xDTjlvQ0Nmakt3YS00ekdsbF9jbFJDM2lLeS1KVjdZUXpRZV8xNEd2eEpyc2xxRWNFSlhm",
+        "source": "News signal — verify before acting · Source: South China Morning Post · Time: 2026-12-30 09:00"
       }
     ]
   },
@@ -189,8 +189,8 @@
         "state": "error",
         "schedule": "10 1-23/3 * * *",
         "lastStatus": "error",
-        "lastRun": "2026-12-30T16:10:13.737944+08:00",
-        "nextRun": "2026-12-30T19:10:00+08:00",
+        "lastRun": "2026-12-30T19:10:19.604026+08:00",
+        "nextRun": "2026-12-30T22:10:00+08:00",
         "message": "RuntimeError: HTTP 400: The 'gpt-5.6-terra' model is not supported when using Codex with a ChatGPT account."
       },
       {
@@ -211,8 +211,8 @@
         "state": "error",
         "schedule": "40 */3 * * *",
         "lastStatus": "error",
-        "lastRun": "2026-12-30T15:40:13.246717+08:00",
-        "nextRun": "2026-12-30T18:40:00+08:00",
+        "lastRun": "2026-12-30T18:40:19.810389+08:00",
+        "nextRun": "2026-12-30T21:40:00+08:00",
         "message": "RuntimeError: HTTP 400: The 'gpt-5.6-terra' model is not supported when using Codex with a ChatGPT account."
       },
       {
@@ -233,8 +233,8 @@
         "state": "ok",
         "schedule": "every 30m",
         "lastStatus": "ok",
-        "lastRun": "2026-12-30T16:23:13.400879+08:00",
-        "nextRun": "2026-12-30T17:24:13.204703+08:00",
+        "lastRun": "2026-12-30T19:28:19.900145+08:00",
+        "nextRun": "2026-12-30T20:28:21.147047+08:00",
         "message": "No recent error."
       },
       {
@@ -244,8 +244,8 @@
         "state": "ok",
         "schedule": "every 2m",
         "lastStatus": "ok",
-        "lastRun": "2026-12-30T16:52:18.513146+08:00",
-        "nextRun": "2026-12-30T16:54:18.513146+08:00",
+        "lastRun": "2026-12-30T19:55:25.099540+08:00",
+        "nextRun": "2026-12-30T20:00:21.138540+08:00",
         "message": "unused"
       },
       {
@@ -255,8 +255,8 @@
         "state": "ok",
         "schedule": "30 1-23/3 * * *",
         "lastStatus": "ok",
-        "lastRun": "2026-12-30T16:31:17.341195+08:00",
-        "nextRun": "2026-12-30T19:30:00+08:00",
+        "lastRun": "2026-12-30T19:30:52.926297+08:00",
+        "nextRun": "2026-12-30T22:30:00+08:00",
         "message": "Collect OCC AI/news source material locally only. Do not email Garett directly. This job runs the local-only wrapper, which fetches Google News RSS + Hacker News signals and writes"
       },
       {
@@ -315,7 +315,7 @@
         "message": "Search real X/Twitter posts using the x_search tool only. Do not use generic web search for this X job. Use at most 2 x_search calls total for this run. Return exactly 10 non-overl"
       }
     ],
-    "updatedAt": "2026-12-30T16:54:13.205710+08:00"
+    "updatedAt": "2026-12-30T19:58:21.148048+08:00"
   },
   "archive": {
     "sourceFile": "legacy-aicc-items.json",
