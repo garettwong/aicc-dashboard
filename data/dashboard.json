@@ -1,10 +1,10 @@
 {
   "meta": {
     "schema": "aicc-dashboard-v1",
-    "generatedAt": "2027-01-02T04:38:37+08:00",
+    "generatedAt": "2027-01-02T07:43:43+08:00",
     "sourceCount": 4,
     "dailySource": "2027-01-01_10-34-59.md",
-    "radarSource": "ai_opportunity_radar_20270102_043102.html",
+    "radarSource": "ai_opportunity_radar_20270102_073109.html",
     "legacyPolicy": "All preserved legacy records are included; archive cards load incrementally."
   },
   "today": {
@@ -14,35 +14,35 @@
     "items": []
   },
   "radar": {
-    "sourceFile": "ai_opportunity_radar_20270102_043102.html",
+    "sourceFile": "ai_opportunity_radar_20270102_073109.html",
     "items": [
       {
-        "id": "radar-5e2c3f61cb5a",
+        "id": "radar-e14ffb5877d5",
         "kind": "radar",
-        "title": "Show HN: SkillForum – A shared, self-hosted memory for AI agents",
-        "summary": "Hacker News reports: Hacker News discussion signal; points=3, comments=0.",
+        "title": "How Much Damage Can Your AI Agents Do?",
+        "summary": "Security Magazine reports: How Much Damage Can Your AI Agents Do?",
         "why": "This maps directly to Garett's AIOS / command-center direction: assistants with memory, tools, scheduled work, and human approval. It can become a personal productivity system or a client setup package.",
         "action": "Add one small AIOS workflow: inbox capture, task triage, daily board update, or scheduled report. Keep human approval before sending anything public.",
         "category": "Agents / Personal AIOS",
-        "score": 57,
-        "date": "2027-01-01 19:05",
-        "displayDate": "2027-01-01 19:05",
-        "url": "https://github.com/molarmuaz/SkillForum",
-        "source": "Trusted news / community signal · Source: Hacker News · Time: 2027-01-01 19:05"
+        "score": 50,
+        "date": "2027-01-01 11:00",
+        "displayDate": "2027-01-01 11:00",
+        "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPNXliWVRGN3ZESHZsTUR2S2tBc3BJV2tDMWVKb01EYmxyVzZydEF3RG1nRUR4ZHNQUTBxWmxSOHdVZEVVWGlwbzZZWnNIbzBSdHFjU19uR1VLYmtzamtHRXV4UWc4RnphUGtyUTNuWkVOanJCbXIwRTU5b1psaEtyTzRfSWdFMVNDVTgtZUZiUQ",
+        "source": "News signal — verify before acting · Source: Security Magazine · Time: 2027-01-01 11:00"
       },
       {
-        "id": "radar-5d760063d8c5",
+        "id": "radar-303c73dc1a81",
         "kind": "radar",
-        "title": "AWS Greenlight Puts a Mathematician Inside Your Coding Assistant",
-        "summary": "The AI Economy | Ken Yeung reports: AWS Greenlight Puts a Mathematician Inside Your Coding Assistant The AI Economy | Ken Yeung",
+        "title": "Most-Read Stories of 2026",
+        "summary": "DevOps.com is a current AI signal: Most-Read Stories of 2026. Treat it as a lead to verify, not as final advice.",
         "why": "This matters because AI-built apps and dashboards still need safety, review, testing, and cost control. Garett can turn this into a practical “safe vibe coding” lesson or service.",
         "action": "Create a safety checklist: dependency lock, secret scan, test run, screenshot proof, and rollback plan before accepting AI-generated code.",
         "category": "Coding / Vibe Coding Operations",
         "score": 100,
-        "date": "2027-01-01 19:41",
-        "displayDate": "2027-01-01 19:41",
-        "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNLUJFbTE5Sm4yWWRFS0lRSHZCQ0M3R3kyUC1YT21KUnFqN3FEbzBtYVVaS3JJUjJXUXFhTVdvSmI4NnhoLTNqVnplZ3pZUHF6cGRzZGFDZ1lla29aaGhSdVVpUHBFekJzSHJQeVZkbEhJR3JMaGN6ejVWLUtGcG8xWVdWRHdaOEFH",
-        "source": "News signal — verify before acting · Source: The AI Economy | Ken Yeung · Time: 2027-01-01 19:41"
+        "date": "2027-01-01 21:30",
+        "displayDate": "2027-01-01 21:30",
+        "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE8tRGFlaVNqcm0teHpubDJObnlOV0ktZHRINllGcEhWVXgwX25fMzBrdGs4YmN3UW94UnE1MWdxdlJBSmJWbWFyLUNpaDFZQ0hxelRtbTFMUQ",
+        "source": "News signal — verify before acting · Source: DevOps.com · Time: 2027-01-01 21:30"
       },
       {
         "id": "radar-736d33fe92cb",
@@ -73,18 +73,18 @@
         "source": "News signal — verify before acting · Source: Creative Bloq · Time: 2026-12-31 13:00"
       },
       {
-        "id": "radar-dc07e80badb6",
+        "id": "radar-3bb34f06d704",
         "kind": "radar",
         "title": "WIIBOOX Launches WAI OS, an AI Agent Operating System for 3D Printing",
-        "summary": "Milwaukee Journal Sentinel flags a new tool/workflow candidate. The useful question is not “is it cool?” but whether it can become a repeatable class demo, client service, or AIOS module.",
+        "summary": "The Journal News | lohud.com flags a new tool/workflow candidate. The useful question is not “is it cool?” but whether it can become a repeatable class demo, client service, or AIOS module.",
         "why": "This connects directly to Garett's 3D/design teaching and client production work. The opportunity is not just showing a demo; it is teaching the pipeline judgment: cleanup, export, client handoff, and what is production-ready.",
         "action": "Pick one AI-generated asset and run a production test: geometry cleanup, materials, export, render, and client explanation. Screenshot each step for a class handout.",
         "category": "AI 3D / Creative Production",
         "score": 100,
-        "date": "2027-01-01 13:59",
-        "displayDate": "2027-01-01 13:59",
-        "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQMlQ1NFpsZkxmS1ZRcl9URW15VDRGQm1TSU9MSmh0RDRvbC1LbjlGdVBIR1JWZlM1bUxNOS0wNm5oaEFPdGJ5TTR4eldMYUhXZG45dXVlNWw5b1RBVXRaX1lBOHJZUkZITmJQUXZWZDNHTDFJRmtxWURCcWxMOUd1ZVprU1pjdDZ2LXlSNzIxVVpJUllKMkV2YVp6ZnRaaDNuOHJOTndZTW9oS3liVzAxNm1DNUJkaTF5TnNFTjRR",
-        "source": "News signal — verify before acting · Source: Milwaukee Journal Sentinel · Time: 2027-01-01 13:59"
+        "date": "2027-01-01 13:50",
+        "displayDate": "2027-01-01 13:50",
+        "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNQTBiRFVkQlZxQ1R2cEhhaURLZGs2dXhUUjdJWVg3OXQ0eWdfV1ozZlhiYjhyS1VHS0cwYjROTUNpdXRoc3k3YXAxMUlhUUFvcDMtRDF1XzhNLU5xbG04V0Zfbjc1enhFVTJTTlVpZkIwZWdZd0FCR1NoMXU4WVNSVk03QUE1dm95ZUJqMUlhTERNMmlzNGFyQWdMcDBzc2swUzE2TFJxb0hXNWpmNFo0bTRpWU9pSG1JbXc",
+        "source": "News signal — verify before acting · Source: The Journal News | lohud.com · Time: 2027-01-01 13:50"
       },
       {
         "id": "radar-8746c8c49ac7",
@@ -101,18 +101,18 @@
         "source": "News signal — verify before acting · Source: Business Insider · Time: 2027-01-01 10:16"
       },
       {
-        "id": "radar-ed57f5877773",
+        "id": "radar-74d3a8d7438b",
         "kind": "radar",
-        "title": "agent-xray Release Maps Coding Agent Context",
-        "summary": "remio reports: agent-xray Release Maps Coding Agent Context remio",
+        "title": "Cursor (Now Grok Build) vs Claude Code: Which One Should You Pay For on a Mac?",
+        "summary": "Fello AI reports: Cursor (Now Grok Build) vs Claude Code: Which One Should You Pay For on a Mac?",
         "why": "This matters because AI-built apps and dashboards still need safety, review, testing, and cost control. Garett can turn this into a practical “safe vibe coding” lesson or service.",
         "action": "Create a safety checklist: dependency lock, secret scan, test run, screenshot proof, and rollback plan before accepting AI-generated code.",
         "category": "Coding / Vibe Coding Operations",
         "score": 100,
-        "date": "2027-01-01 18:12",
-        "displayDate": "2027-01-01 18:12",
-        "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBmSTdqdXFVYTE3ZENHSzZSOVRiNzlOY0tQZWVqYTZ3aVlHUDZtcGt4WVZ5YnE3ZzhDdlZPdkJOTlh0S0pIYW10cmdSQTFUYll1M1IwaWM1aXhud0pzSFoxYkc5TERLd3BaaWdCNGpaVUU2eUVpWE56eHJqRXJHblE",
-        "source": "News signal — verify before acting · Source: remio · Time: 2027-01-01 18:12"
+        "date": "2027-01-01 20:30",
+        "displayDate": "2027-01-01 20:30",
+        "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBuOHlBTmZMdW55VzhoZUhndEJUM3FGVTdmemkxZGQ4ME5UN0xsVTRXLVpyR3dybDVRQy1Ea1BwVDRzY2VuTVcza1NGalRPdGtWYlZtZQ",
+        "source": "News signal — verify before acting · Source: Fello AI · Time: 2027-01-01 20:30"
       },
       {
         "id": "radar-b056258ccb61",
@@ -143,18 +143,18 @@
         "source": "News signal — verify before acting · Source: The Detroit News · Time: 2026-12-30 16:07"
       },
       {
-        "id": "radar-e14ffb5877d5",
+        "id": "radar-37bc122b7251",
         "kind": "radar",
-        "title": "How Much Damage Can Your AI Agents Do?",
-        "summary": "Security Magazine reports: How Much Damage Can Your AI Agents Do?",
-        "why": "This maps directly to Garett's AIOS / command-center direction: assistants with memory, tools, scheduled work, and human approval. It can become a personal productivity system or a client setup package.",
-        "action": "Add one small AIOS workflow: inbox capture, task triage, daily board update, or scheduled report. Keep human approval before sending anything public.",
-        "category": "Agents / Personal AIOS",
-        "score": 50,
-        "date": "2027-01-01 11:00",
-        "displayDate": "2027-01-01 11:00",
-        "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPNXliWVRGN3ZESHZsTUR2S2tBc3BJV2tDMWVKb01EYmxyVzZydEF3RG1nRUR4ZHNQUTBxWmxSOHdVZEVVWGlwbzZZWnNIbzBSdHFjU19uR1VLYmtzamtHRXV4UWc4RnphUGtyUTNuWkVOanJCbXIwRTU5b1psaEtyTzRfSWdFMVNDVTgtZUZiUQ",
-        "source": "News signal — verify before acting · Source: Security Magazine · Time: 2027-01-01 11:00"
+        "title": "China’s AI chip-design push exposes stubborn reliance on more powerful US models",
+        "summary": "South China Morning Post reports: China’s AI chip-design push exposes stubborn reliance on more powerful US models South China Morning Post",
+        "why": "This is a client-facing opportunity. Garett can package senior visual taste into repeatable critique, mockup, quotation, and presentation workflows for students or clients.",
+        "action": "Create a before/after client visual audit: rough brief → improved hierarchy → final client-ready one-pager. Save it as a reusable template.",
+        "category": "Design / Client Visual Workflow",
+        "score": 48,
+        "date": "2026-12-30 09:00",
+        "displayDate": "2026-12-30 09:00",
+        "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOcllpRTFzWktFVVhJMm9hOE9admpHWGpkQTQ2Q29zYnZvTnJMSFNTcHFwdDE4R1B4T1FJTHVHQXVKYmZPLWMwYlp4eEdZUW1aLUkxSFBuZjdzM1F2THNITGNaY1F4YXhjNWxfZE96TkdhTTg5R3JYVFZtd2VreExocGxiMVkwX3hRYU4xTVVpUkNYeEFJb0o5emZZZTQ3LTZDWlRodGJjQnRQVUQ3dFZHTFNvLWJJa2JaLWRwc0xhUGfSAcABQVVfeXFMT1R2Q3BLdFZWSWRLeENpWmdDdmJIaGhOcnRCWHM2dm5salB5YmNJX1NxeWhyb1RkME16OWZxZ2Q2Y1lMN2V0MzZTMHIzcDFrSnQyZkFqZUxQNVdiNTA0Y3ZtVmQtSmxWaW1CanF4bVA1dWFCQ0gtRV96cF82MXVqR0trdnpRV3RxWm1SV2xDTjlvQ0Nmakt3YS00ekdsbF9jbFJDM2lLeS1KVjdZUXpRZV8xNEd2eEpyc2xxRWNFSlhm",
+        "source": "News signal — verify before acting · Source: South China Morning Post · Time: 2026-12-30 09:00"
       }
     ]
   },
@@ -189,8 +189,8 @@
         "state": "error",
         "schedule": "10 1-23/3 * * *",
         "lastStatus": "error",
-        "lastRun": "2027-01-02T04:10:36.788077+08:00",
-        "nextRun": "2027-01-02T07:10:00+08:00",
+        "lastRun": "2027-01-02T07:10:43.437347+08:00",
+        "nextRun": "2027-01-02T10:10:00+08:00",
         "message": "RuntimeError: HTTP 400: The 'gpt-5.6-terra' model is not supported when using Codex with a ChatGPT account."
       },
       {
@@ -211,8 +211,8 @@
         "state": "error",
         "schedule": "40 */3 * * *",
         "lastStatus": "error",
-        "lastRun": "2027-01-02T03:40:38.017792+08:00",
-        "nextRun": "2027-01-02T06:40:00+08:00",
+        "lastRun": "2027-01-02T06:40:43.351940+08:00",
+        "nextRun": "2027-01-02T09:40:00+08:00",
         "message": "RuntimeError: HTTP 400: The 'gpt-5.6-terra' model is not supported when using Codex with a ChatGPT account."
       },
       {
@@ -233,8 +233,8 @@
         "state": "ok",
         "schedule": "every 30m",
         "lastStatus": "ok",
-        "lastRun": "2027-01-02T04:07:36.489267+08:00",
-        "nextRun": "2027-01-02T05:08:36.245618+08:00",
+        "lastRun": "2027-01-02T07:12:42.776104+08:00",
+        "nextRun": "2027-01-02T08:13:42.659970+08:00",
         "message": "No recent error."
       },
       {
@@ -244,8 +244,8 @@
         "state": "ok",
         "schedule": "every 2m",
         "lastStatus": "ok",
-        "lastRun": "2027-01-02T04:35:40.826584+08:00",
-        "nextRun": "2027-01-02T04:40:36.232610+08:00",
+        "lastRun": "2027-01-02T07:41:46.738883+08:00",
+        "nextRun": "2027-01-02T07:43:46.738883+08:00",
         "message": "unused"
       },
       {
@@ -255,8 +255,8 @@
         "state": "ok",
         "schedule": "30 1-23/3 * * *",
         "lastStatus": "ok",
-        "lastRun": "2027-01-02T04:31:02.830291+08:00",
-        "nextRun": "2027-01-02T07:30:00+08:00",
+        "lastRun": "2027-01-02T07:31:09.638341+08:00",
+        "nextRun": "2027-01-02T10:30:00+08:00",
         "message": "Collect OCC AI/news source material locally only. Do not email Garett directly. This job runs the local-only wrapper, which fetches Google News RSS + Hacker News signals and writes"
       },
       {
@@ -315,7 +315,7 @@
         "message": "Search real X/Twitter posts using the x_search tool only. Do not use generic web search for this X job. Use at most 2 x_search calls total for this run. Return exactly 10 non-overl"
       }
     ],
-    "updatedAt": "2027-01-02T04:38:36.246617+08:00"
+    "updatedAt": "2027-01-02T07:43:42.659970+08:00"
   },
   "archive": {
     "sourceFile": "legacy-aicc-items.json",
