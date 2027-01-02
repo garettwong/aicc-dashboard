@@ -1,10 +1,10 @@
 {
   "meta": {
     "schema": "aicc-dashboard-v1",
-    "generatedAt": "2027-01-02T07:43:43+08:00",
+    "generatedAt": "2027-01-02T10:49:50+08:00",
     "sourceCount": 4,
-    "dailySource": "2027-01-01_10-34-59.md",
-    "radarSource": "ai_opportunity_radar_20270102_073109.html",
+    "dailySource": "2027-01-02_09-00-48.md",
+    "radarSource": "ai_opportunity_radar_20270102_103150.html",
     "legacyPolicy": "All preserved legacy records are included; archive cards load incrementally."
   },
   "today": {
@@ -14,7 +14,7 @@
     "items": []
   },
   "radar": {
-    "sourceFile": "ai_opportunity_radar_20270102_073109.html",
+    "sourceFile": "ai_opportunity_radar_20270102_103150.html",
     "items": [
       {
         "id": "radar-e14ffb5877d5",
@@ -129,18 +129,18 @@
         "source": "News signal — verify before acting · Source: Yahoo Finance UK · Time: 2026-12-30 15:30"
       },
       {
-        "id": "radar-05fa11c55967",
+        "id": "radar-63b9ac0f7257",
         "kind": "radar",
-        "title": "ProServeIT Announces #Empower2027, a Free AI Conference for Nonprofits and Charities",
-        "summary": "The Detroit News reports: ProServeIT Announces #Empower2027, a Free AI Conference for Nonprofits and Charities The Detroit News",
+        "title": "Meet Maria Jackson",
+        "summary": "CanvasRebel Magazine is a current AI signal: Meet Maria Jackson. Treat it as a lead to verify, not as final advice.",
         "why": "Model and infrastructure changes affect which tools are worth using, teaching, or buying. The practical value is model choice, local-vs-cloud decisions, and reliability for real workflows.",
         "action": "Mark whether this changes your default stack: cloud model, local model, image/3D tool, or coding agent. Test only one workflow before switching.",
         "category": "Models / Infrastructure",
         "score": 78,
-        "date": "2026-12-30 16:07",
-        "displayDate": "2026-12-30 16:07",
-        "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQV1VHc08zSHpzQWNWODEzQ1VGdms5SXNpbWtWbVRDRGs1ak9uTlpIZ3ZweHFCNzFKNXpjNHF5RUI3ZkRoelREMENSSzVQcEltaGZPTmxRVHAyX0JISnZQeFFuTGpic1pxYndKVWp2NTMxbWRVd0NSRU4xeV9rMkhqcEhrNFZ1MmZHS3BRNGlDSDdtNm1pc1A0QnF5cVMwWUNUVzBiVGh3bnU0ZmlEcVBmUGp6TFk1YXRrVkpiRFMwVnpxMHc1bHpsdi00T1pQaWItMzFwcA",
-        "source": "News signal — verify before acting · Source: The Detroit News · Time: 2026-12-30 16:07"
+        "date": "2026-12-31 03:01",
+        "displayDate": "2026-12-31 03:01",
+        "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBrZWVxYjBiTW1rVm8xR001VktYWHo1UzlSN1hpY3U3UURjV0NFbGx6NlJ2ck91cDlhdjlOWFh4Z1BBLUxJRkt3enBleUx2c0ZfeDgtaXlB",
+        "source": "News signal — verify before acting · Source: CanvasRebel Magazine · Time: 2026-12-31 03:01"
       },
       {
         "id": "radar-37bc122b7251",
@@ -167,8 +167,8 @@
         "state": "error",
         "schedule": "0 9-21/6 * * *",
         "lastStatus": "error",
-        "lastRun": "2027-01-01T21:00:27.326491+08:00",
-        "nextRun": "2027-01-02T09:00:00+08:00",
+        "lastRun": "2027-01-02T09:00:49.853876+08:00",
+        "nextRun": "2027-01-02T15:00:00+08:00",
         "message": "RuntimeError: HTTP 400: The 'gpt-5.6-terra' model is not supported when using Codex with a ChatGPT account."
       },
       {
@@ -178,8 +178,8 @@
         "state": "error",
         "schedule": "0 9 * * *",
         "lastStatus": "error",
-        "lastRun": "2027-01-01T10:34:59.608307+08:00",
-        "nextRun": "2027-01-02T09:00:00+08:00",
+        "lastRun": "2027-01-02T09:00:48.992652+08:00",
+        "nextRun": "2027-01-03T09:00:00+08:00",
         "message": "RuntimeError: HTTP 400: The 'gpt-5.6-terra' model is not supported when using Codex with a ChatGPT account."
       },
       {
@@ -189,8 +189,8 @@
         "state": "error",
         "schedule": "10 1-23/3 * * *",
         "lastStatus": "error",
-        "lastRun": "2027-01-02T07:10:43.437347+08:00",
-        "nextRun": "2027-01-02T10:10:00+08:00",
+        "lastRun": "2027-01-02T10:10:50.233331+08:00",
+        "nextRun": "2027-01-02T13:10:00+08:00",
         "message": "RuntimeError: HTTP 400: The 'gpt-5.6-terra' model is not supported when using Codex with a ChatGPT account."
       },
       {
@@ -200,8 +200,8 @@
         "state": "error",
         "schedule": "30 9 * * *",
         "lastStatus": "error",
-        "lastRun": "2027-01-01T10:35:14.393403+08:00",
-        "nextRun": "2027-01-02T09:30:00+08:00",
+        "lastRun": "2027-01-02T09:30:49.095029+08:00",
+        "nextRun": "2027-01-03T09:30:00+08:00",
         "message": "RuntimeError: Skipped to prevent unintended spend: global inference config drifted since this job was created (model 'gpt-5.6-terra' -> 'gpt-6-astra'), and this job is unpinned. No inference call was made. To run on the new config, pin it e"
       },
       {
@@ -211,8 +211,8 @@
         "state": "error",
         "schedule": "40 */3 * * *",
         "lastStatus": "error",
-        "lastRun": "2027-01-02T06:40:43.351940+08:00",
-        "nextRun": "2027-01-02T09:40:00+08:00",
+        "lastRun": "2027-01-02T09:40:49.010874+08:00",
+        "nextRun": "2027-01-02T12:40:00+08:00",
         "message": "RuntimeError: HTTP 400: The 'gpt-5.6-terra' model is not supported when using Codex with a ChatGPT account."
       },
       {
@@ -222,8 +222,8 @@
         "state": "ok",
         "schedule": "15 9 * * *",
         "lastStatus": "ok",
-        "lastRun": "2027-01-01T10:34:49.282030+08:00",
-        "nextRun": "2027-01-02T09:15:00+08:00",
+        "lastRun": "2027-01-02T09:15:46.369396+08:00",
+        "nextRun": "2027-01-03T09:15:00+08:00",
         "message": "Unused: this no-agent job runs the SMTP delivery script only. It sends the latest unsent AI Everyday works tools briefing directly to garettwong@gmail.com using a fresh authenticat"
       },
       {
@@ -233,8 +233,8 @@
         "state": "ok",
         "schedule": "every 30m",
         "lastStatus": "ok",
-        "lastRun": "2027-01-02T07:12:42.776104+08:00",
-        "nextRun": "2027-01-02T08:13:42.659970+08:00",
+        "lastRun": "2027-01-02T10:18:49.490136+08:00",
+        "nextRun": "2027-01-02T11:19:49.410106+08:00",
         "message": "No recent error."
       },
       {
@@ -244,8 +244,8 @@
         "state": "ok",
         "schedule": "every 2m",
         "lastStatus": "ok",
-        "lastRun": "2027-01-02T07:41:46.738883+08:00",
-        "nextRun": "2027-01-02T07:43:46.738883+08:00",
+        "lastRun": "2027-01-02T10:48:01.723771+08:00",
+        "nextRun": "2027-01-02T10:50:01.723771+08:00",
         "message": "unused"
       },
       {
@@ -255,8 +255,8 @@
         "state": "ok",
         "schedule": "30 1-23/3 * * *",
         "lastStatus": "ok",
-        "lastRun": "2027-01-02T07:31:09.638341+08:00",
-        "nextRun": "2027-01-02T10:30:00+08:00",
+        "lastRun": "2027-01-02T10:31:50.395213+08:00",
+        "nextRun": "2027-01-02T13:30:00+08:00",
         "message": "Collect OCC AI/news source material locally only. Do not email Garett directly. This job runs the local-only wrapper, which fetches Google News RSS + Hacker News signals and writes"
       },
       {
@@ -315,7 +315,7 @@
         "message": "Search real X/Twitter posts using the x_search tool only. Do not use generic web search for this X job. Use at most 2 x_search calls total for this run. Return exactly 10 non-overl"
       }
     ],
-    "updatedAt": "2027-01-02T07:43:42.659970+08:00"
+    "updatedAt": "2027-01-02T10:49:49.410106+08:00"
   },
   "archive": {
     "sourceFile": "legacy-aicc-items.json",
